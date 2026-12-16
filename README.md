@@ -39,7 +39,7 @@ Position of the first result that states the fresh answer ("-" means not in the 
 | T7 arXiv 2612.16984 (Dec 10) | 1 | 1 | 1 | 1 | 1 | 1 |
 | T8 FastAPI 0.168.1 (Dec 14) | 1 | 1 | 4 | - | - | - |
 
-Text-length check: the APIs return different amounts of text per result. Scoring on title, URL and only the first 300 characters of text (`--chars 300`) changes one column: Exa with a date window drops to 7 of 8 in the top 10 and 5 of 8 at #1. Everything else is unchanged.
+Text-length check: the APIs return different amounts of text per result. Scoring on title, URL and only the first 300 characters of text (`--chars 300`) changes four numbers: Exa with a date window drops to 7 of 8 in the top 10 and the top 3 and to 5 of 8 at #1, Exa plain to 5 of 8 at #1, and Tavily plain to 3 of 8 at #1. TinySearch is unchanged, and Exa still finds all 8 with either variant.
 
 ## First run (Dec 16, 07:41 to 07:44 UTC)
 
