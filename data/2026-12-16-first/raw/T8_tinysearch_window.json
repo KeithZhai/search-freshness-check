@@ -1,0 +1,93 @@
+{
+ "task": "T8",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T07:42:50+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 2342,
+ "response": {
+  "query": "FastAPI release notes latest version",
+  "results": [
+   {
+    "position": 1,
+    "site_name": "www.youtube.com",
+    "snippet": "Connect a React front end to a FastAPI back end with Vite: create the app with npm create vite, proxy the API in vite.config.js so there's no CORS to set up\u00a0...",
+    "title": "FastAPI and React with Vite",
+    "url": "https://www.youtube.com/watch?v=F9oROySOIyQ"
+   },
+   {
+    "date": "21 hours ago",
+    "position": 2,
+    "site_name": "github.com",
+    "snippet": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, ...",
+    "title": "Releases \u00b7 BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm/releases"
+   },
+   {
+    "date": "21 hours ago",
+    "position": 3,
+    "site_name": "www.tenable.com",
+    "snippet": "This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed.",
+    "title": "CVE-2026-150812",
+    "url": "https://www.tenable.com/cve/CVE-2026-150812"
+   },
+   {
+    "date": "10 hours ago",
+    "position": 4,
+    "site_name": "maven.com",
+    "snippet": "Take a release notes assistant. You'll package the app with FastAPI and Docker, deploy it and present a live demo.",
+    "title": "Build Your AI Application by Hyperskill and Ruslan Davletshin ...",
+    "url": "https://maven.com/hyperskill/build-your-ai-application"
+   },
+   {
+    "position": 5,
+    "site_name": "www.instagram.com",
+    "snippet": "FastAPI added two upload controls on 18 November: version 0.164.0 introduced request body size limits and 0.165.0 added configurable form parsing limits.",
+    "title": "FastAPI services coordinate upload metadata, reconstruction handoff ...",
+    "url": "https://www.instagram.com/reel/Dg-UDhmBxcb/"
+   },
+   {
+    "position": 6,
+    "site_name": "www.facebook.com",
+    "snippet": "Usage jumped from 42% in 2023 to 46% in 2025, fueled by frameworks like FastAPI, now adopted by 38% of developers. Outdated Python versions are costing ...",
+    "title": "Python passes javascript as most-used language in 2026",
+    "url": "https://www.facebook.com/codechum/posts/python-takes-over-source-httpswwwtechrepubliccomarticlenews-jetbrains-2026-pytho/1722008266603131/"
+   },
+   {
+    "date": "4 hours ago",
+    "position": 7,
+    "site_name": "code.visualstudio.com",
+    "snippet": "Build, run, and debug a Vue app in Visual Studio Code with IntelliSense, code navigation, and linting.",
+    "title": "Using Vue in Visual Studio Code",
+    "url": "https://code.visualstudio.com/docs/nodejs/vuejs-tutorial"
+   },
+   {
+    "date": "14 hours ago",
+    "position": 8,
+    "site_name": "cloud.google.com",
+    "snippet": "Explore the source and release notes in google/agents-cli (v1.18.0 release), google/agents-cli-extensions (v1.17.0 release), and on PyPI under google-agents ...",
+    "title": "Run LangGraph, Claude Agent SDK agents with Agents CLI",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli"
+   },
+   {
+    "position": 9,
+    "site_name": "www.youtube.com",
+    "snippet": "In this lesson: \u2022 model \u2192 backend \u2192 browser cancellation saves money \u2022 safety and logging \u2022 worked example: a FastAPI StreamingResponse relaying tokens",
+    "title": "SSE, FastAPI StreamingResponse & Cancellation | System Design Phase ...",
+    "url": "https://www.youtube.com/watch?v=1Ae5q5wYRWY"
+   },
+   {
+    "date": "24 hours ago",
+    "position": 10,
+    "site_name": "careers.elevancehealth.com",
+    "snippet": "Define FastAPI services and structured JSON contracts for portals and AI tools; isolate CLI stdout for testing integrations and add document-service health ...",
+    "title": "Engineer Lead",
+    "url": "https://careers.elevancehealth.com/engineer-lead/job/C2D07B56918E2B59CB0745B2EF59DA79"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

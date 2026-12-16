@@ -1,0 +1,123 @@
+{
+ "task": "T8",
+ "vendor": "exa",
+ "variant": "window",
+ "utc": "2026-12-16T07:44:55+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 716,
+ "response": {
+  "requestId": "d4f565f1c3aeb86954bf6072488214da",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://packages.msys2.org/base/mingw-w64-python-fastapi",
+    "title": "Base Package: mingw-w64-python-fastapi - MSYS2 Packages",
+    "url": "https://packages.msys2.org/base/mingw-w64-python-fastapi",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "Base Package: mingw-w64-python-fastapi - MSYS2 Packages\n\n#### Base Package: mingw-w64-python-fastapi\n\nDescription:\n: FastAPI framework, high performance, easy to learn, fast to code, ready for production (mingw-w64) \nBase Group(s):\n: - \nHomepage:\n: https://github.com/fastapi/fastapi\nChangelog:\n: https://fastapi.tiangolo.com/release-notes/\nRepository:\n: https://github.com/fastapi/fastapi\nLicense(s):\n: MIT\nVersion:\n: 0.168.1-1\nExternal:\n: Anitya\n: python-fastapi\nArch Linux\n: 0.168.1\nGentoo\n: 0.168.1\nPyPI\n: 0.168.1\nRepology\n: python-fastapi\nVulnerabilities:\n: - \n: ---\nBinary Packages:\n: ucrt64\n: - mingw-w64-ucrt-x86_64-python-fastapi\nclang64\n: - mingw-w64-clang-x86_64-python-fastapi\nclangarm64\n: - mingw-w64-clang-aarch64-python-fastapi\n\n Last Update: 2026-12-16 07:32:41 [Request update]"
+    ]
+   },
+   {
+    "id": "https://vulners.com/osv_root/OSV:ROOT-APP-PYPI-GHSA-F56C-V883-VX8R",
+    "title": "ROOT-APP-PYPI-GHSA-F56C-V883-VX8R GHSA-f56c-v883-vx8r in f... - vulnerability database | Vulners.com",
+    "url": "https://vulners.com/osv_root/OSV:ROOT-APP-PYPI-GHSA-F56C-V883-VX8R",
+    "publishedDate": "2026-12-15T08:38:49.000Z",
+    "author": "Google",
+    "highlights": [
+     "# ROOT-APP-PYPI-GHSA-F56C-V883-VX8R GHSA-f56c-v883-vx8r in fastapi - Patched by Root\n\n\ud83d\uddd3\ufe0f 15 Dec 2026 08:38:49 Reported by Google\n\nType\n\nosv_root\n\n\ud83d\udd17 osv.dev\ud83d\udc41 3 Views\n\nFastAPI vulnerability patched by Root for PyPI; multiple fixed versions available.\n\nRoot has patched GHSA-f56c-v883-vx8r in the fastapi package for Root:PyPI. Multiple fixed versions available."
+    ],
+    "image": "https://vulners.com/static/img/og/bulletin-v1.jpg"
+   },
+   {
+    "id": "https://vulnerability.circl.lu/vuln/brew-fastapi-cve-2026-111182",
+    "title": "BREW-FASTAPI-CVE-2026-111182 - Vulnerability-Lookup",
+    "url": "https://vulnerability.circl.lu/vuln/brew-fastapi-cve-2026-111182",
+    "publishedDate": "2026-12-16T02:19:00.000Z",
+    "highlights": [
+     "#### BREW-FASTAPI-CVE-2026-111182 PYSEC-2026-4403 \n\nVulnerability from osv_homebrew Published 2026-12-16 Updated 2026-12-16 Source website \n\nSummary\n\nHash collisions in orjson.loads() can substitute one JSON object key for another\n\nDetails\n\n`orjson.loads()` caches JSON object keys by a 64-bit hash. When two keys have the same hash, the decoder reuses the cached key without comparing the strings.\n\nAn attacker can supply a colliding key to make the decoder assign a value to the wrong field in the same document or in a later request handled by the same process. This can hide or overwrite a field used for authorization and bypass access controls, even if the application verifies a signature over the original JSON bytes.\n\nUpstream\n\n PYSEC-2026-4403 CVE-2026-111182 GHSA-8W9H-QCF8-JG86 \n\nReferences\n\n| URL | Type |\n| --- | --- |\n| https://osv.dev/vulnerability/CVE-2026-111182 | ADVISORY |\n| https://blog.trailofbits.com/2026/12/10/unpatched\u2026 | ARTICLE |\n| https://github.com/ijl/orjson/blob/8cc10c8689e862\u2026 | WEB |\n| https://github.com/ijl/orjson/blob/bd00937c5c46ab\u2026 | WEB |\n\nImpacted products\n\n| Ecosystem | Package | Version |\n| --- | --- | --- |\n| Homebrew | fastapi pkg:brew/fastapi | Affected: \u2265 0.111.0, < 0.112.0 (ecosystem) |\n\n```\n{\n  \"affected\": [\n    {\n      \"ecosystem_specific\": {\n        \"fix\": \"bump\",\n        \"range_state\": \"fixed\",\n        \"resource\": \"orjson\",\n        \"resource_purl\": \"pkg:pypi/orjson@3.10.5\"\n      },\n      \"package\": {\n        \"ecosystem\": \"Homebrew\",\n        \"name\": \"fastapi\",\n        \"purl\": \"pkg:brew/fastapi\"\n      },\n      \"ranges\": [\n        {\n          \"events\": [\n            {\n              \"introduced\": \"0.111.0\"\n            },\n            {\n              \"fixed\": \"0.112.0\"\n            }\n          ],\n          \"type\": \"ECOSYSTEM\"\n        }\n      ]\n    }\n  ],\n\n...\n\n\"source\": \"matched\",\n\n...\n\nVulnerability from cvelistv5 Published 2026-12-10 Updated 2026-12-15\n\nSummary\n\nAffects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild."
+    ],
+    "image": "https://vulnerability.circl.lu/static/img/VL-hori-coul.png"
+   },
+   {
+    "id": "https://hippiekiller.net/cve/CVE-2026-63470",
+    "title": "CVE-2026-63470: fastapi-code-generator creates FastAPI applications from OpenAPI files. | The Security Standard",
+    "url": "https://hippiekiller.net/cve/CVE-2026-63470",
+    "publishedDate": "2026-12-15T15:34:04.000Z",
+    "highlights": [
+     "###\n\n...\n\nfastapi-code-generator creates FastAPI applications from OpenAPI files. Prior to 0.8.1, the generator inserts Operation.summary into a generated route-handler docstring as a triple-double-quoted string without escaping embedded\u2026"
+    ]
+   },
+   {
+    "id": "https://prox.com.br/how-to-build-a-high-performance-api-gateway-with-fastapi",
+    "title": "How to Build a High\u2011Performance API Gateway with FastAPI - Prox Technology",
+    "url": "https://prox.com.br/how-to-build-a-high-performance-api-gateway-with-fastapi",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "# How to Build a High\u2011Performance API Gateway with FastAPI\n\n 2026-12-16 By Mitchell Cross 13 min read 3129 views \n\nWhen you need a single entry point that can route, protect, and accelerate dozens of micro\u2011services, an API gateway becomes the unsung hero"
+    ],
+    "image": "https://prox.com.br/logo.svg"
+   },
+   {
+    "id": "https://usmannadeem.com/fastapi-tutorial-for-beginners-part-6/",
+    "title": "FastAPI Tutorial for Beginners: Depends & API Key Part 6",
+    "url": "https://usmannadeem.com/fastapi-tutorial-for-beginners-part-6/",
+    "publishedDate": "2026-12-15T17:21:37.000Z",
+    "author": "Muhammad Usman Nadeem",
+    "highlights": [
+     "# FastAPI Tutorial for Beginners: Depends, API Key Auth & APIRouter (Part 6)\n\nAuthor\n\n- Muhammad Usman Nadeem \n\nPublished\n\nDecember 15, 2026\n\n...\n\nThe code below is tested with FastAPI 0.165.2, SQLModel 0.0.50 and Pydantic 2.14 on Python 3.13, and the same code is in the part-6 tag of the AskBot repo on GitHub.\n\n...\n\nfastapi[standard]==0.165.2"
+    ],
+    "image": "https://usmannadeem.com/wp-content/uploads/2026/12/fastapi-tutorial-for-beginners-part-6.jpg"
+   },
+   {
+    "id": "https://secure.software/pypi/packages/scalar-fastapi",
+    "title": "scalar-fastapi@1.14.1 - PyPI Package Security & Malware Scan | ReversingLabs Spectra Assure Community",
+    "url": "https://secure.software/pypi/packages/scalar-fastapi",
+    "publishedDate": "2026-12-15T14:56:49.000Z",
+    "highlights": [
+     "scalar-fastapi@1.14.1 - PyPI Package Security & Malware Scan | ReversingLabs\n\n...\n\n# scalar-fastapi\n\nArtifact: \n\nPackage artifact\n\nFastAPI plugin to serve beautiful, interactive API documentation from OpenAPI/Swagger documents.\n\nLicense: Permissive (MIT)"
+    ],
+    "image": "https://secure.software/pypi/opengraph/scalar-fastapi/"
+   },
+   {
+    "id": "http://www.zwxr.cn/news/278325",
+    "title": "2026-10-20 GitHub \u70ed\u70b9\u9879\u76ee\u7cbe\u9009-\u5c27\u56fe\u7f51\u7edc",
+    "url": "http://www.zwxr.cn/news/278325",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "# 2026-10-20 GitHub \u70ed\u70b9\u9879\u76ee\u7cbe\u9009\n\n\u53d1\u5e03\u65f6\u95f4\uff1a2026/12/16 9:06:15\n\n 2026-10-20 GitHub Python \u70ed\u70b9\u9879\u76ee\u7cbe\u9009(15\u4e2a)\u6bcf\u65e5\u540c\u6b65 GitHub Trending \u8d8b\u52bf\u7b5b\u9009\u4f18\u8d28 Python ... fastapi/fastapiFastAPI\u6846\u67b6\u9ad8\u6027\u80fd\u6613\u5b66\u5feb\u901f\u7f16\u7801\u53ef\u7528\u4e8e\u751f\u4ea7\u6307\u6807\u8be6\u60c5Star \u6570 103259\u4eca\u65e548Fork \u6570 10059\u5f00\u53d1\u8bed\u8a00 Python\u9879\u76ee\u5730\u5740https://github.com/fastapi/fastapi15."
+    ]
+   },
+   {
+    "id": "https://dev.to/aman179102/designing-fault-tolerant-ai-pipelines-async-batching-and-circuit-breakers-in-fastapi-e9d",
+    "title": "Designing Fault-Tolerant AI Pipelines: Async Batching and Circuit Breakers in FastAPI - DEV Community",
+    "url": "https://dev.to/aman179102/designing-fault-tolerant-ai-pipelines-async-batching-and-circuit-breakers-in-fastapi-e9d",
+    "publishedDate": "2026-12-15T18:57:13.000Z",
+    "author": "Aman Kumar",
+    "highlights": [
+     "Aman Kumar\n\n Posted on Dec 15 \u2022 Originally published at dev.to \n\n# Designing Fault-Tolerant AI Pipelines: Async Batching and Circuit Breakers in FastAPI\n\n...\n\nIn this article, we will examine the architecture of a fault-tolerant AI ingestion and inference"
+    ],
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdupilhrv74s1ey4bt35l.png"
+   },
+   {
+    "id": "https://dev.to/soneboost/how-do-you-structure-a-production-ready-fastapi-project-that-scales-from-mvp-to-millions-5bml",
+    "title": "How Do You Structure a Production-Ready FastAPI Project That Scales from MVP to Millions? - DEV Community",
+    "url": "https://dev.to/soneboost/how-do-you-structure-a-production-ready-fastapi-project-that-scales-from-mvp-to-millions-5bml",
+    "publishedDate": "2026-12-15T12:00:00.000Z",
+    "author": "SoneBoost",
+    "highlights": [
+     "SoneBoost\nPosted on Dec 15\n# How Do You Structure a Production-Ready FastAPI Project That Scales from MVP to Millions?\nWhen building a high-throughput API backend in FastAPI, cramming\n\n...\n\nHere is how to structure a production-grade FastAPI application."
+    ]
+   }
+  ],
+  "searchTime": 587.4,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

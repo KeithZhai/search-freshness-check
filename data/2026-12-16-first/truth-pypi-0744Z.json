@@ -1,0 +1,18 @@
+{
+  "T3": {
+    "package": "langchain",
+    "latest": "1.7.0",
+    "uploaded": "2026-12-15T00:01:11.119728Z"
+  },
+  "T4": {
+    "package": "vllm",
+    "latest": "0.35.0",
+    "uploaded": "2026-12-08T11:12:47.861388Z"
+  },
+  "T8": {
+    "package": "fastapi",
+    "latest": "0.168.1",
+    "uploaded": "2026-12-14T18:08:46.096014Z"
+  },
+  "captured_at": "2026-12-16T07:44:29.782117+00:00"
+}

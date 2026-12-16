@@ -1,0 +1,103 @@
+{
+ "task": "T6",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:15+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 1541,
+ "response": {
+  "query": "is gpt-5 still available in the OpenAI API",
+  "results": [
+   {
+    "date": "2026-12-12T00:47:53Z",
+    "position": 1,
+    "publisher": "ifynx.com",
+    "site_name": "ifynx.com",
+    "snippet": "Yes. On 11 December 2026 OpenAI shut down GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro (12 model IDs in total) in its API, according to its [deprecations",
+    "title": "OpenAI Shuts Down GPT-5 and o3 API: Replacements",
+    "url": "https://ifynx.com/blog/openai-gpt-5-o3-api-shutdown-replacements"
+   },
+   {
+    "position": 2,
+    "publisher": "Facebook",
+    "site_name": "www.facebook.com",
+    "snippet": "OpenAI is shutting down GPT-5 on its API today, and any app still calling it breaks. Six models stop accepting requests December 11: gpt- 5, gpt-5-mini, ...",
+    "title": "OpenAI is shutting down GPT-5 on its API today, and any app still calling it ...",
+    "url": "https://www.facebook.com/rene.turcios.5811/videos/openai-is-shutting-down-gpt-5-on-its-api-today-and-any-app-still-calling-it-brea/1675651297438611/"
+   },
+   {
+    "position": 3,
+    "publisher": "Instagram",
+    "site_name": "www.instagram.com",
+    "snippet": "GPT-5 and o3 are off the API today. If your code still calls them, it is already failing. Today, 11 December, OpenAI shuts down gpt-5, gpt-5- ...",
+    "title": "GPT-5 shuts down today in the OpenAI API: gpt-5, mini, nano, pro, o3 and o3- ...",
+    "url": "https://www.instagram.com/p/Dgz6OZLlQ9P/"
+   },
+   {
+    "date": "2026-12-14T06:35:00Z",
+    "position": 4,
+    "publisher": "news.sulat.com",
+    "site_name": "news.sulat.com",
+    "snippet": "the dates and replacements on its [deprecations page](https://platform.openai.com/docs/deprecations), and gave six months\u2019 notice, posted on 11 June. A request pinned to any of those IDs now fails.",
+    "title": "OpenAI retires gpt-5 and o3 in its API - Sulat AI & Tech News",
+    "url": "https://news.sulat.com/2026/12/14/openai-model-retirements"
+   },
+   {
+    "position": 5,
+    "publisher": "Facebook",
+    "site_name": "www.facebook.com",
+    "snippet": "GPT-5 is officially gone from OpenAI's API. On December 11, OpenAI shut down API access to GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro....",
+    "title": "Gpt-5 shut down on openai api december 2025",
+    "url": "https://www.facebook.com/theartificialintelligencee/posts/gpt-5-is-officially-gone-from-openais-apion-december-11-openai-shut-down-api-acc/122169315836409602/"
+   },
+   {
+    "position": 6,
+    "publisher": "Instagram",
+    "site_name": "www.instagram.com",
+    "snippet": "On Dec 11, 2026, OpenAI removes six older models from its API: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro. Fine-tuned versions go the same day.",
+    "title": "6 OpenAI models are being shut off today. As of December 11 ...",
+    "url": "https://www.instagram.com/p/Dg2rs2CDkb1/"
+   },
+   {
+    "date": "2026-12-11T17:57:01Z",
+    "position": 7,
+    "publisher": "developerscodex.com",
+    "site_name": "developerscodex.com",
+    "snippet": "and each individual model reference page checked on December 11, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, and `o3-pro` now carry `Status: Shut down`.",
+    "title": "OpenAI Shuts Down GPT-5 API and o3, and One Replacement Costs 4x More",
+    "url": "https://developerscodex.com/openai-gpt-5-o3-api-shutdown"
+   },
+   {
+    "date": "5 days ago",
+    "position": 8,
+    "publisher": "The Defiant",
+    "site_name": "thedefiant.io",
+    "snippet": "OpenAI shut down GPT-5, o3 and four variants in its standard API on Dec. 11. The company's retirement schedule lists GPT-6.2 Sol and other replacements.",
+    "title": "OpenAI Shuts Down GPT-5 and o3 in Its Developer API | Frontier",
+    "url": "https://thedefiant.io/frontier/ai/openai-shuts-down-gpt-5-and-o3-in-its-developer-api"
+   },
+   {
+    "date": "2026-12-11T00:00:00Z",
+    "position": 9,
+    "publisher": "boxsuite.tech",
+    "site_name": "boxsuite.tech",
+    "snippet": "From today, December 11, OpenAI's API no longer serves gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro or their dated snapshots. Search your code and configuration for these model IDs now and",
+    "title": "OpenAI Shuts Off GPT-5 and o3 in Its API Today: What to Change Now",
+    "url": "https://boxsuite.tech/news/openai-gpt-5-o3-api-shutdown-december-11-model-replacements"
+   },
+   {
+    "date": "2026-12-11T00:00:00Z",
+    "position": 10,
+    "publisher": "ai-insights.goodcodelabs.com",
+    "site_name": "ai-insights.goodcodelabs.com",
+    "snippet": "GPT-5 nano, GPT-5 pro, o3 and o3-pro shut down on the OpenAI API\nThe shutdown date for gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro arrived on December 11, 2026, and their rates were",
+    "title": "GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro shut down on the OpenAI API",
+    "url": "https://ai-insights.goodcodelabs.com/changes/gpt-5-gpt-5-mini-gpt-5-nano-gpt-5-pro-o3-and-o3-pro-shut-down-on-api"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

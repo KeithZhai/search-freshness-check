@@ -1,0 +1,89 @@
+{
+ "task": "T4",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:50+00:00",
+ "query": "vLLM latest release notes",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 233,
+ "response": {
+  "query": "vLLM latest release notes",
+  "results": [
+   {
+    "position": 1,
+    "site_name": "docs.vllm.ai",
+    "snippet": "You are viewing the latest developer preview docs. Click here to view docs for the latest stable release. logo. vLLM. Home. Initializing search.",
+    "title": "vLLM documentation",
+    "url": "https://docs.vllm.ai/"
+   },
+   {
+    "position": 2,
+    "site_name": "vllm.ai",
+    "snippet": "Installation Notes. \u2022 Commands use uv for faster installation. Replace uv pip with pip if needed; \u2022 Available platforms are fetched from the wheels index.",
+    "title": "Previous Releases",
+    "url": "https://vllm.ai/releases"
+   },
+   {
+    "date": "2026-12-08T12:53:28Z",
+    "position": 3,
+    "site_name": "i10x.ai",
+    "snippet": "CUDA 13.2: What Breaks and What Gets Faster\nvLLM v0.35.0 changes the default Python in its Docker images to 3.14, moves to CUDA 13.2, removes six model families and four flags, and fixes an API key",
+    "title": "vLLM 0.35.0: Breaking Changes, Auth Fix and Speedups",
+    "url": "https://i10x.ai/news/vllm-0-35-0-release-python-3-14-cuda-13-2-breaking-changes-speedups"
+   },
+   {
+    "position": 4,
+    "site_name": "catalog.ngc.nvidia.com",
+    "snippet": "For the latest Release Notes, see the vLLM Release Notes. For a full list of the supported software and specific versions that come packaged with this ...",
+    "title": "vLLM - NGC Catalog - NVIDIA",
+    "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/containers/vllm"
+   },
+   {
+    "position": 5,
+    "site_name": "docs.nvidia.com",
+    "snippet": "GCP NCCL network, tuner, profiler, and environment plugins for optimized multi-node communication.\n- On GCP hosts with the GCP NCCL plugins installed, NCCL telemetry is enabled by default",
+    "title": "vLLM Release 26.09 - NVIDIA Docs",
+    "url": "https://docs.nvidia.com/deeplearning/frameworks/vllm-release-notes/rel-26-09.html"
+   },
+   {
+    "position": 6,
+    "site_name": "feeder.co",
+    "snippet": "Provides release notes and updates for vLLM, a high-throughput serving engine for large language models, detailing new features, performance optimizations, ...",
+    "title": "Release notes from vllm RSS feed (github.com)",
+    "url": "https://feeder.co/discover/7021bd00b9/github-com-vllm-project-vllm-releases"
+   },
+   {
+    "date": "2026-11-16T23:47:49Z",
+    "position": 7,
+    "site_name": "tensorjournal.com",
+    "snippet": "# vLLM releases 0.34.0 with cache defaults and GPU runner changes\nThe minor release follows 0.33.0 and adds 10 models; vLLM also reports hardware-specific performance results.\nBy[Elena",
+    "title": "vLLM releases 0.34.0 with cache defaults and GPU runner changes",
+    "url": "https://tensorjournal.com/en/news/vllm-minor-release-mrv2-runner-changes"
+   },
+   {
+    "position": 8,
+    "site_name": "github.com",
+    "snippet": "**1,061 commits from 412 contributors (120 new).** Thank you!\n## TL;DR\n- **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!)\n- **Extensible KV cache is",
+    "title": "Releases \u00b7 vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm/releases"
+   },
+   {
+    "position": 9,
+    "site_name": "docs.nvidia.com",
+    "snippet": "vLLM Release Notes. These release notes describe the key features, software enhancements, improvements, and known issues for this release of vLLM.",
+    "title": "vLLM Release Notes",
+    "url": "https://docs.nvidia.com/deeplearning/frameworks/vllm-release-notes/index.html"
+   },
+   {
+    "position": 10,
+    "site_name": "docs.vllm.ai",
+    "snippet": "guides) cut host Engram memory by up to ~75% across P/D instances in 4-node A3 3P1D deployments; MegaMoE shared-expert fusion (`enable_fused_mc2=3`) with INT8 NZ weight reuse lifts A3 W4A8",
+    "title": "Release Notes - vLLM Ascend",
+    "url": "https://docs.vllm.ai/projects/ascend/en/latest/user_guide/release_notes.html"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

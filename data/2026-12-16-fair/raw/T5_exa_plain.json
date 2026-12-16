@@ -1,0 +1,112 @@
+{
+ "task": "T5",
+ "vendor": "exa",
+ "variant": "plain",
+ "utc": "2026-12-16T08:07:00+00:00",
+ "query": "Gemini 4 Carbon API price per million tokens",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 611,
+ "response": {
+  "requestId": "a8dc089694232d0ab884ea0bd096522e",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://cloud.google.com/model-garden/pricing",
+    "title": "Gemini platform pricing | Google Cloud",
+    "url": "https://cloud.google.com/model-garden/pricing",
+    "highlights": [
+     "Gemini platform model pricing\n\nThis page covers pricing for first-party Google generative AI models in Model Garden. Prices are listed in US Dollars (USD). If you pay in a currency other than USD, the prices listed in your currency on Cloud Platform SKUs apply.\n\nYou're charged only for requests that return a 200 response code. Requests returning any other response codes, such as 4xx and 5xx codes, aren't charged for the input or output.\n\n...\n\nGemini 4\n\n| Model | Type | Region | Price (/1M tokens) | Price (/1M tokens) * Cache read | Price (/1M tokens) Cache write |\n| --- | --- | --- | --- | --- | --- |\n\n...\n\n| Gemini 4 Carbon* through November 30, 2026 | Input (text, image, video, audio) | Global | $2.00 | $0.10 | N/A |\n| | | Non-global | $2.20 | $0.11 | N/A |\n| | Text output (response and reasoning) | Global | $10.00 | $10.00 | N/A |\n| | | Non-global | $11.00 | $11.00 | N/A |\n| Gemini 4 Carbon (Starting December 1, 2026), Gemini 4 Carbon Cyber Permissive | Input (text, image, video, audio) | Global | $4.00 | $0.20 | N/A |\n| | | Non-global | $4.40 | $0.22 | N/A |\n| | Text output (response and reasoning) | Global | $20.00 | $20.00 | N/A |\n| | | Non-global | $22.00 | $22.00 | N/A |\n\n...\n\n* Promotional pricing provided through 50% credits back on net spend on select models within a given period. Promotional pricing does not apply to Gemini 4 Argon Cyber Permissive, Gemini 4 Carbon Cyber Permissive and Gemini 4 Neon Cyber Permissive.\n\n** Gemini 4 can generate completions up to 1 million tokens in length. When a completion exceeds 32K tokens in length, users will be charged for retrievable token usage even if the request ultimately fails due to client or server timeouts. This will take effect on November 13 2026.\n\n*** Pricing for cache write effective January 12, 2027\n\n| Model | Type | Region | Price (/1M tokens) | Price (/1M tokens) * Cache read | Price (/1M tokens) Cache write |\n| --- | --- | --- | --- | --- | --- |\n\n...\n\n| Gemini 4 Carbon* through November 30, 2026 | Input (text, image, video, audio) | Global | $3.60 | $0.18 | N/A |\n| | | Non-global | $3.96 | $0.198 | N/A |\n| | Text output (response and reasoning) | Global | $18.00 | $18.00 | N/A |\n| | | Non-global | $19.80 | $19.80 | N/A |\n| Gemini 4 Carbon (Starting December 1, 2026), Gemini 4 Carbon Cyber Permissive | Input (text, image, video, audio) | Global | $7.20 | $0.36 | N/A |\n| | | Non-global | $7.92 | $0.396 | N/A |\n| | Text output (response and reasoning) | Global | $36.00 | $36.00 | N/A |\n| | | Non-global | $39.60 | $39.60 | N/A |\n\n...\n\n* Promotional pricing provided through 50% credits back on net spend on select models within a given period. Promotional pricing does not apply to Gemini 4 Argon Cyber Permissive, Gemini 4 Carbon Cyber Permissive and Gemini 4 Neon Cyber Permissive.\n\n...\n\n| Model | Type | Region | Price (/1M tokens) | Price (/1M tokens) * Cache read | Price (/1M tokens) Cache write |\n| --- | --- | --- | --- | --- | --- |\n\n...\n\n| Gemini 4 Carbon* through November 30, 2026 | Input (text, image, video, audio) | Global | $1.00 | $0.05 | N/A |\n| | | Non-global | $1.10 | $0.055 | N/A |\n| | Text output (response and reasoning) | Global | $5.00 | $5.00 | N/A |\n| | | Non-global | $5.50 | $5.50 | N/A |\n| Gemini 4 Carbon (Starting December 1, 2026), Gemini 4 Carbon Cyber Permissive | Input (text, image, video, audio) | Global | $2.00 | $0.10 | N/A |\n| | | Non-global | $2.20 | $0.11 | N/A |\n| | Text output (response and reasoning) | Global | $10.00 | $10.00 | N/A |\n| | | Non-global | $11.00 | $11.00 | N/A |\n\n...\n\n* Promotional pricing provided through 50% credits back on net spend on select models within a given period. Promotional pricing does not apply to Gemini 4 Argon Cyber Permissive, Gemini 4 Carbon Cyber Permissive and Gemini 4 Neon Cyber Permissive."
+    ],
+    "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png"
+   },
+   {
+    "id": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+    "title": "Gemini 4 Carbon - Gemini API | Google AI Studio",
+    "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+    "highlights": [
+     "# Gemini 4 Carbon\n\n...\n\n| id_card Model code | `gemini-4-carbon` |\n\n...\n\n| calendar_month Latest update | November 2026 |\n| id_card Model card | Model card |\n| paid Pricing | See Pricing below. |\n\nPricing\n\nGemini 4 Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.\n\nStandard\n\n| Feature | Free Tier | Paid Tier, per 1M tokens in USD |\n| --- | --- | --- |\n| Input price | Not available | $4.00 |\n| Output price (including thinking tokens) | Not available | $20.00 |\n| Context caching price | Not available | $0.20 Implicit caching only (explicit caching is not supported). |\n| Grounding with Google Search * | Not available | 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day). |\n| Grounding with Google Maps | Not available | 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries. |\n| Used to improve our products | Not available | No |\n\n * A customer-submitted request to Gemini may result in one or more queries to Google Search. You will be charged for each individual search query performed."
+    ],
+    "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+   },
+   {
+    "id": "https://openrouter.ai/google/gemini-4-carbon",
+    "title": "Gemini 4 Carbon - API Pricing & Benchmarks | OpenRouter",
+    "url": "https://openrouter.ai/google/gemini-4-carbon",
+    "highlights": [
+     "In / out price\n\n$4 / $20 per 1M\n\n...\n\n## Providers\n\nDifferent companies host the same model. OpenRouter routes your request to one of them based on the routing mode you pick: Balanced (price + speed), Nitro (fastest), or Floor (cheapest).\n\n...\n\n### Standard routing\n\nOpenRouter routes your requests to these providers.\n\n| Provider | Input /M | Output /M | Cache read /M | Audio cache /M | Latency | Throughput | Uptime |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Google AI Studio | $4.00 | $20.00 | $0.20 | $0.20 | 2.62 s | 49 tok/s | 99.84% |\n| Google Vertex | $4.00 | $20.00 | $0.20 | $0.20 | 5.57 s | 26 tok/s | 99.39% |"
+    ],
+    "image": "https://openrouter.ai/en-US/google/gemini-4-carbon/opengraph-image-vc0va0?e64ee705e9bb9143"
+   },
+   {
+    "id": "https://models.litellm.ai/models/gemini-4-carbon",
+    "title": "Gemini 4 Carbon API Pricing (Dec 2026): $4/$20 per 1M Tokens | LiteLLM",
+    "url": "https://models.litellm.ai/models/gemini-4-carbon",
+    "publishedDate": "2026-11-10T00:00:00.000Z",
+    "highlights": [
+     "# Gemini 4 Carbon API Pricing\n\nBy Google \u00b7 8 providers`gemini/gemini-4-carbon` Copy Compare\n\nInput / output\n\n$4.00 / $20.00 per 1M tokens\n\nCache read\n\n$0.20 / 1M\n\nContext\n\n1M tokens\n\nMax output\n\n1M tokens\n\nAdded\n\nNov 10, 2026\n\nAs of December 15, 2026, Gemini 4 Carbon costs $4.00 per 1M input tokens and $20.00 per 1M output tokens on Google AI Studio, with cache reads at $0.20 per 1M tokens. Across 8 providers on LiteLLM, the input price ranges from $2.00 to $5.00. It has a 1,048,576-token context window and returns up to 1,048,576 tokens per response.\n\nPrices updated December 9, 2026 Checked December 15, 2026\n\n## Gemini 4 Carbon pricing by provider\n\n8 listings across 8 providers. Token prices are in US dollars per 1M tokens. The highlighted row is the price quoted above.\n\nGemini 4 Carbon prices by provider in US dollars, token prices per 1M tokens, as of December 15, 2026. Source: LiteLLM model price file.\n\n| Provider | Model name in LiteLLM | Input | Output | Cache read | Cache write | Batch in | Batch out | Context |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Google AI Studio | `gemini/gemini-4-carbon` | $4.00 | $20.00 | $0.20 | \u2013 | $2.00 | $10.00 | 1M |\n| Databricks | `databricks/databricks-gemini-4-carbon` | $5.00 | $25.00 | $0.25 | $5.00 | \u2013 | \u2013 | 1M |\n| GitHub Copilot | `github_copilot/gemini-4-carbon` | $4.00 | $20.00 | $0.20 | \u2013 | \u2013 | \u2013 | 200K |\n| GMI Cloud | `gmi/google/gemini-4-carbon` | $2.00 | $10.00 | $0.10 | \u2013 | \u2013 | \u2013 | 1M |\n| Google Vertex AI | `vertex_ai/gemini-4-carbon` | $4.00 | $20.00 | $0.20 | \u2013 | $2.00 | $10.00 | 1M |\n| Perplexity | `perplexity/google/gemini-4-carbon` | $4.00 | $20.00 | $0.20 | \u2013 | \u2013 | \u2013 | \u2013 |\n| Perplexity Orchestrator | `perplexity_orchestrator/google/gemini-4-carbon` | $4.00 | $20.00 | $0.20 | \u2013 | \u2013 | \u2013 | 1M |\n| Replicate | `replicate/google/gemini-4-carbon` | $4.00 | $20.00 | \u2013 | \u2013 | \u2013 | \u2013 | 1M |"
+    ],
+    "image": "https://models.litellm.ai/og/models/gemini-4-carbon.png?v=c7119d0076"
+   },
+   {
+    "id": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+    "title": "What's new in Gemini 4 Carbon - Gemini API | Google AI Studio",
+    "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+    "highlights": [
+     "Pricing\n\nGemini 4 Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.\n\nStandard\n\n| Feature | Free Tier | Paid Tier, per 1M tokens in USD |\n| --- | --- | --- |\n| Input price | Not available | $4.00 |\n| Output price (including thinking tokens) | Not available | $20.00 |\n| Context caching price | Not available | $0.20 Implicit caching only (explicit caching is not supported). |\n| Grounding with Google Search * | Not available | 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day). |\n| Grounding with Google Maps | Not available | 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries. |\n| Used to improve our products | Not available | No |\n\n * A customer-submitted request to Gemini may result in one or more queries to Google Search. You will be charged for each individual search query performed."
+    ],
+    "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+   },
+   {
+    "id": "https://llmpricing.dev/m/google/gemini-4-carbon/",
+    "title": "Gemini 4 Carbon pricing | LLM Pricing",
+    "url": "https://llmpricing.dev/m/google/gemini-4-carbon/",
+    "highlights": [
+     "Input / output per 1M tokens\n\nOfficial price\u00b7 Google $4.00 / $20.00 Blended $8.00 \u00b7 Cache read $0.20\n\n...\n\nGemini 4 Carbon by ... Public prices are shown for 31 of them. Its official list price is $4.00 per 1M input tokens and $20.00 per 1M output tokens."
+    ],
+    "image": "https://llmpricing.dev/og.png"
+   },
+   {
+    "id": "https://vercel.com/ai-gateway/models/google/gemini-4-carbon",
+    "title": "Gemini 4 Carbon API, Pricing & Playground | Vercel AI Gateway",
+    "url": "https://vercel.com/ai-gateway/models/google/gemini-4-carbon",
+    "highlights": [
+     "## Copy link to heading Providers and pricing\n\nGoogle Gemini 4 Carbon costs $4 per 1M input tokens and $20 per 1M output tokens on Vercel AI Gateway. Cached input costs $0.20 per 1M tokens.\n\n...\n\nGoogle Gemini 4 ... Cached input costs $0.20 per 1M tokens."
+    ],
+    "image": "https://vercel.com/api/model-og?name=Gemini+4+Carbon&subtitle=google%2Fgemini-4-carbon&model=gemini-4-carbon&v=2"
+   },
+   {
+    "id": "https://overfeed.news/model-prices/google/gemini-4-carbon",
+    "title": "Gemini 4 Carbon API price \u2014 overfeed.news",
+    "url": "https://overfeed.news/model-prices/google/gemini-4-carbon",
+    "highlights": [
+     "# Gemini 4 Carbon API price\n\nBy Google. $4.00 per million input tokens, $20.00 per million output tokens on OpenRouter. Collected December 16, 2026.\n\ngoogle/gemini-4-carbon Closed weights\n\nInput /M tokens\n\n$4.00\n\nOutput /M tokens\n\n$20.00\n\n...\n\nDecember 2,"
+    ]
+   },
+   {
+    "id": "https://www.ailyre.com/prices/models/gemini-4-carbon/en/",
+    "title": "Gemini 4 Carbon pricing: compare API providers \u00b7 Ailyre",
+    "url": "https://www.ailyre.com/prices/models/gemini-4-carbon/en/",
+    "highlights": [
+     "## Original APIs and platform prices\n\nGoogle \u00b7 Gemini API Original API Official pricing \u2197\n\nStandard \u00b7 Global \u00b7 standard Input US$4 Output US$20 Cache US$0.2 USD / million tokens$4.00 \u00b7 $20.00\n\nOther conditions / tiers\n\n...\n\nUpdated: 2026-12-15 00:17 UTC"
+    ]
+   },
+   {
+    "id": "https://tokendepot.co/pricing/google/gemini-4-carbon/",
+    "title": "Gemini 4 Carbon API pricing, up to 50% off | TokenDepot",
+    "url": "https://tokendepot.co/pricing/google/gemini-4-carbon/",
+    "highlights": [
+     "## The price\n\nGemini 4 Carbon: the TokenDepot price and Google\u2019s official price, in USD per 1M tokens.\n\n| USD per 1M tokens | TokenDepot price | Google\u2019s official price |\n| --- | --- | --- |\n| Input | $2.00 | $4.00 |\n| Output | $10.00 | $20.00 |\n\nWhich"
+    ],
+    "image": "https://tokendepot.co/og.png"
+   }
+  ],
+  "searchTime": 491.5,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

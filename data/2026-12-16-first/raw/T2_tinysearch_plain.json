@@ -1,0 +1,92 @@
+{
+ "task": "T2",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T07:41:29+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 764,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "results": [
+   {
+    "date": "2026-12-16T01:36:42Z",
+    "position": 1,
+    "site_name": "uptizm.com",
+    "snippet": "started at 15:50 UTC and has continued for 42 minutes. The official status page reports degraded availability for Pull Requests and degradation affecting Webhooks, API Requests and Issues; public",
+    "title": "Is GitHub down?",
+    "url": "https://uptizm.com/status/github"
+   },
+   {
+    "position": 2,
+    "site_name": "docs.github.com",
+    "snippet": "Missing webhook deliveries. If you are not receiving the webhook deliveries that you expect, you should identify the point at which the delivery is missing.",
+    "title": "Troubleshooting webhooks",
+    "url": "https://docs.github.com/en/webhooks/testing-and-troubleshooting-webhooks/troubleshooting-webhooks"
+   },
+   {
+    "date": "Aug 17, 2026",
+    "position": 3,
+    "site_name": "www.techspot.com",
+    "snippet": "GitHub is experiencing a widespread outage this morning affecting many of the services. Webhooks, and Copilot.",
+    "title": "GitHub is down again, and this time it's hitting almost everything",
+    "url": "https://www.techspot.com/news/113514-github-down-again-time-hitting-almost-everything.html"
+   },
+   {
+    "position": 4,
+    "site_name": "githubstatus.com",
+    "snippet": "UTC, GitHub Actions workflows were delayed or did not start. Webhook delivery, notifications, search updates, code scanning results, and Projects automations were also delayed. Actions recovered by",
+    "title": "Subscribe to Incident",
+    "url": "https://githubstatus.com/incidents/3frb6d8ttxj6"
+   },
+   {
+    "position": 5,
+    "site_name": "githubstatus.com",
+    "snippet": "Customers encountered errors or delays using Git operations over SSH, Issues, Pull Requests, Actions, Webhooks, and the GitHub API. Between 15:43 and 16:21 UTC, server errors averaged 3.92%",
+    "title": "GitHub Status",
+    "url": "https://githubstatus.com/incidents/gnftqj9htp0g.json"
+   },
+   {
+    "position": 6,
+    "site_name": "www.githubstatus.com",
+    "snippet": "Get webhook notifications whenever GitHub creates an incident, updates an ... had a major outage. had a partial outage. Related. No incidents or ...",
+    "title": "GitHub Status",
+    "url": "https://www.githubstatus.com/"
+   },
+   {
+    "position": 7,
+    "site_name": "status.ubicloud.com",
+    "snippet": "We are currently investigating degraded availability affecting GitHub Actions, GitHub Pages and Webhooks. Customers may experience delays in workflow processing ...",
+    "title": "Degraded availability for GitHub Actions, GitHub Pages and Webhooks",
+    "url": "https://status.ubicloud.com/cmvffpp2p1hbw0ks8ecgqmnkr"
+   },
+   {
+    "date": "2026-11-30T13:25:42Z",
+    "position": 8,
+    "site_name": "statusgator.com",
+    "snippet": "### GitHub Webhooks is up\n### GitHub Webhooks outage reports\n2 outage reports in the last 24 hours\n\nNov 30, 1:07 PM \u2022 24 minutes ago",
+    "title": "GitHub Webhooks Status. Check if GitHub Webhooks is down or having an outage. | StatusGator",
+    "url": "https://statusgator.com/services/github/webhooks"
+   },
+   {
+    "date": "2026-12-15T15:16:51Z",
+    "position": 9,
+    "site_name": "flarewarden.com",
+    "snippet": "source code during an outage. This includes GitHub Actions, but also external services like Vercel, Netlify, and CircleCI that use GitHub webhooks. Deployments will resume once GitHub is back online.",
+    "title": "Is GitHub Down? Live Status From 6 Regions | FlareWarden",
+    "url": "https://flarewarden.com/status/github"
+   },
+   {
+    "date": "2026-12-10T17:27:45Z",
+    "position": 10,
+    "site_name": "microsoftradar.com",
+    "snippet": "\u00b7 21 h 18 min \u00b7 since 16 Sep3\n\n| 2 Dec | Major outage \u00b7 4 h 25 min [Incident with Webhooks and Actions](https://microsoftradar.com/incidents/github-121bhnw0ptrb-incident-with-webhooks-and-actions/) |",
+    "title": "Is GitHub webhooks down? Live status \u2013 MicrosoftRadar",
+    "url": "https://microsoftradar.com/status/github-webhooks"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

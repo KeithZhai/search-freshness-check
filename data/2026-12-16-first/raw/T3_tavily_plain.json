@@ -1,0 +1,100 @@
+{
+ "task": "T3",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:41:43+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 828,
+ "response": {
+  "query": "LangChain Python latest release version",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.developersdigest.tech/agent-frameworks/langchain",
+    "title": "LangChain (agents): features, install and latest version (Oct 2026)",
+    "score": 0.79865825,
+    "content": "# LangChain (agents): features, install and latest version\nLangChain (agents) is an AI agent framework maintained by LangChain Inc. As its docs describe it: LangChain is a framework for building agents and LLM-powered applications whose create\\_agent function provides a configurable agent harness of model, tools, prompt, and middleware, built on top of LangGraph. It supports Python and TypeScript. License: MIT. Latest releases: Python package langchain 1.4.6 (October 14, 2026) and TypeScript package langchain 1.5.18 (October 16, 2026). [...] Homepage - Source on GitHub - License - In our tools directory\n\nLanguages\n\n2\n\nLatest Python\n\n1.4.6\n\nReleased\n\n2026-10-14\n\nFeatures documented\n\n9 of 10\n\n## Install\n\nCopied verbatim from the page linked under each command.\n\n### Python\n\n`pip install -U langchainuv add langchain`\n\n### TypeScript\n\n`npm install langchain @langchain/core`\n\n## Quickstart\n\nThe first example from the official docs, unchanged. It may need an API key for the model provider it calls. [...] \n## Features\nWhat the LangChain (agents) docs say it supports. Not stated means the docs do not say either way.\n| LangChain (agents) documented features, each with its source |  |  |\n|---|---|---|\n| License | MIT | github.com/langchain-ai/langchain/blob/master/LICENSE |\n| Latest Python release | langchain 1.4.6October 14, 2026 | pypi.org/project/langchain/1.4.6 |\n| Latest TypeScript release | langchain 1.5.18October 16, 2026 | npmjs.com/package/langchain/v/1.5.18 |",
+    "raw_content": null,
+    "id": "e7fcc7-00"
+   },
+   {
+    "url": "https://whatisthelatest.ai/latest/langchain",
+    "title": "Latest LangChain version: langchain-core==1.7.3 (Oct 29)",
+    "score": 0.7849791,
+    "content": "Last updated\n\nHome / Latest answers / LangChain\n\nAnswerChecked\n\n# What is the latest version of LangChain?\n\nThe latest stable release of LangChain is langchain-core==1.7.3, published Oct 29, 2026.\n\nSource: GitHub releases for langchain-ai/langchain. Made by LangChain.\n\n## What changed in recent LangChain releases?\n\nThese are the newest LangChain releases from its GitHub releases page, newest first, with each version linked to its release notes and its publish date. [...] \n| Version | Published |\n| --- | --- |\n| langchain-core==1.7.3 | Oct 29, 2026 |\n| langchain-core==1.7.2 | Oct 29, 2026 |\n| langchain-core==1.7.1 | Oct 28, 2026 |\n| langchain-anthropic==1.7.7 | Oct 27, 2026 |\n| langchain-openai==1.7.3 | Oct 26, 2026 |\n| langchain-core==1.7.0 | Oct 22, 2026 | [...] \n\n## Questions\nWhat is the latest version of LangChain?\n\nAs of Oct 30, 2026, the latest stable release of LangChain is langchain-core==1.7.3, published on GitHub on Oct 29, 2026.\n\nWhat was the previous LangChain release?\n\nThe release before langchain-core==1.7.3 was langchain-core==1.7.2, published Oct 29, 2026.\n\nWhere does this answer come from?\n\nThe GitHub releases for langchain-ai/langchain, checked every two hours. Pre-releases and nightlies are left out.",
+    "raw_content": null,
+    "id": "f2db74-01"
+   },
+   {
+    "url": "https://vibecodingturkey.com/releases/langchain",
+    "title": "LangChain (Python) changelog: latest version 1.5.2 | VCT",
+    "score": 0.7839885,
+    "content": "# LangChain (Python) changelog and latest version\nThe latest version of LangChain (Python) is 1.5.2, released on November 18, 2026.\n\nRepository description: The agent engineering platform.\n\nLatest version\n\n1.5.2\n\nReleased\n\nNovember 18, 202619 days ago\n\nReleases in last 30 days\n\n4\n\nTypical gap between releases\n\n5.8 days\n\nLicense\n\nMIT [...] \n## Last 20 releases\n| Version | Date | Flags |\n|---|---|---|\n| 1.5.2 | November 18, 2026 |  |\n| 1.5.1 | November 18, 2026 |  |\n| 1.5.0 | November 11, 2026 |  |\n| 1.4.10 | November 10, 2026 |  |\n| 1.4.9 | November 4, 2026 |  |\n| 1.4.8 | November 2, 2026 |  |\n| 1.4.7 | October 21, 2026 |  |\n| 1.4.6 | October 14, 2026 |  |\n| 1.4.5 | October 12, 2026 |  |\n| 1.4.4 | October 8, 2026 |  | [...] \n| 1.4.3 | September 28, 2026 |  |\n| 1.4.2 | September 18, 2026 |  |\n| 1.4.1 | September 16, 2026 |  |\n| 1.4.0 | September 3, 2026 |  |\n| 1.3.18 | August 27, 2026 |  |\n| 1.3.17 | August 25, 2026 |  |\n| 1.3.16 | August 20, 2026 |  |\n| 1.3.15 | August 11, 2026 |  |\n| 1.3.14 | July 16, 2026 |  |\n| 1.3.13 | July 10, 2026 |  |",
+    "raw_content": null,
+    "id": "cb6a13-02"
+   },
+   {
+    "url": "https://machinenotes.com/releases/langchain",
+    "title": "LangChain latest version and release history | Machine Notes",
+    "score": 0.7554566,
+    "content": "# LangChain releases\nEvery new version of LangChain we have recorded from its GitHub releases, newest first. Version names, dates and links; the release notes stay on GitHub.\n\nAs of 13 Dec 2026, the latest LangChain release was langchain==1.6.0, published on 10 Dec 2026. We have recorded 13 releases since 12 Oct 2026.\n\n13 Dec 2026, 18:23 UTCSource:\n\nlangchain-ai/langchain on GitHub\n\nLatest release\n\nlangchain==1.6.0\n\nPublished\n\nRepository\n\nlangchain-ai/langchain\n\nReleases recorded [...] \n13\n| Tool | Release | Published |\n|---|---|---|\n| LangChainlangchain-ai/langchain | langchain==1.5.0 | Nov 11 |\n| LangChainlangchain-ai/langchain | langchain==1.4.10 | Nov 10 |\n| LangChainlangchain-ai/langchain | langchain==1.4.9 | Nov 4 |\n| LangChainlangchain-ai/langchain | langchain==1.4.8 | Nov 2 |\n| LangChainlangchain-ai/langchain | langchain==1.4.7 | Oct 21 |\n| LangChainlangchain-ai/langchain | langchain==1.4.6 | Oct 14 |\n| LangChainlangchain-ai/langchain | langchain==1.4.5 | Oct 12 | [...] \n\n## About LangChain releases\n### What is the latest version of LangChain?\nAs of 13 Dec 2026, the newest LangChain release on GitHub is langchain==1.6.0 published on 10 Dec 2026, 3 days before our last check. By its version number, langchain==1.6.0 is a minor release after langchain==1.5.3.",
+    "raw_content": null,
+    "id": "bff7c4-03"
+   },
+   {
+    "url": "https://www.aiagentsinfo.com/blog/langgraph-release-date-latest-version",
+    "title": "LangGraph Release Date and Latest Version: 1.2.24, Shipped November 20, 2026 \u00b7 AI Agents Info",
+    "score": 0.7550956,
+    "content": "# LangChain release dates, for the same conversation\n| Package | First release | 1.0.0 | Latest on Dec 1, 2026 |\n|---|---|---|---|\n| langchain | 0.0.1, October 25, 2022 | October 17, 2025 | 1.5.2, November 18, 2026 |\n| langchain-core |  |  | 1.8.5, November 25, 2026 |\n| langgraph | 0.0.8, January 8, 2024 | October 17, 2025 | 1.2.24, November 20, 2026 | [...] \nOther LangChain minor lines: 1.1.0 (November 24, 2025), 1.2.0 (December 15, 2025), 1.3.0 (May 12, 2026), 1.4.0 (September 3, 2026) and 1.5.0 (November 11, 2026).\n\n## The Python 3.10 catch\n\nThis is the detail I'd want someone to tell me before a Monday deploy. langchain 1.5.0 \"drops support for Python 3.10,\" and so does langchain-core 1.8.0. LangGraph didn't. langgraph 1.2.24 still declares `requires-python >=3.10`. [...] \n# FAQ\n## When was LangChain released?\nLangChain's first PyPI release, 0.0.1, is dated October 25, 2022. LangChain 1.0.0 shipped October 17, 2025. The latest langchain release on December 1, 2026 is 1.5.2 from November 18, 2026, and the latest langchain-core is 1.8.5 from November 25, 2026.",
+    "raw_content": null,
+    "id": "c363da-04"
+   },
+   {
+    "url": "https://generalistprogrammer.com/tutorials/langchain-python-package-guide",
+    "title": "langchain Python Guide [2025] | PyPI Tutorial",
+    "score": 0.7399865,
+    "content": "# Langchain: AI Library Guide 2025\nMore Python Packages tutorialsOpen the topic hubCheck the programming glossaryBrowse the complete site directory\n\n## What is langchain?\n\nlangchain is Building applications with LLMs through composability. It's one of the most widely used packages in the Python ecosystem for developers building modern Python applications.\n\nQuick Stats:\n- \ud83d\udce6 Package: `langchain`\n- \ud83d\udccb Latest Version: 1.0.5\n- \ud83d\udc0d Python Version: &lt;4.0.0,&gt;=3.10.0\n- \ud83d\udcdc License: MIT\n- \ud83d\udd17 Repository: \n- \ud83c\udf10 Homepage: [...] \n## Frequently Asked Questions\nQ: Is langchain maintained? A: Yes, the latest version is 1.0.5. See the repository for recent activity.\n\nQ: Can I use langchain in production? A: Yes! The package is stable and actively maintained.\n\nQ: Does langchain work with Python 3.11+? A: Check the supported Python versions: &lt;4.0.0,&gt;=3.10.0. Most modern packages support Python 3.8+.",
+    "raw_content": null,
+    "id": "003d1b-05"
+   },
+   {
+    "url": "https://www.gradually.ai/en/changelogs/langchain",
+    "title": "LangChain Changelog (December 2026)",
+    "score": 0.6997676,
+    "content": "# LangChain\n## Latest Releases (68)\n### Show moreShow less\n- &gt; \\[!WARNING] &gt; Python 3.10 support will be dropped in \\`langchain-core\\` 1.8.0 and \\`langchain\\` 1.5.0. The current minor versions are the last to support Python 3.10. Please upgrade to Python 3.11 or later. Changes since langchain==1.4.7 chore(langchain): bump langchain-core (#41640)\n- release(langchain): 1.4.8 (#41636)\n- revert: patch vulnerable integration dependencies (#41481)\n- chore(infra): relax third-party dependency upper bounds (#41407) [...] \n- release(langchain): 1.3.16 (#39806)\n- feat(core): add standard model exception types (#39538)\n- feat(langchain): support custom token\\_counter in ContextEditingMiddleware (#39754)\n- fix(langchain): re-raise non-retryable exceptions in ModelRetryMiddleware (#38960)\n- chore(langchain): update docs on error handling for json schema (#39632)\n- fix(langchain): preserve final repeated schema ordering (#39284)\nAugust 11, 2026\n\nChanges since langchain==1.3.14 [...] \n- release(langchain): 1.3.8 (#38096)\n- style(core,langchain,langchain-classic,partners): replace double backticks in docstrings (#38095)\n- release(core): 1.4.6 (#38061)\n- chore(langchain): add overloads to `create_agent` (#34309)\n- chore(infra): bump mypy to 2.1 and unify type-check config across the monorepo (#36470)",
+    "raw_content": null,
+    "id": "e67197-06"
+   },
+   {
+    "url": "https://patchwiredaily.com/r/langchain/1.4.8.html",
+    "title": "LangChain 1.4.8 release notes (Nov 2, 2026) | Patchwire",
+    "score": 0.6784335,
+    "content": "\u26a1Patchwire\n\nReleasesAI newsWeeklyTracker\n\nLangChain \u203a LangChain\n\n# LangChain 1.4.8\n\nLangChain \u00b7 SDK / library \u00b7 langchain==1.4.8 \u00b7 Released Nov 2, 2026\n\nView official release notes \u2197 Copy link\n\nWarning Python 3.10 support will be dropped in langchain-core 1.8.0 and langchain 1.5.0. The current minor versions are the last to support Python 3.10. Please upgrade to Python 3.11 or later. Changes since langchain==1.4.7\u2026",
+    "raw_content": null,
+    "id": "c4c55f-07"
+   },
+   {
+    "url": "https://www.piwheels.org/project/langchain",
+    "title": "piwheels - langchain",
+    "score": 0.66725606,
+    "content": "# piwheels\n## langchain\n### Releases\n| Version | Released | Bookworm Python 3.11 | Trixie Python 3.13 | Files |\n| --- | --- | --- | --- | --- |\n| 1.4.9 | 2026-11-04 |\n| 1.4.8 | 2026-11-02 |\n| 1.4.7 | 2026-10-21 |\n| langchain-1.4.7-py3-none-any.whl (167 KB) |\n| 1.4.6 | 2026-10-14 |\n| langchain-1.4.6-py3-none-any.whl (166 KB) |\n| 1.4.5 | 2026-10-12 |\n| langchain-1.4.5-py3-none-any.whl (162 KB) |\n| 1.4.4 | 2026-10-08 |\n| langchain-1.4.4-py3-none-any.whl (161 KB) |\n| 1.4.3 | 2026-09-28 | [...] \n| langchain-1.3.17-py3-none-any.whl (144 KB) |\n| 1.3.16 | 2026-08-20 |\n| langchain-1.3.16-py3-none-any.whl (144 KB) |\n| 1.3.15 | 2026-08-11 |\n| langchain-1.3.15-py3-none-any.whl (144 KB) |\n| 1.3.14 | 2026-07-16 |\n| langchain-1.3.14-py3-none-any.whl (136 KB) |\n| 1.3.13 | 2026-07-10 |\n| langchain-1.3.13-py3-none-any.whl (134 KB) |\n| 1.3.12 | 2026-07-08 | [...] \n| 1.2.18 | 2026-05-08 |\n| langchain-1.2.18-py3-none-any.whl (111 KB) |\n| 1.2.17 | 2026-04-30 |\n| langchain-1.2.17-py3-none-any.whl (110 KB) |\n| 1.2.16 | 2026-04-29 |\n| langchain-1.2.16-py3-none-any.whl (110 KB) |\n| 1.2.15 | 2026-04-03 |\n| langchain-1.2.15-py3-none-any.whl (110 KB) |\n| 1.2.14 | 2026-03-31 |\n| langchain-1.2.14-py3-none-any.whl (110 KB) |",
+    "raw_content": null,
+    "id": "1e547c-08"
+   },
+   {
+    "url": "https://patchwiredaily.com/tools/langchain.html",
+    "title": "LangChain changelog & release notes \u2014 latest LangChain updates | Patchwire",
+    "score": 0.6532375,
+    "content": "# LangChain changelog & release notes\n## Latest LangChain version\nThe latest LangChain version Patchwire has seen is 0.0.2, released Nov 5, 2026. Official release notes \u2192\n\n## Get new LangChain releases by email\n\nEvery AI dev-tool release, including LangChain, in one short email each morning. Free. The digest is launching soon; join the list to get it from day one.\n\nSubscribe\n\nBy subscribing you agree to our Terms and Privacy Policy. Unsubscribe anytime.\n\n## Thursday, Nov 5\n\nLC\n\nLangChainLangChain \u00b7 SDK / library\n\n2 updates [...] \n## Wednesday, Nov 4\n6 updates\n\nlangchain-fireworks==1.7.2Copy link\n\nChanges since langchain-fireworks==1.7.1 fix(fireworks): report streamed token usage once ( #41693 ) release(fireworks): 1.7.2 ( #41690 ) fix(fireworks): report the served model\u2026\n\nlangchain==1.4.9Copy link\n\nChanges since langchain==1.4.8 release(langchain): 1.4.9 ( #41684 ) chore(deps): require langchain-core =1.7.5 for refusal handling ( #41682 ) feat(core): standardize model\u2026\n\nlangchain-openai==1.7.4Copy link [...] Changes since langchain-core==1.7.4 release(core): 1.7.5 ( #41665 ) feat(core): translate Gemini safety blocks to refusal content blocks ( #41658 ) fix(core): end tool run on\u2026\n\nlangchain-typesafe==0.0.1Copy link\n\nInitial release release(typesafe): 0.0.1 ( #41650 ) chore(infra): relax third-party dependency upper bounds ( #41407 ) chore(deps): bump certifi from 2026.7.22 to 2026.10.19 in\u2026\n\n## Monday, Nov 2\n\nLC\n\nLangChainLangChain \u00b7 SDK / library\n\n2 updates\n\nlangchain-anthropic==1.7.9Copy link",
+    "raw_content": null,
+    "id": "01be2a-09"
+   }
+  ],
+  "response_time": 0.6,
+  "request_id": "517b509f-98ba-4835-9357-701b3140be4e"
+ }
+}

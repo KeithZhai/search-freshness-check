@@ -1,0 +1,110 @@
+{
+ "task": "T3",
+ "vendor": "exa",
+ "variant": "plain",
+ "utc": "2026-12-16T07:44:36+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 996,
+ "response": {
+  "requestId": "449a3da8ee02bfae3eca844208d9cb60",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://pypi.org/project/langchain/",
+    "title": "langchain v1.7.0",
+    "url": "https://pypi.org/project/langchain/",
+    "highlights": [
+     "# langchain v1.7.0\n\nBuilding applications with LLMs through composability\n\n- License: MIT\n- Python: <4.0.0,>=3.11.0\n- Package URL: https://pypi.org/project/langchain/\n\n...\n\n## Version History\n\n| Version | Uploaded | Type | Yanked |\n| --- | --- | --- | --- |\n| 1.7.0 | 2026-12-15T00:01:11.119728Z | sdist | no |\n| 1.6.0 | 2026-12-10T21:19:46.177251Z | sdist | no |\n| 1.5.3 | 2026-12-09T02:15:38.255317Z | sdist | no |"
+    ]
+   },
+   {
+    "id": "https://github.com/langchain-ai/langchain/releases",
+    "title": "Releases \u00b7 langchain-ai/langchain \u00b7 GitHub",
+    "url": "https://github.com/langchain-ai/langchain/releases",
+    "highlights": [
+     "Releases \u00b7 langchain-ai/langchain \u00b7 GitHub\n\n# Releases\n\n## langchain==1.7.0\n\nlangchain==1.7.0\n\ngithub-actions released this \n\n 15 Dec 00:01 \n\n langchain==1.7.0 \n\n `10e4924`\n\n \n\n \n\n This commit was created on GitHub.com and signed with GitHub\u2019s verified signature. \n\nGPG key ID: B5690EEEBB952194\n\n \n\nVerified \n\nLearn about vigilant mode. \n\nChanges since langchain==1.6.0\n\nrelease(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#42405) fix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)"
+    ],
+    "image": "https://repository-images.githubusercontent.com/552661142/1655d21d-7b6c-4ee2-a08b-cd6d4bb756ec"
+   },
+   {
+    "id": "https://releasealert.dev/pypi/langchain",
+    "title": "langchain on Python Package Index | Release Alert",
+    "url": "https://releasealert.dev/pypi/langchain",
+    "highlights": [
+     "# langchain\n\npypi.org\n\nReleases 535\n\nFrequency 3 days 2 hours \n\nLast Release about 9 hours ago\n\nLast Checked less than a minute ago\n\nBuilding applications with LLMs through composability\n\n| Version | Date | Stability Stability is determined by the version string and may be inaccurate. |\n| --- | --- | --- |\n| 1.7.0 Stable | Dec 15, 2026 | Stable |\n| 1.6.0 Stable | Dec 10, 2026 | Stable |"
+    ],
+    "image": "https://releasealert.dev/og/project/pypi/langchain.png?v=1.7.0"
+   },
+   {
+    "id": "https://pyspect.com/package-profile/langchain",
+    "title": "Package profile for langchain | PySpect",
+    "url": "https://pyspect.com/package-profile/langchain",
+    "highlights": [
+     "# langchain\n\n...\n\n- Documentation:\n\n...\n\n- Source: https://github.com/langchain-ai/langchain\n- Number of releases: 535\n- First release: 0.0.1 on 2022-10-25\n- Latest release: 1.7.0 on 2026-12-15\n- Latest release size: 183.0 KB (pure Python wheel)"
+    ]
+   },
+   {
+    "id": "https://docs.langchain.com/oss/python/releases/changelog",
+    "title": "Changelog - Docs by LangChain",
+    "url": "https://docs.langchain.com/oss/python/releases/changelog",
+    "highlights": [
+     "Dec 10, 2026\n\n## `langchain` v1.6.0\n\n- Tool search (beta): `ToolSearchMiddleware` lets agents discover tools on demand instead of sending every tool schema up front. Use keyword or embedding search on the client, or native search on supported Anthropic and"
+    ],
+    "image": "https://langchain-5e9cc07a.mintlify.site/_mintlify/api/og/v2?division=Releases&title=Changelog&description=Log+of+updates+and+improvements+to+our+Python+packages&theme=a9d18b8832e36273071db27d&signature=21fcd1da4b3822f26bc14b8793690bd5e791b5b4c483e695d9956aff2e888929"
+   },
+   {
+    "id": "https://freedom.tech/project/langchain/",
+    "title": "LangChain release history | Freedom.Tech",
+    "url": "https://freedom.tech/project/langchain/",
+    "highlights": [
+     "today Latest\n\n## Release history\n\n AI release Dec 15, 2026 \n\n### langchain== 1.7.0\n\nLangChain 1.7.0 improves middleware performance, deprecates v3 event streaming hooks, and fixes PII redaction timing in middleware output\n\n...\n\n### langchain== 1.6.0\n\nLangC"
+    ],
+    "image": "https://freedom.tech/og/default.png"
+   },
+   {
+    "id": "https://www.gradually.ai/en/changelogs/langchain/",
+    "title": "LangChain Changelog (December 2026)",
+    "url": "https://www.gradually.ai/en/changelogs/langchain/",
+    "highlights": [
+     "Recently checked\n\nLast checked against an official source: Dec 16, 2026, 04:01 AM GMT+1\n\nOpen official changelog source\n\nCollection from official sources is limited. Earlier releases may be missing. This page does not claim a complete version history.\n\nLatest Version: v1.7.0\n\nSource: GitHub Releases\n\n## Latest Releases (69)\n\nv1.7.0 New\n\n### langchain==1.7.0\n\nDecember 15, 2026\n\nChanges since langchain==1.6.0\n\n- release(langchain): 1.7.0 (#42480)"
+    ],
+    "image": "https://www.gradually.ai/images/og/default-og.webp"
+   },
+   {
+    "id": "https://depkeep.com/support/langchain",
+    "title": "LangChain (Python) \u2013 Support, CVEs & Health \u2013 DepKeep",
+    "url": "https://depkeep.com/support/langchain",
+    "highlights": [
+     "Python Machine Learning MIT Latest: langchain==1.7.0 \n\n# LangChain\n\nFramework for\n\n...\n\n## Project Health at a Glance\n\nLive data from GitHub and PyPI, updated daily.\n\n...\n\n\ud83d\udce6 langchain==1.7.0 Latest Release \u00b7 Yesterday\n\n...\n\nData last fetched: 2026-12-15"
+    ],
+    "image": "https://depkeep.com/assets/images/og-image.png"
+   },
+   {
+    "id": "https://data.safetycli.com/packages/pypi/langchain/changelog",
+    "title": "langchain Changelog",
+    "url": "https://data.safetycli.com/packages/pypi/langchain/changelog",
+    "highlights": [
+     "langchain Changelog\n\n# Langchain\n\nLatest version: v1.7.0\n\n Safety actively analyzes 1092046 Python packages for vulnerabilities to keep your\n\n...\n\n## 4.0.0\n\n...\n\n### Releases\n\nHas known vulnerabilities\n\n- 4.0.0 \n- 4.0.0b5 \n- 1.7.0 \n- 1.6.0 \n- 1.6.0a1"
+    ]
+   },
+   {
+    "id": "https://labledgerdesk.pages.dev/lab/langchain/",
+    "title": "LangChain \u2014 Lab Ledger Desk",
+    "url": "https://labledgerdesk.pages.dev/lab/langchain/",
+    "highlights": [
+     "# LangChain\n\nOfficial GitHub releases.\n\nlangchain==1.7.0\n\n2026-12-15 UTC LAUNCH LangChain AGENTS\n\nChanges since langchain==1.6.0 release(langchain): 1.7.0 ( #42480 ) perf(langchain): skip scrubbing omitted middleware inputs ( #42462 ) feat(langchain):"
+    ],
+    "image": "https://labledgerdesk.pages.dev/og.jpg"
+   }
+  ],
+  "searchTime": 829.7,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "task": "T2",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T07:41:34+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 1543,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "results": [
+   {
+    "date": "2026-12-16T01:36:42Z",
+    "position": 1,
+    "site_name": "uptizm.com",
+    "snippet": "started at 15:50 UTC and has continued for 42 minutes. The official status page reports degraded availability for Pull Requests and degradation affecting Webhooks, API Requests and Issues; public",
+    "title": "Is GitHub down?",
+    "url": "https://uptizm.com/status/github"
+   },
+   {
+    "date": "3 days ago",
+    "position": 2,
+    "site_name": "www.host-tracker.com",
+    "snippet": "Is GitHub down right now? Live checks from 300+ locations, GitHub's official status page incidents and parts, 90-day history and outage alerts.",
+    "title": "Is GitHub Down Right Now? GitHub Status and Incidents",
+    "url": "https://www.host-tracker.com/en/is-github-down"
+   },
+   {
+    "date": "4 days ago",
+    "position": 3,
+    "site_name": "veepn.com",
+    "snippet": "GitHub's background-job service degraded between 17:33 and 17:55 UTC. Delays affected pull requests, repository pushes, Actions workflows and webhooks, peaking ...",
+    "title": "Is GitHub Down Right Now? Check Server Status & Outages",
+    "url": "https://veepn.com/is-it-down/github/"
+   },
+   {
+    "position": 4,
+    "site_name": "www.instagram.com",
+    "snippet": "GitHub's network went down for just 43 seconds. Fixing it took more than 24 hours. GitHub chose the data: restore from backups, re-sync, replay, with webhooks ...",
+    "title": "GitHub's network went down for just 43 seconds. Fixing it ...",
+    "url": "https://www.instagram.com/reel/Dg7kI-jtobP/"
+   },
+   {
+    "date": "2026-12-15T15:16:51Z",
+    "position": 5,
+    "site_name": "flarewarden.com",
+    "snippet": "source code during an outage. This includes GitHub Actions, but also external services like Vercel, Netlify, and CircleCI that use GitHub webhooks. Deployments will resume once GitHub is back online.",
+    "title": "Is GitHub Down? Live Status From 6 Regions | FlareWarden",
+    "url": "https://flarewarden.com/status/github"
+   },
+   {
+    "date": "2026-12-10T17:27:45Z",
+    "position": 6,
+    "site_name": "microsoftradar.com",
+    "snippet": "\u00b7 21 h 18 min \u00b7 since 16 Sep3\n\n| 2 Dec | Major outage \u00b7 4 h 25 min [Incident with Webhooks and Actions](https://microsoftradar.com/incidents/github-121bhnw0ptrb-incident-with-webhooks-and-actions/) |",
+    "title": "Is GitHub webhooks down? Live status \u2013 MicrosoftRadar",
+    "url": "https://microsoftradar.com/status/github-webhooks"
+   },
+   {
+    "date": "2026-12-10T22:31:00Z",
+    "position": 7,
+    "site_name": "liveordown.com",
+    "snippet": "## GitHub Webhooks is operational\nFrom GitHub\u2019s official status page, read Dec 10, 22:31 UTC. [Open the official page](https://www.githubstatus.com/).\n\nstarted on Dec 2, 16:26 UTC and lasted 4",
+    "title": "Is GitHub Webhooks Down? Live Status and Outage History | LiveOrDown",
+    "url": "https://liveordown.com/github/status/webhooks"
+   },
+   {
+    "date": "2026-12-11T04:16:40Z",
+    "position": 8,
+    "site_name": "alertmybusiness.com",
+    "snippet": "GitHub reports Webhooks as working normally, since 3 Dec 2026, 6:08 am (9 days). 1 outage recorded in the last 90 days, each with its own page below.\n\n3 Nov 2026\n- **1**Outageplus 11 degraded spells\n-",
+    "title": "Is GitHub Webhooks down right now?",
+    "url": "https://alertmybusiness.com/app/status/github/webhooks"
+   },
+   {
+    "date": "13 hours ago",
+    "position": 9,
+    "site_name": "pulsetic.com",
+    "snippet": "GitHub systems are operational. GitHub is up and running. No active incidents at this time. Link Incident with Webhooks Dec 13, 2026",
+    "title": "Is GitHub Down? GitHub Status & Outage Tracker",
+    "url": "https://pulsetic.com/status/github/"
+   },
+   {
+    "date": "2026-12-12T01:22:26Z",
+    "position": 10,
+    "site_name": "outagedeck.com",
+    "snippet": "[Incident with Webhooks](https://outagedeck.com/incidents/github-incident-with-webhooks-2026-11-11)\n[GitHub API](https://outagedeck.com/services/github-api)\nUpdated Dec 1, 2026, 7:14 PM UTC",
+    "title": "GitHub outage and incident history",
+    "url": "https://outagedeck.com/providers/github/incidents"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

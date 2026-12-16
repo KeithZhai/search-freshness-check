@@ -1,0 +1,100 @@
+{
+ "task": "T7",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:42:36+00:00",
+ "query": "paper on whether coding agents can build search engines",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 808,
+ "response": {
+  "query": "paper on whether coding agents can build search engines",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.arxivdaily.com/papers/2612.16984",
+    "title": "\u7f16\u7801\u667a\u80fd\u4f53\u80fd\u6784\u5efa\u641c\u7d22\u5f15\u64ce\u5417\uff1f\uff5carXiv 2612.16984\uff5carXivDaily",
+    "score": 0.83548355,
+    "content": "# \u7f16\u7801\u667a\u80fd\u4f53\u80fd\u6784\u5efa\u641c\u7d22\u5f15\u64ce\u5417\uff1f\nCan Coding Agents Build Search Engines?\n\n## AI\u603b\u7ed3\uff1a\n\n\u8be5\u7814\u7a76\u63a8\u51fa\u9996\u4e2a\u641c\u7d22\u5f15\u64ce\u5f00\u53d1\u57fa\u51c6Search-Engine Bench\uff0c\u8bc4\u4f30\u7f16\u7801\u667a\u80fd\u4f53\u6784\u5efa\u641c\u7d22\u5f15\u64ce\u7684\u80fd\u529b\uff0c\u53d1\u73b0\u5176\u5b58\u5728\u9002\u914d\u4efb\u52a1\u9700\u6c42\u7b49\u5c40\u9650\uff0c\u53d1\u5e03\u57fa\u51c6\u6570\u636e\u4e0e\u5de5\u5177\u5305\u4f9b\u793e\u533a\u6269\u5c55\u3002 [...] \n\n## \u6458\u8981\uff1a\n\u7f16\u7801\u667a\u80fd\u4f53\u80fd\u5426\u5728\u771f\u5b9e\u573a\u666f\u4e2d\u81ea\u4e3b\u6784\u5efa\u9ad8\u6548\u7684\u641c\u7d22\u5f15\u64ce\uff1f\u4e3a\u7cfb\u7edf\u7814\u7a76\u8be5\u95ee\u9898\uff0c\u6211\u4eec\u63a8\u51fa\u9996\u4e2a\u7528\u4e8e\u8bc4\u4f30\u7f16\u7801\u667a\u80fd\u4f53\u5728\u641c\u7d22\u5f15\u64ce\u5f00\u53d1\u4e0e\u4f18\u5316\u4e2d\u80fd\u529b\u7684\u57fa\u51c6Search-Engine Bench\u3002\u8be5\u57fa\u51c6\u5305\u542b47\u4e2a\u8986\u76d6\u73b0\u4ee3\u641c\u7d22\u6808\u7684\u771f\u5b9e\u4efb\u52a1\uff0c\u6db5\u76d6\u641c\u7d22\u7ba1\u9053\u6784\u5efa\u4e0e\u4f18\u5316\u3001\u9aa8\u5e72\u6a21\u578b\u8bad\u7ec3\u3001\u68c0\u7d22\u589e\u5f3a\u751f\u6210\u7cfb\u7edf\u5f00\u53d1\u3002\u6bcf\u4e2a\u4efb\u52a1\u5c06\u516c\u5171\u9a8c\u8bc1\u6570\u636e\u4e0a\u7684\u4ea4\u4e92\u5f0f\u5f00\u53d1\u4e0e\u79c1\u6709\u4fdd\u7559\u67e5\u8be2\u4e0a\u7684\u5b64\u7acb\u8bc4\u4f30\u5206\u79bb\u3002\u6211\u4eec\u8fdb\u4e00\u6b65\u8bc4\u4f30\u4e86\u4ee3\u8868\u6027\u4e13\u6709\u4e0e\u5f00\u653e\u6743\u91cd\u5927\u8bed\u8a00\u6a21\u578b\uff08LLM\uff09\u7ed3\u5408\u5e7f\u6cdb\u4f7f\u7528\u7684\u7f16\u7801\u667a\u80fd\u4f53\u5de5\u5177\u7684\u8868\u73b0\u3002\u5b9e\u9a8c\u7ed3\u679c\u663e\u793a\uff0c\u5c3d\u7ba1\u7f16\u7801\u667a\u80fd\u4f53\u5728\u591a\u6570\u8fd0\u884c\u4e2d\u80fd\u751f\u6210\u53ef\u6267\u884c\u89e3\u51b3\u65b9\u6848\uff0c\u4f46\u5728\u9002\u914d\u4efb\u52a1\u7279\u5b9a\u9700\u6c42\u3001\u5e73\u8861\u641c\u7d22\u8d28\u91cf\u4e0e\u5ef6\u8fdf\u53ca\u8d44\u6e90\u7ea6\u675f\u3001\u6709\u6548\u5229\u7528\u9a8c\u8bc1\u53cd\u9988\u3001\u6cdb\u5316\u5230\u672a\u89c1\u8fc7\u7684\u67e5\u8be2\u7b49\u65b9\u9762\u4ecd\u5b58\u5728\u663e\u8457\u5c40\u9650\u3002\u8fd9\u4e9b\u53d1\u73b0\u4e3a\u63a8\u8fdb\u7f16\u7801\u667a\u80fd\u4f53\u5728\u81ea\u4e3b\u641c\u7d22\u5f15\u64ce\u5f00\u53d1\u4e2d\u7684\u53d1\u5c55\u6307\u660e\u4e86\u5173\u952e\u65b9\u5411\u3002\u6211\u4eec\u516c\u5f00\u53d1\u5e03\u5b8c\u6574\u57fa\u51c6\u6570\u636e\u4e0e\u8bc4\u4f30\u5de5\u5177\u5305\u4ee5\u4fc3\u8fdb\u672a\u6765\u7814\u7a76\uff0c\u5e76\u6b22\u8fce\u793e\u533a\u8d21\u732e\u4ee5\u6301\u7eed\u6269\u5c55\u8be5\u57fa\u51c6\u3002 [...] \n\n## \u82f1\u6587\u6458\u8981\uff1a\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization.",
+    "raw_content": null,
+    "id": "fbb438-00"
+   },
+   {
+    "url": "https://www.opentrain.ai/papers/can-coding-agents-build-search-engines--arxiv-2612.16984",
+    "title": "Can Coding Agents Build Search Engines? | OpenTrain AI",
+    "score": 0.81390494,
+    "content": "# Can Coding Agents Build Search Engines?\n## Abstract\nDomain fit: AI-adjacent \u00b7 Paper appears method- or tooling-adjacent to AI workflows with partial ecosystem coverage.\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. [...] Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. [...] Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development.",
+    "raw_content": null,
+    "id": "7fbdd3-01"
+   },
+   {
+    "url": "https://www.ozercemkelahmet.com/articles/search-engine-bench-coding-agents-retrieval-budgets",
+    "title": "Search-Engine Bench: coding agents and retrieval",
+    "score": 0.8080672,
+    "content": "# Search-Engine Bench: can coding agents build retrieval systems that survive held-out queries?\nWhy it matters\n\nThe benchmark moves the question from \"which technique is best\" to \"which choices survive a budget and a blind test\".\n\nWhat to do\n\nRead the paper's tables\n\nMost RAG guides ask you to pick a chunk size, an embedding model and a reranker. A new benchmark asks a different question: can a coding agent make those choices for you, inside a fixed budget, and still win on queries it has never seen? [...] On 10 December 2026 a team led by Jianlyu Chen, with the Beijing Academy of Artificial Intelligence listed as the organisation, put the paper \"Can Coding Agents Build Search Engines?\" on arXiv (2612.16984). It introduces Search-Engine Bench, a set of 47 tasks. The authors report that agents usually produce code that runs, but struggle to meet task-specific requirements, to trade quality against latency and resources, to use validation feedback well, and to generalise to unseen queries. [...] \n## What happened\n### Search-Engine Bench is released (10 December 2026)\nThe abstract says the 47 tasks cover search pipelines, backbone model training and retrieval-augmented generation. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. The authors test representative proprietary and open-weight models inside common coding-agent harnesses, and they say the benchmark data and an evaluation toolkit are public.",
+    "raw_content": null,
+    "id": "2dd0c9-02"
+   },
+   {
+    "url": "https://ai.info/paper/can-coding-agents-build-search-engines-2612.16984",
+    "title": "Can Coding Agents Build Search Engines? | AI.info",
+    "score": 0.8010035,
+    "content": "# Can Coding Agents Build Search Engines?\n## Overview\n## AI summary\n\n- Research area: Coding agents, information retrieval, and search-system engineering.\n- Technical level: Advanced.\n- Scope: The paper introduces and uses a benchmark to test whether coding agents can build or improve complete search systems that perform well on unseen queries while meeting operational constraints. [...] \n\n## What This Paper Is About\nBuilding a useful search engine involves more than writing code: developers must choose retrieval and ranking methods, tune them for a particular task, and keep quality within runtime and memory limits. The paper asks how well coding agents can do this work autonomously and introduces Search-Engine Bench to evaluate their systems on private held-out queries rather than only checking that their code runs. [...] \n## Authors\u2019 abstract\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing\u2026",
+    "raw_content": null,
+    "id": "5276de-03"
+   },
+   {
+    "url": "https://www.aimodeling.com/en/news/slug/coding-agents-search-engine-bench",
+    "title": "Coding Agents Build Search Engines: Best Score 52.7 - AILog",
+    "score": 0.8010035,
+    "content": "A search engine is one of the clearest examples of systems engineering: indexing, retrieval, ranking, and RAG pipelines, where every step trades search quality against latency, memory, and storage budgets. Could a coding agent build such a system on its own? A new paper on arXiv ('Can Coding Agents Build Search Engines?', ) turns that question into a benchmark: Search-Engine Bench \u2014 47 containerized engineering tasks, 14 agent configurations, 658 runs in total.",
+    "raw_content": null,
+    "id": "a38ba6-04"
+   },
+   {
+    "url": "https://arxiv.org/pdf/2612.16984",
+    "title": "Can Coding Agents Build Search Engines?",
+    "score": 0.7977145,
+    "content": "# Can Coding Agents Build Search Engines?\n#### Abstract\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents\u2019 capabilities in search engine development and optimization. [...] \n# Correspondence: chenjianlv@mail.ustc.edu.cn, liandefu@ustc.edu.cn, zhengliu1026@gmail.com Homepage: Code:\n## arXiv:2612.16984v1 [cs.IR] 10 Dec 202619.5 18.6 18.4\n### 1 Introduction\nClaude Fable 5.2 paired with Claude Code achieves the highest Score@1 of 52.7%, demonstrating the promising capabilities of frontier coding agents. However, most other configurations score below 30%, highlighting the limitations of current coding agents in autonomous search engine development. Further analysis of agent trajectories identifies four common capability bottlenecks. [...] Our contributions are summarized as follows:\n- We conduct a systematic evaluation of 14 agent configurations on Search-Engine Bench and identify four recurring capability bottlenecks through detailed trajectory analysis, providing empirical insights into the limitations of current coding agents and directions for future research.",
+    "raw_content": null,
+    "id": "455ded-05"
+   },
+   {
+    "url": "https://www.aigcage.com/papers/agents?page=2",
+    "title": "Agent \u8fdb\u5c55\u8bba\u6587\uff5cAIGCage",
+    "score": 0.79310596,
+    "content": "# Can Coding Agents Build Search Engines?\nWe publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.\n\n### \u5c55\u5f00\u5b8c\u6574\u6458\u8981\u6536\u8d77\u6458\u8981\u2193\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization.",
+    "raw_content": null,
+    "id": "93c0e0-06"
+   },
+   {
+    "url": "https://arxiv.org/abs/2612.16984?context=cs.AI",
+    "title": "[2612.16984] Can Coding Agents Build Search Engines?",
+    "score": 0.7902067,
+    "content": "# Computer Science &gt; Information Retrieval\n\\[Submitted on 10 Dec 2026]\n\n# Title:Can Coding Agents Build Search Engines?\n\nView PDF\n\nHTML (experimental)\n\n> Abstract:Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization.",
+    "raw_content": null,
+    "id": "764c26-07"
+   },
+   {
+    "url": "https://www.alphaxiv.org/abs/2612.16984",
+    "title": "Can Coding Agents Build Search Engines? | alphaXiv",
+    "score": 0.7897206,
+    "content": "Submitted 10 Dec 2026\n\n# Can Coding Agents Build Search Engines?\n\n## Abstract\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. [...] \n## A search benchmark, not just a coding test\nSearch-Engine Bench contains 47 realistic tasks in which an agent builds or adapts an executable search system, tests it on public examples, and then submits it for separate evaluation on private queries. The tasks cover three parts of the search stack: 31 core search-pipeline tasks, 8 model-training tasks, and 8 retrieval-augmented-generation tasks. [...] \n## Search as an engineering test\nThe authors distinguish their tasks from conventional retrieval benchmarks that score static models or precomputed runs. The results show that current agents vary widely at this work, not that they can reliably replace specialist search engineers. The benchmark repository is the practical next step.\n\n## Audio\n\nAudio summary\n\nGenerate an ~8 minute deep dive into this paper's concept and methodology.",
+    "raw_content": null,
+    "id": "022421-08"
+   },
+   {
+    "url": "https://quantafeed.com?paper=2612.16984",
+    "title": "Can Coding Agents Build Search Engines? \u2014 explained | Quanta Feed",
+    "score": 0.7890712,
+    "content": "Quanta Feed \u00b7 Papers \u00b7 Agents \u00b7 arXiv:2612.16984 \u00b7\n\n# Can Coding Agents Build Search Engines?\n\nSearch-Engine Bench tests 14 coding agents on 47 realistic search-system tasks with strict speed and memory rules: Claude Fable 5.2 leads at 52.7 out of 100, while every open-weight model stays below 30.\n\nCode\n\nOpen on GitHub (VectorSpaceLab/Search-Engine-Bench)\n\nScope\n\n47 containerized Harbor tasks (23 GPU on A100 40GB, 24 CPU); 14 agent configs\n\nBaseline [...] \n\nClaude Fable 5.2 hits 52.7/100 vs 27.6 for top open model DeepSeek V4.1 Flash\n\nCatch\n\nHigh API spend ($1,154 top run); single-run scores vary ~7 pts\n\nPaper: arXiv abstract \u00b7 PDF\n\n## Can AI coding agents build real search engines under strict limits?\n\n52.7 Highest average score (0\u2013100) across 47 real search-engineering tasks (Claude Fable 5.2 vs 27.6 for top open model DeepSeek V4.1 Flash) [...] \n## Wide closed-versus-open gap across 14 coding agent setups\nScore@1 across all 47 Harbor tasks (23 GPU tasks on 1\u00d7 A100 40GB, 24 CPU tasks) at max reasoning effort; builds failing speed, memory, or compliance gates score 0. Open average is 21.0 vs 41.5 closed. Source: Table 1",
+    "raw_content": null,
+    "id": "6605cf-09"
+   }
+  ],
+  "response_time": 0.61,
+  "request_id": "88dc57da-7d7c-4090-ae27-22006dca89cb"
+ }
+}

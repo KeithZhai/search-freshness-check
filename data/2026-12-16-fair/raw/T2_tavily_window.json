@@ -1,0 +1,37 @@
+{
+ "task": "T2",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T08:06:37+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 2371,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.nacionale.com/en/articles/is-github-down-pull-requests-outage-december-10",
+    "title": "GitHub outage: Pull Requests and Issues down Dec. 10",
+    "content": "# What is down\nAt 17:23 UTC (12:23 p.m. ET) GitHub said Actions was experiencing degraded performance, and the component list now shows Actions as degraded. Git Operations, API Requests, Webhooks, Packages, Pages, Codespaces and Copilot were still listed as operational, according to the same page. The incident itself is rated \u201ccritical\u201d in GitHub\u2019s status feed. [...] \n# What we don\u2019t know\nThis piece reflects GitHub\u2019s status page as of 17:23 UTC (12:23 p.m. ET) on December 10.\n\nPick Nacionale as a preferred source and Google shows you our stories more often in Top Stories.\n\nAdd Nacionale on Google (opens Google in a new tab)\n\n## Related articles\n\n### Is GitHub down? Actions has a partial outage and webhooks are delayed\n\nRows of server racks in a data center (illustrative archive photo)\n- ### Is GitHub down? Actions has a partial outage and webhooks are delayed [...] \nRows of server racks in a data center (illustrative archive photo)\n\n<!--THE END-->\n- ### Do failed GitHub Actions runs use your minutes in the outage? Only for the time they ran\n- ### Why did GitHub go down today? GitHub points to a database problem and a cascading failure\n- ### Is Apple Music down? Apple says the December 8 outage and a Maps Search issue are resolved\nAerial view of Apple Park, Apple's headquarters in Cupertino, California (archive photo)\n\n<!--THE END-->",
+    "score": 0.6434414,
+    "published_date": "Thu, 10 Dec 2026 17:26:25 GMT",
+    "raw_content": null,
+    "id": "950887-00"
+   },
+   {
+    "url": "https://tavily.com/knowledge/company/WGf4o1saQ1yD",
+    "title": "GitHub",
+    "content": "# GitHub\nwww.github.com\nAlso known as: core3d\nIndustry: Software Development\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/github \u00b7 6,870,152 followers [...] \n## Products and services\n- Business areas: Developer Platform, Code Collaboration Software, Application Security Software, AI-Powered Development Tools, DevOps and CI/CD Tools\n- Products: Code Repository Hosting, AI Code Generation Tool, Workflow Automation Tool, Cloud-Based Development Environment, Issue and Project Management Tool, Code Review Platform, Application Security Scanning Tool, Secret Protection Tool, Dependency Vulnerability Management Tool, Developer API Access [...] \n## Technology\nsidekiq, smartedge, sqlite, suricata, tableau, tensorflow, terraform, unify, zendesk",
+    "score": 0.01621503,
+    "raw_content": null,
+    "id": "27545b-01"
+   }
+  ],
+  "response_time": 2.1,
+  "request_id": "e0584d45-52f1-4f35-bf9f-380c34691690"
+ }
+}

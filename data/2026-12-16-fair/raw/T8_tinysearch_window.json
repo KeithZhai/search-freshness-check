@@ -1,0 +1,95 @@
+{
+ "task": "T8",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:40+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 1536,
+ "response": {
+  "query": "FastAPI release notes latest version",
+  "results": [
+   {
+    "date": "22 hours ago",
+    "position": 1,
+    "site_name": "github.com",
+    "snippet": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, ...",
+    "title": "Releases \u00b7 BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm/releases"
+   },
+   {
+    "date": "5 hours ago",
+    "position": 2,
+    "site_name": "vercel.com",
+    "snippet": "Install the latest Node.js 24 release to run the MCP Inspector and the Vercel CLI. 1. Install the packages. Create a Python project and add its dependencies ...",
+    "title": "Build an MCP Server with FastAPI and FastMCP",
+    "url": "https://vercel.com/docs/mcp/build/fastapi"
+   },
+   {
+    "date": "22 hours ago",
+    "position": 3,
+    "site_name": "www.tenable.com",
+    "snippet": "This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. This ...",
+    "title": "CVE-2026-150812",
+    "url": "https://www.tenable.com/cve/CVE-2026-150812"
+   },
+   {
+    "date": "11 hours ago",
+    "position": 4,
+    "site_name": "maven.com",
+    "snippet": "Take a release notes assistant. It needs to find the right tickets ... You'll package the app with FastAPI and Docker, deploy it and present a live demo.",
+    "title": "Build Your AI Application by Hyperskill and Ruslan Davletshin ...",
+    "url": "https://maven.com/hyperskill/build-your-ai-application"
+   },
+   {
+    "date": "15 hours ago",
+    "position": 5,
+    "site_name": "www.piwheels.org",
+    "snippet": "The piwheels project page for resource-engine-fastapi: FastAPI HTTP adapter for Resource Engine.",
+    "title": "resource-engine-fastapi",
+    "url": "https://www.piwheels.org/project/resource-engine-fastapi/"
+   },
+   {
+    "position": 6,
+    "site_name": "www.instagram.com",
+    "snippet": "FastAPI added two upload controls on 18 November: version 0.164.0 introduced request body size limits and 0.165.0 added configurable form parsing limits. Source ...",
+    "title": "FastAPI services coordinate upload metadata, reconstruction handoff ...",
+    "url": "https://www.instagram.com/reel/Dg-UDhmBxcb/"
+   },
+   {
+    "position": 7,
+    "site_name": "www.facebook.com",
+    "snippet": "Web development is back! Usage jumped from 42% in 2023 to 46% in 2025, fueled by frameworks like FastAPI, now adopted by 38% of developers. Outdated Python ...",
+    "title": "Python passes javascript as most-used language in 2026",
+    "url": "https://www.facebook.com/codechum/posts/python-takes-over-source-httpswwwtechrepubliccomarticlenews-jetbrains-2026-pytho/1722008266603131/"
+   },
+   {
+    "date": "15 hours ago",
+    "position": 8,
+    "site_name": "cloud.google.com",
+    "snippet": "Explore the source and release notes in google/agents-cli (v1.18.0 release), google/agents-cli-extensions (v1.17.0 release), and on PyPI under google-agents ...",
+    "title": "Run LangGraph, Claude Agent SDK agents with Agents CLI",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli"
+   },
+   {
+    "date": "4 hours ago",
+    "position": 9,
+    "site_name": "code.visualstudio.com",
+    "snippet": "Build, run, and debug a Vue app in Visual Studio Code with IntelliSense, code navigation, and linting.",
+    "title": "Using Vue in Visual Studio Code",
+    "url": "https://code.visualstudio.com/docs/nodejs/vuejs-tutorial"
+   },
+   {
+    "date": "20 hours ago",
+    "position": 10,
+    "site_name": "www.skakarh.com",
+    "snippet": "The latest pytest version is 9.2.0, released October 27, 2026. Pytest 9.0.0 ... The FastAPI release notes hub covers the web framework many pytest suites test ...",
+    "title": "Pytest Release Notes 2026: 7 Best Upgrades Explained",
+    "url": "https://www.skakarh.com/blog/pytest-release-notes"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

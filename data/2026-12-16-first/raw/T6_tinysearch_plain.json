@@ -1,0 +1,93 @@
+{
+ "task": "T6",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T07:42:15+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 2749,
+ "response": {
+  "query": "is gpt-5 still available in the OpenAI API",
+  "results": [
+   {
+    "date": "2026-12-14T06:35:00Z",
+    "position": 1,
+    "site_name": "news.sulat.com",
+    "snippet": "On 11 December OpenAI ended API access to gpt-5, o3, gpt-5-pro and o3-pro. OpenAI listed the dates and replacements on its [deprecations page](https://platform.openai.com/docs/deprecations), and gave",
+    "title": "OpenAI retires gpt-5 and o3 in its API - Sulat AI & Tech News",
+    "url": "https://news.sulat.com/2026/12/14/openai-model-retirements"
+   },
+   {
+    "date": "Aug 8, 2025",
+    "position": 2,
+    "site_name": "www.deeplearning.ai",
+    "snippet": "GPT-5 is available now to all ChatGPT users, with Pro subscribers ... In the API, GPT-5 costs $1.25/million tokens for input, $10/MT ...",
+    "title": "OpenAI's long-awaited GPT-5 has arrived Claude's Opus model gets an update",
+    "url": "https://www.deeplearning.ai/the-batch/openais-long-awaited-gpt-5-has-arrived"
+   },
+   {
+    "date": "2026-12-12T00:47:53Z",
+    "position": 3,
+    "site_name": "ifynx.com",
+    "snippet": "Yes. On 11 December 2026 OpenAI shut down GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro (12 model IDs in total) in its API, according to its [deprecations",
+    "title": "OpenAI Shuts Down GPT-5 and o3 API: Replacements",
+    "url": "https://ifynx.com/blog/openai-gpt-5-o3-api-shutdown-replacements"
+   },
+   {
+    "date": "5 days ago",
+    "position": 4,
+    "site_name": "hitoslabs.com",
+    "snippet": "On December 11, 2026 OpenAI shuts off gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro in its API. Official replacements and steps to ...",
+    "title": "OpenAI shuts off gpt-5 and o3 in its API on December 11: what to fix - Hitos Labs",
+    "url": "https://hitoslabs.com/blog/openai-shuts-off-gpt-5-and-o3-in-its-api-on-december-11-what-to-fix/"
+   },
+   {
+    "position": 5,
+    "site_name": "developers.openai.com",
+    "snippet": "reasoning model for coding and agentic tasks with configurable reasoning effort\nModel ID: `gpt-5`\nStatus: Shut down\nGPT-5 is our previous model for coding, reasoning, and agentic tasks across",
+    "title": "GPT-5",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.md"
+   },
+   {
+    "date": "Aug 13, 2025",
+    "position": 6,
+    "site_name": "www.techzine.eu",
+    "snippet": "GPT-5 is not the all-rounder that OpenAI had expected, which means that ChatGPT is back to running on old models for those who pay.",
+    "title": "OpenAI brings back the models GPT-5 was meant to replace",
+    "url": "https://www.techzine.eu/news/applications/133782/openai-brings-back-the-models-gpt-5-was-meant-to-replace/"
+   },
+   {
+    "position": 7,
+    "site_name": "www.reddit.com",
+    "snippet": "OpenAI introduces GPT-5 in their API platform, providing high reasoning performance and new developer controls.",
+    "title": "OpenAI unveils GPT-5 API for superior coding tasks : r/gpt5",
+    "url": "https://www.reddit.com/r/gpt5/comments/1mk5ugu/openai_unveils_gpt5_api_for_superior_coding_tasks/"
+   },
+   {
+    "position": 8,
+    "site_name": "developers.openai.com",
+    "snippet": "| **Dec 11, 2026** | `gpt-5`, `gpt-5-2025-08-07`                              | Deprecated | `gpt-6.2-sol`                                              | Jun 11, 2026 |\n\nsuch as `gpt-5.1-chat-latest`,",
+    "title": "Deprecations",
+    "url": "https://developers.openai.com/api/docs/deprecations"
+   },
+   {
+    "date": "Aug 6, 2026",
+    "position": 9,
+    "site_name": "ttapi.io",
+    "snippet": "GPT-5 API by OpenAI on TTAPI supports chat completions for reasoning, coding, content generation, and tool calls through an OpenAI-compatible ...",
+    "title": "gpt-5 API by OpenAI",
+    "url": "https://ttapi.io/models/gpt-5"
+   },
+   {
+    "position": 10,
+    "site_name": "runbear.io",
+    "snippet": "### Is GPT-5 still available in 2026?\nIn the API, the gpt-5, gpt-5-mini, gpt-5-nano, and gpt-5-pro snapshots remain until December 11, 2026, when OpenAI removes them. The gpt-5-chat-latest alias was",
+    "title": "GPT-5 (ChatGPT 5): Release Date, Features, and What Replaced It",
+    "url": "https://runbear.io/posts/gpt-5-explained"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

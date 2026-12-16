@@ -1,0 +1,100 @@
+{
+ "task": "T7",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T07:42:42+00:00",
+ "query": "paper on whether coding agents can build search engines",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 813,
+ "response": {
+  "query": "paper on whether coding agents can build search engines",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://huggingface.co/papers/2612.16984",
+    "title": "Paper page - Can Coding Agents Build Search Engines?",
+    "score": 0.8250265,
+    "content": "# Can Coding Agents Build Search Engines?\n## Abstract\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. [...] Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. [...] Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development.",
+    "raw_content": null,
+    "id": "9565fd-00"
+   },
+   {
+    "url": "https://www.alphaxiv.org/abs/2612.16984",
+    "title": "Can Coding Agents Build Search Engines? | alphaXiv",
+    "score": 0.82032555,
+    "content": "Submitted 10 Dec 2026\n\n# Can Coding Agents Build Search Engines?\n\n## Abstract\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. [...] Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. [...] \n## Search as an engineering test\nThe authors distinguish their tasks from conventional retrieval benchmarks that score static models or precomputed runs. The results show that current agents vary widely at this work, not that they can reliably replace specialist search engineers. The benchmark repository is the practical next step.\n\n## Audio\n\nAudio summary\n\nGenerate an ~8 minute deep dive into this paper's concept and methodology.",
+    "raw_content": null,
+    "id": "8c6af3-01"
+   },
+   {
+    "url": "https://www.opentrain.ai/papers/can-coding-agents-build-search-engines--arxiv-2612.16984",
+    "title": "Can Coding Agents Build Search Engines? | OpenTrain AI",
+    "score": 0.81390494,
+    "content": "# Can Coding Agents Build Search Engines?\n## Abstract\nDomain fit: AI-adjacent \u00b7 Paper appears method- or tooling-adjacent to AI workflows with partial ecosystem coverage.\n\nCan coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. [...] Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. [...] Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development.",
+    "raw_content": null,
+    "id": "e16f92-02"
+   },
+   {
+    "url": "https://www.ozercemkelahmet.com/articles/search-engine-bench-coding-agents-retrieval-budgets",
+    "title": "Search-Engine Bench: coding agents and retrieval",
+    "score": 0.8080672,
+    "content": "# Search-Engine Bench: can coding agents build retrieval systems that survive held-out queries?\nWhy it matters\n\nThe benchmark moves the question from \"which technique is best\" to \"which choices survive a budget and a blind test\".\n\nWhat to do\n\nRead the paper's tables\n\nMost RAG guides ask you to pick a chunk size, an embedding model and a reranker. A new benchmark asks a different question: can a coding agent make those choices for you, inside a fixed budget, and still win on queries it has never seen? [...] On 10 December 2026 a team led by Jianlyu Chen, with the Beijing Academy of Artificial Intelligence listed as the organisation, put the paper \"Can Coding Agents Build Search Engines?\" on arXiv (2612.16984). It introduces Search-Engine Bench, a set of 47 tasks. The authors report that agents usually produce code that runs, but struggle to meet task-specific requirements, to trade quality against latency and resources, to use validation feedback well, and to generalise to unseen queries. [...] \n## What happened\n### Search-Engine Bench is released (10 December 2026)\nThe abstract says the 47 tasks cover search pipelines, backbone model training and retrieval-augmented generation. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. The authors test representative proprietary and open-weight models inside common coding-agent harnesses, and they say the benchmark data and an evaluation toolkit are public.",
+    "raw_content": null,
+    "id": "f3c645-03"
+   },
+   {
+    "url": "https://www.aimodeling.com/en/news/slug/coding-agents-search-engine-bench",
+    "title": "Coding Agents Build Search Engines: Best Score 52.7 - AILog",
+    "score": 0.8010035,
+    "content": "A search engine is one of the clearest examples of systems engineering: indexing, retrieval, ranking, and RAG pipelines, where every step trades search quality against latency, memory, and storage budgets. Could a coding agent build such a system on its own? A new paper on arXiv ('Can Coding Agents Build Search Engines?', ) turns that question into a benchmark: Search-Engine Bench \u2014 47 containerized engineering tasks, 14 agent configurations, 658 runs in total. [...] \n\n# How the benchmark is built\nSearch-Engine Bench covers three stages of the modern search stack: 31 tasks on core search pipelines, 8 tasks on training search models, and 8 tasks on retrieval-augmented generation. The data spans six types \u2014 plain text, long documents, multimodal content (images, video, speech, proteins), structured data, source code, and raw embedding vectors \u2014 plus multilingual and cross-lingual retrieval such as Khmer and Classical Chinese. [...] \n# So what\nThe most valuable thing this benchmark does is separate 'writing code' from 'doing systems engineering.' Agents can generate retrieval code, but aligning a design with the task, meeting quality and latency targets simultaneously, and treating validation sets as honest checks rather than training data are all engineering judgment, not code generation. Proprietary models roughly halved the first two bottlenecks compared with open-weight ones, yet unresolved validation errors remained common.",
+    "raw_content": null,
+    "id": "d0de62-04"
+   },
+   {
+    "url": "https://capylaunch.com/news/search-engine-bench-tests-whether-coding-agents-can-build-search",
+    "title": "Search-Engine Bench tests whether coding agents can build search engines",
+    "score": 0.7776378,
+    "content": "# Sources \u00b7 1\n1. [\\[1\\]Hugging Face papersPaper \u00b7 huggingface.co\u2197]() [...] \n\n# Share\nXLinkedInRedditHacker News\n\n## Ask AI\n\nChatGPTClaudePerplexity\n\nResearch11 December 2026\n\n# Search-Engine Bench tests whether coding agents can build search engines\n\nHugging Face papers\n\nThe new benchmark has 47 tasks covering search pipelines, backbone model training and retrieval-augmented generation. Tests found agents often produce working code but struggle with task requirements, latency limits and generalising to unseen queries.\n\nSource: huggingface.co \u2197 \u00b7 By CapyLaunch [...] \n\n## What happened\nThe new benchmark has 47 tasks covering search pipelines, backbone model training and retrieval-augmented generation. Tests found agents often produce working code but struggle with task requirements, latency limits and generalising to unseen queries.\n\n## Why it matters\n\nFor builders: If you plan to let coding agents build search or RAG features, expect to verify quality and latency yourself, since agents still miss task-specific constraints.",
+    "raw_content": null,
+    "id": "d72ba3-05"
+   },
+   {
+    "url": "https://cctest.ai/en/articles/can-coding-agents-build-search-engines-a-benchmark-looks-beyond-working-code",
+    "title": "Can Coding Agents Build Search Engines? 47-Task Benchmark - CCTest",
+    "score": 0.7759446,
+    "content": "Coding agents can generate scripts, use tools, and complete bounded programming tasks. But can they build a search system that is not only runnable, but also effective, fast, and mindful of resource constraints? Search-Engine Bench is designed to investigate that broader engineering question. It organizes 47 realistic tasks across the modern search stack, evaluating development and optimization rather than treating successful code execution as the finish line.\n\nHow the benchmark works [...] The tasks span building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Evaluation has two stages: agents work interactively with public validation data, then face isolated testing on private held-out queries. This structure gives agents feedback during development while also checking whether their systems hold up on queries they could not inspect during iteration. [...] According to the paper summary, agents produce executable solutions on most runs. Yet execution is only an initial milestone: several capabilities remain challenging.\n- Adapting to task requirements: Search problems differ in their goals and constraints, and a generic implementation may not satisfy the specific task.\n- Balancing system objectives: Search quality has to be considered alongside latency and resource use. Optimizing one metric in isolation may not yield a practical system.",
+    "raw_content": null,
+    "id": "1b679c-06"
+   },
+   {
+    "url": "https://x.com/_reachsumit/status/2131276108851233275",
+    "title": "Sumit on X: \"Can Coding Agents Build Search Engines? Introduces Search-Engine Bench, 47 tasks testing whether cod\u2026\"",
+    "score": 0.68710536,
+    "content": "# Sumit on X: \"Can Coding Agents Build Search Engines? Introduces Search-Engine Bench, 47 tasks testing whether cod\u2026\"\nCan Coding Agents Build Search Engines?\n\nIntroduces Search-Engine Bench, 47 tasks testing whether coding agents can build search pipelines, train retrieval models, and set up RAG systems under latency and memory limits.\n\n\ud83d\udcdd \n\ud83d\udc68\ud83c\udffd\u200d\ud83d\udcbb [...] \n- Author: @_reachsumit (Sumit)\n- Posted: 2026-12-11T06:33:16+00:00\n- Views: 2089\n- Likes: 54\n- Reposts: 2\n- Replies: 4\n- Quotes: 0\n- Bookmarks: 30\n- Links: , \n- Card: Can Coding Agents Build Search Engines? \u2014 arxiv.org \u2014 Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first... [...] \n\n## People\n- @_reachsumit (Sumit) \u2014 Senior ML Engineer @Meta | prev: @TikTok_us, @Amazon, @Samsung | UChicago Alum  \ud83c\uddee\ud83c\uddf3\u2192\ud83c\uddf0\ud83c\uddf7\u2192\ud83c\udde6\ud83c\uddfa\u2192\ud83c\udde8\ud83c\udde6\u2192\ud83c\uddfa\ud83c\uddf2\n- @arxiv (arXiv.org) \u2014 News from  a free distribution service and an open archive for scholarly articles. For help with arXiv, see",
+    "raw_content": null,
+    "id": "0d29f1-07"
+   },
+   {
+    "url": "https://recsys.substack.com/p/can-coding-agents-build-search-engines",
+    "title": "Can Coding Agents Build Search Engines?, Recovering from Early Token Errors in Generative Recommendation, and More!",
+    "score": 0.64422506,
+    "content": "#### Stay Ahead of the Curve with the Latest Advancements and Discoveries in Information Retrieval.\n\n#### This week\u2019s newsletter highlights the following research: [...] \n01. OmniDeBERTa: Distilling a Multi-Tower Embedder into One Shared Encoder, from Knowledgator\n02. Backtracking-Aware Decoding for Generative Recommendation, from ZJU\n03. Converting Depth-Recurrent Language Models into Dense Retrievers, from Sturm et al.\n04. Recursive Parameter Sharing for Sequential Recommendation, from Liu et al.\n05. Do Extra Tool Calls Make Search Agents More Reliable?, from Peng et al. [...] \n06. Evaluating Coding Agents on End-to-End Search System Development, from Chen et al.\n07. Reducing Popularity Bias in Generative Recommendation, from ZJU\n08. Correctness-Checked Benchmarking of CPU MaxSim Kernels, from Sladojevi\u0107 et al.\n09. Adding a Contextual-Importance Channel to Attention in Recommendation Ranking, from Hao et al.\n10. Omni2Vec: Unified Omni-Modal Embeddings Trained Only on Public Data, from Lu et al.",
+    "raw_content": null,
+    "id": "d24e21-08"
+   },
+   {
+    "url": "https://dev.to/_gary_f8a5c9d66a48f501/why-ai-coding-agents-struggle-in-large-codebases-and-why-code-search-is-a-context-budget-problem-31m9",
+    "title": "Why AI Coding Agents Struggle in Large Codebases (and Why Code Search Is a Context Budget Problem) - DEV Community",
+    "score": 0.4927717,
+    "content": "# Approach 2: ranked retrieval, like a search engine for code\nSemble (MIT, v0.9.0 on PyPI) treats the codebase like a search corpus. It chunks code along function and class boundaries with tree-sitter, scores chunks with both a lexical sparse model and Model2Vec static embeddings (no LLM or embedding API call needed), fuses the two rankings with Reciprocal Rank Fusion, then applies a code-aware reranker that boosts definitions and symbol matches and penalizes noise like test fixtures and `.d.ts` files. [...] \n# The routing rules matter more than the tool\nThis works better than \"prefer semantic search\" because it states the decision, not the preference.\n\nA May 2026 paper, Is Grep All You Need? How Agent Harnesses Reshape Agentic Search, points in the same direction. In its long-memory QA experiments, grep generally beat vector retrieval, but overall scores depended strongly on the harness and tool-calling style. Where and how the tool is wired into the agent matters as much as which retrieval algorithm you pick.",
+    "raw_content": null,
+    "id": "1f98f1-09"
+   }
+  ],
+  "response_time": 0.63,
+  "request_id": "c926718e-ef31-4cf2-b463-29efbde02a73"
+ }
+}

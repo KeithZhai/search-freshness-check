@@ -1,0 +1,97 @@
+{
+ "task": "T3",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T07:41:45+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 1497,
+ "response": {
+  "query": "LangChain Python latest release version",
+  "results": [
+   {
+    "date": "2026-12-15T07:42:51Z",
+    "position": 1,
+    "site_name": "devnews.news",
+    "snippet": "stops raw PII from reaching streams and checkpoints before PIIMiddleware redacts it\nLangChain 1.7.0, released on 15 December, changes when `PIIMiddleware` redacts personal data in agents.",
+    "title": "LangChain 1.7.0 stops raw PII from reaching streams and checkpoints before PIIMiddleware redacts it",
+    "url": "https://devnews.news/news/ai/langchain-1-7-0-piimiddleware-redacts-before-stream-and-checkpoint-raw-pii-leaked-stream-modes-v3-event-streaming-hooks-deprecated"
+   },
+   {
+    "date": "5 hours ago",
+    "position": 2,
+    "site_name": "www.langchain.com",
+    "snippet": "Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.",
+    "title": "LangChain Blog",
+    "url": "https://www.langchain.com/blog"
+   },
+   {
+    "date": "19 hours ago",
+    "position": 3,
+    "site_name": "github.com",
+    "snippet": "The bug is not resolved by updating to the latest stable version of LangChain (or the specific integration package). Python Version: 3.12.9 (main, Feb 4 2025, ...",
+    "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic ...",
+    "url": "https://github.com/langchain-ai/langchain/issues/42488"
+   },
+   {
+    "date": "2026-12-15T13:56:59Z",
+    "position": 4,
+    "site_name": "docs.langchain.com",
+    "snippet": "of integrations available for Python. LangChain Python offers the most extensive ecosystem with 1000+ integrations across LLMs, chat models, retrievers, vector stores, document loaders, and more.",
+    "title": "All LangChain Python integration providers",
+    "url": "https://docs.langchain.com/oss/python/integrations/providers/all_providers"
+   },
+   {
+    "date": "2026-12-15T23:48:41Z",
+    "position": 5,
+    "site_name": "aitoolly.com",
+    "snippet": "LangChain has officially introduced Polly, a new AI agent engineer integrated directly into the",
+    "title": "AI News Today: Daily Artificial Intelligence Updates | AIToolly",
+    "url": "https://aitoolly.com/ai-news"
+   },
+   {
+    "date": "2026-12-15T21:00:00Z",
+    "position": 6,
+    "site_name": "langchain.com",
+    "snippet": "we tested whether our open-source [Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview) harness running open-weight models could also design promising binders.",
+    "title": "Advancing scientific discovery with Deep Agents, LangSmith and open-weight models",
+    "url": "https://langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models?date=original"
+   },
+   {
+    "date": "5 hours ago",
+    "position": 7,
+    "site_name": "pypi.org",
+    "snippet": "langchain 1.7.0. Building applications with LLMs through composability. pip install langchain. Copy PIP instructions.",
+    "title": "LangChain",
+    "url": "https://pypi.org/project/langchain/"
+   },
+   {
+    "date": "2026-12-15T12:03:52Z",
+    "position": 8,
+    "site_name": "docs.langchain.com",
+    "snippet": "[`deepagents`](https://www.npmjs.com/package/deepagents) is a standalone library built on top of [LangChain](/oss/javascript/langchain/)\u2019s core building blocks for agents and using",
+    "title": "Deep Agents overview",
+    "url": "https://docs.langchain.com/oss/javascript/deepagents/overview"
+   },
+   {
+    "date": "2026-12-15T10:24:05Z",
+    "position": 9,
+    "site_name": "dev.to",
+    "snippet": "alone, or each model call becomes its own turn. It needs Python 3.10 or later and `langchain-core` 0.3 or later; in scripts and serverless functions, call `handler.flush()` before the process",
+    "title": "LangChain observability: from agent traces to useful answers",
+    "url": "https://dev.to/shubhampalriwala/langchain-observability-from-agent-traces-to-useful-answers-2e6"
+   },
+   {
+    "date": "2026-12-15T18:00:42Z",
+    "position": 10,
+    "site_name": "x.com",
+    "snippet": "We benchmarked Deep Agents against Pi, Codex and Claude Code We found that compared to provider-native harnesses, Deep Agents often achieves a comparable score for lower cost More details in thread \ud83d\udc47",
+    "title": "LangChain (@LangChain) on X",
+    "url": "https://x.com/LangChain/status/2132898661306712098"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

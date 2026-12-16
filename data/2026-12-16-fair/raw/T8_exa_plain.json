@@ -1,0 +1,107 @@
+{
+ "task": "T8",
+ "vendor": "exa",
+ "variant": "plain",
+ "utc": "2026-12-16T08:07:37+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 1216,
+ "response": {
+  "requestId": "ed7b219398951c84bde654fb17344fa5",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://fastapi.tiangolo.com/release-notes/",
+    "title": "Release Notes - FastAPI",
+    "url": "https://fastapi.tiangolo.com/release-notes/",
+    "highlights": [
+     "Release Notes - FastAPI\n\n# Release Notes\u00b6\n\nAI coding agents\n\nUse the official FastAPI skill for your installed version. Install it from your project directory:\n\n```\nuvx library-skills\n\n```\n\nSee Develop with AI.\n\n## Latest Changes\u00b6\n\n### Translations\u00b6\n\n- \ud83c\udf10 Update translations for ru (remove-removable). PR #16940 by @pr-submit[bot].\n\n## 0.168.1 (2026-12-14)\u00b6\n\n### Docs\u00b6\n\n- \ud83d\udcdd Add an upgrade guide to the FastAPI skill. PR #16915 by @tiangolo.\n\n## 0.168.0 (2026-12-11)\u00b6\n\n### Features\u00b6\n\n- \u2728 Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo.\n\n## 0.167.0 (2026-12-10)\u00b6\n\n### Features\u00b6\n\n- \u2728 Support `Annotated` dependencies in `dependencies=` lists. PR #16900 by @tiangolo.\n\n### Docs\u00b6\n\n- \ud83d\udcdd Show how to share an HTTP client with lifespan dependencies. PR #16894 by @tiangolo.\n\n## 0.166.0 (2026-12-09)\u00b6\n\n### Features\u00b6\n\n- \u2728 Add lifespan dependencies. PR #16891 by @tiangolo.\n\n## 0.165.2 (2026-12-05)\u00b6\n\n### Fixes\u00b6\n\n- \ud83d\udc1b Fix OpenTelemetry 1.46 logging compatibility. PR #16881 by @tiangolo.\n\n### Docs\u00b6\n\n- \ud83d\udcdd Document CSRF risks when using Pydantic's `Json` type. PR #16866 by @tiangolo.\n\n### Internal\u00b6\n\n- \ud83d\udd27 Publish coverage reports with Artifact Viewer. PR #16880 by @tiangolo.\n\n## 0.165.1 (2026-12-03)\u00b6\n\n### Fixes\u00b6\n\n- \ud83d\udc1b Fix multiple file upload pickers in Swagger UI. PR #16861 by @tiangolo.\n\n### Translations\u00b6\n\n- \ud83c\udf10 Update translations for hi (add-missing). PR #16839 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for de (add-missing). PR #16838 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for ru (add-missing). PR #16835 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for ko (add-missing). PR #16837 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for es (add-missing). PR #16833 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for zh-hant (add-missing). PR #16843 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for fr (add-missing). PR #16836 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for ja (add-missing). PR #16834 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for zh (add-missing). PR #16841 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for uk (add-missing). PR #16842 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for tr (add-missing). PR #16844 by @pr-submit[bot].\n- \ud83c\udf10 Update translations for pt (add-missing). PR #16840 by @pr-submit[bot].\n\n\n...\n\n### Internal\u00b6\n\n- \ud83d\udd27 Update sponsors: remove Stainless. PR #15862 by @tiangolo.\n- \u267b\ufe0f Refactor how sponsors data is handled for banners. PR #15852 by @tiang"
+    ]
+   },
+   {
+    "id": "https://github.com/fastapi/fastapi/releases",
+    "title": "Releases \u00b7 fastapi/fastapi \u00b7 GitHub",
+    "url": "https://github.com/fastapi/fastapi/releases",
+    "highlights": [
+     "# Releases\n\n## 0.168.1\n\n0.168.1\n\ngithub-actions released this \n\n 14 Dec 18:08 \n\n 0.168.1 \n\n `37949d8`\n\n \n\n \n\n This commit was created on GitHub.com and signed with GitHub\u2019s verified signature. \n\nGPG key ID: B5690EEEBB952194\n\n \n\nVerified \n\nLearn about vigilant mode. \n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.\n\n### Docs\n\n- \ud83d\udcdd Add an upgrade guide to the FastAPI skill. PR #16915 by @tiangolo.\n\n## 0.168.0\n\n0.168.0\n\ngithub-actions released this \n\n 11 Dec 22:44 \n\n 0.168.0 \n\n `a11076c`\n\n \n\n \n\n This commit was created on GitHub.com and signed with GitHub\u2019s verified signature. \n\nGPG key ID: B5690EEEBB952194\n\n \n\nVerified\n\n...\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.\n\n### Features\n\n- \u2728 Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo.\n\n## 0.167.0\n\n0.167.0\n\ngithub-actions released this \n\n 10 Dec 18:06 \n\n 0.167.0\n\n...\n\n### Features\n\n- \u2728 Support `Annotated` dependencies in `dependencies=` lists. PR #16900 by @tiangolo.\n\n### Docs\n\n- \ud83d\udcdd Show how to share an HTTP client with lifespan dependencies. PR #16894 by @tiangolo.\n\n...\n\n- \u2728 Add configurable form parsing limits. PR #16784 by @tiangolo."
+    ],
+    "image": "https://repository-images.githubusercontent.com/160919119/6cdf567d-4310-4737-800f-345e50aec38f"
+   },
+   {
+    "id": "https://pypi.org/project/fastapi/",
+    "title": "fastapi v0.168.1",
+    "url": "https://pypi.org/project/fastapi/",
+    "highlights": [
+     "# fastapi v0.168.1\n\nFastAPI framework, high performance, easy to learn, fast to code, ready for production\n\n- Author email: Sebasti\u00e1n Ram\u00edrez <tiangolo@gmail.com>\n- License: MIT\n- Python: >=3.11\n- Package URL: https://pypi.org/project/fastapi/\n\n## Project URLs\n\n- Changelog: https://fastapi.tiangolo.com/release-notes/\n- Documentation: https://fastapi.tiangolo.com/\n- Homepage: https://github.com/fastapi/fastapi\n- Issues: https://github.com/fastapi/fastapi/issues\n- Repository: https://github.com/fastapi/fastapi\n\n...\n\n## Version History\n\n| Version | Uploaded | Type | Yanked |\n| --- | --- | --- | --- |\n| 0.168.1 | 2026-12-14T18:08:46.096014Z | sdist | no |\n| 0.168.0 | 2026-12-11T22:46:15.920035Z | sdist | no |\n| 0.167.0 | 2026-12-10T18:07:17.745893Z | sdist | no |"
+    ]
+   },
+   {
+    "id": "https://packagetrack.dev/pypi/fastapi",
+    "title": "fastapi changelog and release notes | PyPI",
+    "url": "https://packagetrack.dev/pypi/fastapi",
+    "highlights": [
+     "Latest stable\n\n0 1 2 3 4 5 6 7 8 9. 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9. 0 1 2 3 4 5 6 7 8 9 0.168.1\n\n- Last release today\n\n14 Dec 2026\n\n...\n\n0.168.1 14 Dec 2026 3 sources agree > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uv"
+    ]
+   },
+   {
+    "id": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
+    "title": "0.168.0",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
+    "highlights": [
+     "# 0.168.0\n\n- Tag: 0.168.0\n- Repository: fastapi/fastapi\n- Published: 2026-12-11T22:44:55Z\n- Author: github-actions[bot]\n\n---\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.\n\n### Features\n\n* \u2728 Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo."
+    ]
+   },
+   {
+    "id": "https://since.dev/packages/pypi/fastapi",
+    "title": "fastapi 0.167.0 Breaking Changes on PyPI | Since.dev",
+    "url": "https://since.dev/packages/pypi/fastapi",
+    "publishedDate": "2026-12-10T00:00:00.000Z",
+    "highlights": [
+     "fastapi 0.167.0 (December 10, 2026) is its newest release with breaking changes, 64 of them. The first: Removed fastapi.applications.Depends.\n\n...\n\nUpdated December 10, 2026\n\nOn\n\n...\n\nLatest version `0.168.1`, released December 14, 2026. Source repository"
+    ],
+    "image": "https://since.dev/og/front-page.png?v=field-1"
+   },
+   {
+    "id": "https://depdelta.com/pypi/fastapi",
+    "title": "fastapi release notes & changelog: latest 0.168.1 \u00b7 DepDelta",
+    "url": "https://depdelta.com/pypi/fastapi",
+    "highlights": [
+     "Compares against 0.168.1 (latest stable) \n\nLatest Stable 0.168.1 Dec 14, 2026\n\nLatest Beta\n\n...\n\nRelease cadence Daily\n\nLast release Dec 14, 2026\n\n...\n\nThe latest stable release is 0.168.1, from Dec 14, 2026; stable releases come about once a day."
+    ],
+    "image": "https://depdelta.com/_og/d/c_Package,ecosystem_pypi,name_fastapi,p_Ii9weXBpL2Zhc3RhcGki,s_fBcBsht52yA27FMp.png"
+   },
+   {
+    "id": "https://github.com/fastapi/fastapi/releases/tag/0.167.0",
+    "title": "0.167.0",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.167.0",
+    "highlights": [
+     "- Tag:\n\n...\n\n- Repository: fastapi/fastapi\n\n...\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI."
+    ]
+   },
+   {
+    "id": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/release-notes.md",
+    "title": "",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/release-notes.md",
+    "highlights": [
+     "# Release Notes\n\n## Latest Changes\n\n### Translations\n\n* \ud83c\udf10 Update translations for all languages. PR [#16954](https://github.com/fastapi/fastapi/pull/16954) by [@YuriiMotov](https://github.com/YuriiMotov).\n* \ud83c\udf10 Update translations for ru (remove-removable). PR [#16940](https://github.com/fastapi/fastapi/pull/16940) by [@pr-submit[bot]](https://github.com/apps/pr-submit).\n\n## 0.168.1 (2026-12-14)\n\n### Docs\n\n* \ud83d\udcdd Add an upgrade guide to the FastAPI skill. PR [#16915](https://github.com/fastapi/fastapi/pull/16915) by [@tiangolo](https://github.com/tiangolo).\n\n## 0.168.0 (2026-12-11)\n\n### Features\n\n* \u2728 Support \\`@contextmanager\\` and \\`@asynccontextmanager\\` dependencies. PR [#16904](https://github.com/fastapi/fastapi/pull/16904) by [@tiangolo](https://github.com/tiangolo).\n\n## 0.167.0 (2026-12-10)\n\n### Features\n\n* \u2728 Support \\`Annotated\\` dependencies in \\`dependencies=\\` lists. PR [#16900](https://github.com/fastapi/fastapi/pull/16900) by [@tiangolo](https://github.com/tiangolo).\n\n### Docs\n\n* \ud83d\udcdd Show how to share an HTTP client with lifespan dependencies. PR [#16894](https://github.com/fastapi/fastapi/pull/16894) by [@tiangolo](https://github.com/tiangolo).\n\n## 0.166.0 (2026-12-09)\n\n### Features\n\n* \u2728 Add lifespan dependencies. PR [#16891](https://github.com/fastapi/fastapi/pull/16891) by [@tiangolo](https://github.com/tiangolo).\n\n## 0.165.2 (2026-12-05)\n\n### Fixes\n\n* \ud83d\udc1b Fix OpenTelemetry 1.46 logging compatibility. PR [#16881](https://github.com/fastapi/fastapi/pull/16881) by [@tiangolo](https://github.com/tiangolo).\n\n### Docs\n\n* \ud83d\udcdd Document CSRF risks when using Pydantic's \\`Json\\` type. PR [#16866](https://github.com/fastapi/fastapi/pull/16866) by [@tiangolo](https://github.com/tiangolo).\n\n\n...\n\n## 0.138.2 (2026-06-29)\n\n### Refactors\n\n* \u267b\ufe0f Make \\`app.frontend()\\` return 404 for methods other than \\`GET\\` or \\`HEAD\\` with no static file matches. PR [#15863](https://github.com/fastapi/fastapi/pull/15863) by [@tiangolo](https://github.com/tiango"
+    ]
+   },
+   {
+    "id": "https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md",
+    "title": "docs/en/docs/release-notes.md",
+    "url": "https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md",
+    "highlights": [
+     "# Release Notes\n\n## Latest Changes\n\n## 0.168.1 (2026-12-14)\n\n### Docs\n\n* \ud83d\udcdd Add an upgrade guide to the FastAPI skill. PR #16915 by @tiangolo.\n\n## 0.168.0 (2026-12-11)\n\n### Features\n\n* \u2728 Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo.\n\n## 0.167.0 (2026-12-10)\n\n### Features\n\n* \u2728 Support `Annotated` dependencies in `dependencies=` lists. PR #16900 by @tiangolo.\n\n### Docs\n\n* \ud83d\udcdd Show how to share an HTTP client with lifespan dependencies. PR #16894 by @tiangolo.\n\n## 0.166.0 (2026-12-09)\n\n### Features\n\n* \u2728 Add lifespan dependencies. PR #16891 by @tiangolo.\n\n## 0.165.2 (2026-12-05)\n\n### Fixes\n\n* \ud83d\udc1b Fix OpenTelemetry 1.46 logging compatibility. PR #16881 by @tiangolo.\n\n### Docs\n\n* \ud83d\udcdd Document CSRF risks when using Pydantic's `Json` type. PR #16866 by @tiangolo.\n\n### Internal\n\n* \ud83d\udd27 Publish coverage reports with Artifact Viewer. PR #16880 by @tiangolo.\n\n## 0.165.1 (2026-12-03)\n\n### Fixes\n\n* \ud83d\udc1b Fix multiple file upload pickers in Swagger UI. PR #16861 by @tiangolo."
+    ]
+   }
+  ],
+  "searchTime": 1071.2,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "task": "T4",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:53+00:00",
+ "query": "vLLM latest release notes",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 184,
+ "response": {
+  "query": "vLLM latest release notes",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://releases.fru.dev/products/vllm",
+    "title": "vLLM release notes: what's new | Releases",
+    "score": 0.7880943,
+    "content": "# vLLM 0.35.0\nvLLM v0.35.0 released with serving support for new models including Kimi K3.1 Pro, Tencent HY4, Inkling 2, and DeepSeek-V4.1. The default release Docker images upgraded to Python 3.14.\n\n6 releases \u00b7 1 this month\n\nvLLM 0.34.0 released with extensible KV caching enabled by default, support for 10 new models, performance improvements for NVIDIA Blackwell and AMD MI355X GPUs, and the removal of Model Runner V1. [...] v0.31.0 Highlights This release features 717 commits from 307 contributors (96 new)! - DeepSeek-V4.1-Flash performance: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default ; DeepGEMM sparse MQA logits for the indexer and Mega-Gate fusing the gate GEMM with expert selection ; decoder boundaries fuse the TP all-reduce, mHC... [...] v0.30.0 Highlights This release features 762 commits from 315 contributors (104 new)! New models : DeepSeek-V4.1-Flash ( #56214 , #56228 , #56208 ) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 ( #56893 ), DeepGEMM Mega-mHC ( #56962 ), and async Engram prefetch with Engram DP sharding ( #56512 ); DeepSeek-V4-Flash-Vision-Exp (...",
+    "raw_content": null,
+    "id": "4f7e85-00"
+   },
+   {
+    "url": "https://releases.fru.dev/companies/vllm",
+    "title": "vLLM release notes and new features | Releases",
+    "score": 0.7754348,
+    "content": "# vLLM 0.35.0\nvLLM v0.35.0 released with serving support for new models including Kimi K3.1 Pro, Tencent HY4, Inkling 2, and DeepSeek-V4.1. The default release Docker images upgraded to Python 3.14.\n\n6 releases \u00b7 1 this month\n\nAlso onPaydays(Pay schedule)\n\nvLLM 0.34.0 released with extensible KV caching enabled by default, support for 10 new models, performance improvements for NVIDIA Blackwell and AMD MI355X GPUs, and the removal of Model Runner V1. [...] v0.31.0 Highlights This release features 717 commits from 307 contributors (96 new)! - DeepSeek-V4.1-Flash performance: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default ; DeepGEMM sparse MQA logits for the indexer and Mega-Gate fusing the gate GEMM with expert selection ; decoder boundaries fuse the TP all-reduce, mHC... [...] v0.30.0 Highlights This release features 762 commits from 315 contributors (104 new)! New models : DeepSeek-V4.1-Flash ( #56214 , #56228 , #56208 ) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 ( #56893 ), DeepGEMM Mega-mHC ( #56962 ), and async Engram prefetch with Engram DP sharding ( #56512 ); DeepSeek-V4-Flash-Vision-Exp (...",
+    "raw_content": null,
+    "id": "778c88-01"
+   },
+   {
+    "url": "https://traceary.com/vllm/v0-6-3",
+    "title": "vLLM 0.6.3 release notes, 14 Oct 2024 | Traceary",
+    "score": 0.7673414,
+    "content": "# 0.6.3\n## What's Changed\n- \\[Misc] Fix typo in BlockSpaceManagerV1 by @juncheoll in \n- \\[Frontend] Added support for HF's new `continue_final_message` parameter by @danieljannai21 in \n- \\[Kernel]\\[Model] Varlen prefill + Prefill chunking support for mamba kernels and Jamba model by @mzusman in \n- \\[Model] support input embeddings for qwen2vl by @whyiug in \n- \\[Misc]\\[CI/Build] Include `cv2` via `mistral_common[opencv]` by @ywang96 in \n- \\[Model]\\[LoRA]LoRA support added for MiniCPMV2.6 by @jeejeelee in [...] \n- Adds truncate\\_prompt\\_tokens param for embeddings creation by @flaviabeo in \n- \\[Kernel] Zero point support in fused MarlinMoE kernel + AWQ Fused MoE by @ElizaWszola in \n- \\[CI] Update performance benchmark: upgrade trt-llm to r24.07, and add SGLang by @KuntaiDu in \n- \\[Misc] Improved prefix cache example by @Imss27 in \n- \\[Misc] Add random seed for prefix cache benchmark by @Imss27 in \n- \\[Misc] Fix CI lint by @comaniac in [...] \n- \\[core] remove beam search from the core by @youkaichao in \n- \\[Model] Explicit interface for vLLM models and support OOT embedding models by @DarkLight1337 in \n- \\[Hardware]\\[CPU] Cross-attention and Encoder-Decoder models support on CPU backend by @Isotr0py in \n- \\[Core] Refactor GGUF parameters packing and forwarding by @Isotr0py in \n- \\[Model] Support NVLM-D and fix QK Norm in InternViT by @DarkLight1337 in \n- \\[Doc]: Add deploying\\_with\\_k8s guide by @haitwang-cloud in ",
+    "raw_content": null,
+    "id": "5d9454-02"
+   },
+   {
+    "url": "https://www.aidoczh.com/vllm-ascend/en/latest/user_guide/release_notes.html",
+    "title": "Release note \u2014 vllm-ascend",
+    "score": 0.7540105,
+    "content": "# \u7248\u672c\u53d1\u5e03\u8bf4\u660e\\\n## v0.9.2rc1 - 2025.07.11\\\n# \u7248\u672c\u53d1\u5e03\u8bf4\u660e\\#\n\n## v0.9.2rc1 - 2025.07.11\\#\n\n\u8fd9\u662fvLLM Ascend v0.9.2\u7248\u672c\u7684\u7b2c\u4e00\u4e2a\u5019\u9009\u53d1\u5e03\u7248\u3002\u8bf7\u6309\u7167\u5b98\u65b9\u6587\u6863\u5f00\u59cb\u4f7f\u7528\u3002\u4ece\u672c\u7248\u672c\u5f00\u59cb\uff0cV1\u5f15\u64ce\u5c06\u9ed8\u8ba4\u542f\u7528\uff0c\u4e0d\u518d\u9700\u8981\u8bbe\u7f6e`VLLM_USE_V1=1`\u3002\u6b64\u7248\u672c\u662f\u652f\u6301V0\u5f15\u64ce\u7684\u6700\u540e\u4e00\u4e2a\u7248\u672c\uff0cV0\u76f8\u5173\u4ee3\u7801\u5c06\u5728\u672a\u6765\u88ab\u6e05\u7406\u3002\n### \u4eae\u70b9\\#\n\n### \u6838\u5fc3\\#\n\n## \u5176\u4ed6\\#\n- \u5b98\u65b9\u6587\u6863\u5df2\u66f4\u65b0\u4ee5\u63d0\u4f9b\u66f4\u597d\u7684\u9605\u8bfb\u4f53\u9a8c\u3002\u4f8b\u5982\uff0c\u65b0\u589e\u4e86\u66f4\u591a\u90e8\u7f72\u6559\u7a0b\uff0c\u66f4\u65b0\u4e86\u7528\u6237/\u5f00\u53d1\u8005\u6587\u6863\u3002\u66f4\u591a\u6307\u5357\u5373\u5c06\u63a8\u51fa\u3002\n- \u4fee\u590d\u4e86\u5728\u957f\u5e8f\u5217\u9884\u6d4b\u4e2d\u4f7f\u7528torchair\u56fe\u65f6deepseek V3/R1\u6a21\u578b\u7684\u7cbe\u5ea6\u95ee\u9898\u3002#1331\n- \u65b0\u589e\u4e86\u4e00\u4e2a\u73af\u5883\u53d8\u91cf\n`VLLM_ENABLE_FUSED_EXPERTS_ALLGATHER_EP`\uff0c\u7528\u4e8e\u4e3aDeepseek V3/R1\u6a21\u578b\u542f\u7528\u878d\u5408\u7684allgather-experts\u5185\u6838\u3002\u9ed8\u8ba4\u503c\u4e3a `0`\u3002#1335\n- \u65b0\u589e\u4e86\u4e00\u4e2a\u73af\u5883\u53d8\u91cf [...] \n## v0.7.3 - 2025.05.08\\\n### \u4eae\u70b9\\\n### \u4eae\u70b9\\#\n- \u672c\u7248\u672c\u5305\u542b\u4e4b\u524d\u5019\u9009\u7248\u672c(v0.7.1rc1, v0.7.3rc1, v0.7.3rc2)\u4e2d\u7684\u6240\u6709\u529f\u80fd\u3002\u6240\u6709\u529f\u80fd\u90fd\u7ecf\u8fc7\u5145\u5206\u6d4b\u8bd5\u548c\u9a8c\u8bc1\u3002\u8bf7\u8bbf\u95ee\u5b98\u65b9\u6587\u6863\u67e5\u770b\u8be6\u7ec6\u7684\u529f\u80fd\u548c\u6a21\u578b\u652f\u6301\u77e9\u9635\u3002\n- \u5c06CANN\u5347\u7ea7\u81f38.1.RC1\u7248\u672c\u4ee5\u542f\u7528\u5206\u5757\u9884\u586b\u5145\u548c\u81ea\u52a8\u524d\u7f00\u7f13\u5b58\u529f\u80fd\u3002\u60a8\u73b0\u5728\u53ef\u4ee5\u7acb\u5373\u542f\u7528\u8fd9\u4e9b\u529f\u80fd\u3002\n- \u5c06PyTorch\u5347\u7ea7\u81f32.5.1\u7248\u672c\u3002vLLM Ascend\u4e0d\u518d\u4f9d\u8d56torch-npu\u7684\u5f00\u53d1\u7248\u672c\u3002\u73b0\u5728\u7528\u6237\u65e0\u9700\u624b\u52a8\u5b89\u88c5torch-npu\uff0c\u7cfb\u7edf\u4f1a\u81ea\u52a8\u5b89\u88c52.5.1\u7248\u672c\u7684torch-npu\u3002#662\n- \u5c06MindIE Turbo\u96c6\u6210\u5230vLLM Ascend\u4e2d\uff0c\u4ee5\u63d0\u5347DeepSeek V3/R1\u3001Qwen 2\u7cfb\u5217\u7684\u6027\u80fd\u3002#708\n### \u6838\u5fc3\\#\n- \u73b0\u5df2\u652f\u6301LoRA\u3001Multi-LoRA\u548c\u52a8\u6001\u670d\u52a1\u529f\u80fd\u3002\u6027\u80fd\u5c06\u5728\u4e0b\u4e00\u7248\u672c\u4e2d\u8fdb\u4e00\u6b65\u63d0\u5347\u3002\u66f4\u591a\u4f7f\u7528\u4fe1\u606f\u8bf7\u53c2\u9605\u5b98\u65b9\u6587\u6863\u3002\u611f\u8c22\u62db\u5546\u94f6\u884c\u7684\u8d21\u732e\u3002#700 [...] \n## v0.8.4rc1 - 2025.04.18\\\n### \u4eae\u70b9\\#\n\n### \u6838\u5fc3\\#\n\n### \u5176\u4ed6\\#\n\n## v0.8.4rc1 - 2025.04.18\\#\n\n\u8fd9\u662fvllm-ascend v0.8.4\u7684\u9996\u4e2a\u5019\u9009\u7248\u672c\u3002\u8bf7\u6309\u7167\u5b98\u65b9\u6587\u6863\u5f00\u59cb\u4f7f\u7528\u3002\u4ece\u8fd9\u4e2a\u7248\u672c\u5f00\u59cb\uff0cvllm-ascend\u5c06\u8ddf\u968fvllm\u7684\u6700\u65b0\u7248\u672c\u6bcf\u4e24\u5468\u53d1\u5e03\u4e00\u6b21\u3002\u4f8b\u5982\uff0c\u5982\u679cvllm\u5728\u672a\u6765\u4e24\u5468\u5185\u53d1\u5e03v0.8.5\uff0cvllm-ascend\u5c06\u53d1\u5e03v0.8.5rc1\u800c\u4e0d\u662fv0.8.4rc2\u3002\u8be6\u60c5\u8bf7\u53c2\u9605\u5b98\u65b9\u6587\u6863\u3002\n\n### \u4eae\u70b9\\#\n\n### \u6838\u5fc3\\#\n\n### \u5176\u4ed6\\#\n\n## v0.7.3rc2 - 2025.03.29\\#\n\n\u8fd9\u662fvllm-ascend v0.7.3\u7248\u672c\u7684\u7b2c\u4e8c\u4e2a\u5019\u9009\u53d1\u5e03\u7248\u3002\u8bf7\u6309\u7167\u5b98\u65b9\u6587\u6863\u5f00\u59cb\u4f7f\u7528\u3002\n- Quickstart with container: \n- Installation: \n### \u4eae\u70b9\\#\n\n### \u6838\u5fc3\\#\n- \u5c06torch\\_npu\u7248\u672c\u5347\u7ea7\u81f3dev20250320.3\u4ee5\u63d0\u9ad8\u7cbe\u5ea6\uff0c\u4fee\u590d\n`!!!`\u8f93\u51fa\u95ee\u9898\u3002#406\n### \u6a21\u578b\\#\n- \u901a\u8fc7\u4f18\u5316patch embedding\uff08Conv3D\uff09\u63d0\u5347\u4e86Qwen2-vl\u6a21\u578b\u7684\u6027\u80fd\u3002#398",
+    "raw_content": null,
+    "id": "191f9c-03"
+   },
+   {
+    "url": "https://docs.vllm.ai/projects/gaudi/en/latest/release_notes.html",
+    "title": "Release Notes - vLLM Hardware Plugin for Intel\u00ae Gaudi\u00ae",
+    "content": "# Release Notes\u00b6\n## 0.26.0\u00b6\nIt adds new model support for MiniMax-M3, the Gemma-4 family, the Kimi-K2.5 vision tower, and Qwen3-Coder-Next, improves MXFP4 gpt-oss serving and FP8/INC quantization stability, reduces graph compilation and warmup overhead, strengthens security, and restores the latest `transformers` version.\n\nFor a full list of changes, see the Detailed Release Notes.\n\n## 0.24.0\u00b6\n\nThis version is based on vLLM 0.24.0 and supports Intel\u00ae Gaudi\u00ae Software v1.24.1 with PyTorch 2.11. [...] \n## 0.21.0\u00b6\nThis release introduces a new padding-aware bucketing strategy for improved memory utilization, W8A8 INT8 quantization with BF16 fallback, and FusedSDPA slicing for better attention performance. It adds an OpenAI-compatible `/v1/models/switch` entrypoint with per-model tool-calling and FP8 configs for online model swap, HPU-specific KV-offload and async speculative decoding fixes, and NIXL connector fixes for heterogeneous and homogeneous deployments. [...] \n## 0.15.1\u00b6\nThis release introduces validated support for Granite 4.0-h and Qwen3-VL (dense and MoE variants) on Intel Gaudi 3, alongside significant Llama 4 stability fixes. It also features major prefill performance improvements via full chunked prefill attention, FlashAttention online merge, b2b matmul operations, and KV cache sharing. Additionally, this version adds HPU ops for Mamba/SSM architectures to enable hybrid models, and introduces new support for ModelOpt FP8 quantization.",
+    "score": 0.7401744,
+    "raw_content": null,
+    "id": "722395-04"
+   },
+   {
+    "url": "https://freedom.tech/project/vllm",
+    "title": "vLLM release history | Freedom.Tech",
+    "score": 0.7364006,
+    "content": "# vLLM\n## Release history\n### vLLM 0.27.1\nAI release Aug 10, 2026\n\n### vLLM 0.27.0\n\n561 commits from 242; Review the changelog before upgrading production inference workloads \n\nAI release Jul 27, 2026\n\n### vLLM 0.26.0\n\nVLLM 0.26.0 adds Inkling model support, DeepSeek-V4 performance optimizations, fp32 generation heads, flexible attention backends, and mature KV offloading with tiered storage \n\nAI release Jul 25, 2026\n\n### vLLM 0.26.0\n\n411 commits from 212; Check release notes for model and hardware support changes [...] \n### vLLM 0.22.1\nVLLM 0.22.1 adds Mellum v2 support, enables zentorch-accelerated quantized inference on AMD Zen CPUs, and fixes multi-node Ray serving hangs and model initialization regressions \n\nAI release May 29, 2026\n\n### vLLM 0.22.0\n\nVLLM 0.22.0 hardens DeepSeek V4 with fused kernels and CUDA graphs, advances Model Runner V2 toward default, adds experimental Rust frontend, and enables multi-tier KV cache offloading for extended memory management \n\nAI release May 15, 2026 [...] \n\n### vLLM 0.21.0\nVLLM 0.21.0 adds KV offload + hybrid memory allocator integration, speculative decoding with thinking budgets, TOKENSPEED\\_MLA for Blackwell, and requires C++20 and Transformers v5 \n\nAI release May 10, 2026\n\n### vLLM 0.20.2\n\nVLLM 0.20.2 fixes DeepSeek V4 sparse attention hangs, KV cache allocation failures, gpt-oss torch.compile compatibility, and Qwen3-VL load issues",
+    "raw_content": null,
+    "id": "42062c-05"
+   },
+   {
+    "url": "https://docs.vllm.ai/projects/ascend/en/latest/user_guide/release_notes.html",
+    "title": "Release Notes - vLLM Ascend",
+    "score": 0.7356416,
+    "content": "# Release Notes\u00b6\n## v0.11.0 - 2025.12.16\u00b6\n### Highlights\u00b6\n- Improved the performance for deepseek 3/3.1. #3995\n- Fixed the accuracy bug for qwen3-vl. #4811\n- Improved the performance of sample. #4153\n- Eagle3 is back now. #4721 [...] \n## v0.10.1rc1 - 2025.09.04\u00b6\n### Others\u00b6\n  - Added `lmhead_tensor_parallel_size` in `additional_config`, set it to enable lmhead tensor parallel. #2309\n  - Some unused environment variables `HCCN_PATH`, `PROMPT_DEVICE_ID`, `DECODE_DEVICE_ID`, `LLMDATADIST_COMM_PORT` and `LLMDATADIST_SYNC_CACHE_WAIT_TIME` are removed. #2448\n  - Environment variable `VLLM_LLMDD_RPC_PORT` is renamed to `VLLM_ASCEND_LLMDD_RPC_PORT` now. #2450 [...] \n## v0.10.0rc1 - 2025.08.07\u00b6\n### Core\u00b6\n- Ascend PyTorch adapter (torch\\_npu) has been upgraded to `2.7.1.dev20250724`. #1562 And CANN has been upgraded to `8.2.RC1`. #1653 Don't forget to update them in your environment or using the latest images.\n- vLLM Ascend works on Atlas 800I A3 now, and the image on A3 will be released from this version on. #1582",
+    "raw_content": null,
+    "id": "e806d7-06"
+   },
+   {
+    "url": "https://fazm.ai/blog/vllm-0-8-2-release-date",
+    "title": "vLLM 0.8.2 Release Date, Changelog, and Upgrade Guide - Fazm Blog",
+    "score": 0.7310586,
+    "content": "# vLLM 0.8.2 Release Date: March 25, 2025\n## What Changed in vLLM 0.8.2\n### FP8 KV Cache Support\nvLLM 0.8.2 added FP8 (8-bit floating point) support for the KV cache, reducing memory usage for cached key-value pairs by roughly 50% compared to FP16. This is significant for long-context serving where KV cache dominates GPU memory consumption. [...] \n### TPU Support Improvements\nThe release expanded TPU support with ragged attention, tensor parallelism, and a new MHA Pallas backend. Teams running vLLM on Google Cloud TPUs gained meaningfully better performance and feature parity with the CUDA path. [...] \n\n### Other Notable Changes\n* fastsafetensors loader: Faster model weight loading via integrated safetensors support\n* Tool calling and reasoning parser: Support for function calling patterns in the serving layer\n* Tele-FLM model support: New model architecture added\n* Pipeline parallel for TransformersModel: Broader multi-GPU support",
+    "raw_content": null,
+    "id": "8901e6-07"
+   },
+   {
+    "url": "https://docs.flagos.io/projects/vllm-plugin-FL/en/latest/release_notes/release-notes.html",
+    "title": "Release Notes \u2014 VLLM-Plugin-FL Documentation",
+    "score": 0.7159208,
+    "content": "# Release Notes\n## v0.3.0\n  - Support for vLLM 0.24.0, including the official vLLM 0.24 CUDA stable-ABI wheels; the FlagCX connector now covers vLLM 0.20-0.24.\n  - Vendor backends upgraded to vLLM 0.24.0: MetaX C550, Moore Threads MUSA (MTT S5000), Iluvatar BI-V150, T-Head (PPU) attention backend and empty mode, Sunrise attention backend, Tsingmicro TXDA, and the Hygon workflow. [...] - Quantization inference: W8A8 adapted to vLLM 0.24, plus Arm CPU support for Qwen packed W4A8 and GDN.\n  - Qwen3.5 text-only runtime compatibility on vLLM 0.24.",
+    "raw_content": null,
+    "id": "3215e7-08"
+   },
+   {
+    "url": "https://docs.flagos.io/projects/FlagGems-vllm/en/latest/release_notes/release-notes.html",
+    "title": "Release Notes \u2014 FlagGems-vLLM Documentation",
+    "score": 0.6920179,
+    "content": "# Release Notes\n## v0.2.0\n  - DeepSeek V4 sparse attention operators: Mega-MoE input staging, fused indexer Q with RoPE and quantization, and sparse attention forward.\n  - Qwen4 model operators, including QSA paged attention kernels, grouped Gemma RMSNorm, and hyper-connection operators.\n  - Flash Linear Attention operators: chunk Kimi Delta Attention (KDA), chunk gated delta rule, and parallel native sparse attention (NSA) with its compression variant. [...] - MoE operators: a generic fused MoE interface, GPTQ INT4/MXFP4 fused MoE, router GEMM, and persistent top-K decoding.\n  - Quantization and linear algebra operators: scaled INT8 quantization and scaled matrix multiplication, with scaled INT8 quantization extended to MetaX, Hygon, Moore Threads, Iluvatar, Enflame, Ascend, and Kunlunxin. [...] - Attention operators: FP8 variable-length FlashAttention-2 with block-wise descales, paged FP8/FP4 multi-query attention logits, and a unified paged attention kernel supporting GQA.\n  - The exported operator set now covers 109 operators. For more information, see\nOperator List.\n- Improved features:\n  - Performance tuning for chunk gated delta rule, chunk KDA, grouped top-K, fused add-RMSNorm, MoE summation, FP8 MQA logits, and scaled matrix multiplication.",
+    "raw_content": null,
+    "id": "b4c90d-09"
+   }
+  ],
+  "response_time": 0.01,
+  "request_id": "e0f080fa-ea0f-4220-a0b8-a40ee2433cdc"
+ }
+}

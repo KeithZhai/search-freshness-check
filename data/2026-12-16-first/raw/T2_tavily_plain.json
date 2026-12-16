@@ -1,0 +1,100 @@
+{
+ "task": "T2",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:41:32+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 898,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://pandromeda.com/software/is-github-down-inside-this-weeks-repeated-outages",
+    "title": "GitHub Down? This Week\u2019s Outage Timeline, Explained | Pandromeda",
+    "score": 0.8045595,
+    "content": "# Is GitHub Down? Inside This Week\u2019s Repeated Outages\n## Timeline: Every GitHub Incident, October 1\u20137\nThe table below is built directly from the incident updates GitHub posted to its status page. Times are UTC as published.\n| Date | Time (UTC) | Incident | Components Affected | Duration | Status |\n|---|---|---|---|---|---|\n| Oct 5\u20136 | 23:05\u201301:32 | Disruption with some GitHub services | Billing, licensing, settings pages | ~2 h 27 min | Resolved |\n| Oct 6 | 19:57\u201323:40 | Several services degraded | Pull Requests, Issues, Webhooks | ~3 h 43 min | Resolved | [...] \n## What Was Affected: Git, Pull Requests, Actions, Issues, Webhooks\n- Git Operations \u2014 clones, pushes, pulls, and fetches, impaired in both October 7 incidents.\n- Pull Requests \u2014 page loads, merges, and reviews, affected on October 6 and both October 7 incidents.\n- Actions \u2014 workflow runs and hosted-runner job starts, hit on October 1, October 5, and both October 7 incidents, making it the single most frequently affected component of the week. [...] \n- Issues \u2014 degraded on October 6 and in the second October 7 incident.\n- Webhooks \u2014 degraded on October 6, delaying downstream automations and integrations that depend on GitHub events firing promptly.",
+    "raw_content": null,
+    "id": "7a65e0-00"
+   },
+   {
+    "url": "https://for.you.com/posts/github-outage-on-october-7-caps-a-week-of-actions-and-git-9f34bb3f",
+    "title": "GitHub Outage on October 7 Caps a Week of Actions and Git",
+    "score": 0.7505527,
+    "content": "# A bad week, then a worse Wednesday\nGitHub confirmed that webhooks, Actions, pull requests and issues were all degraded.3 Users posting to one outage tracker described the same problems in plain terms: Actions was down, Git operations were down, and pull requests could not be merged. Those reports came from Canada, the United Kingdom and South Africa.2\n\nGitHub's status page gives the most exact timeline. GitHub says it saw widespread impact across its services between 15:06 and 15:16 UTC. [...] Developers were told to check overnight build logs and restart jobs by hand.11 On October 6, issues, pull requests and webhooks were briefly degraded, and GitHub paused enterprise migrations for several hours.1 On October 1, Actions jobs were delayed.1\n\n## Reports differ on how long it lasted\n\nThe accounts disagree about duration, and the difference matters.",
+    "raw_content": null,
+    "id": "d3d2b3-01"
+   },
+   {
+    "url": "https://incidents.fru.dev/incidents/github-kn7gv3tlfc54",
+    "title": "GitHub outage Jun 17, 2026: Incident With Webhooks",
+    "score": 0.74761593,
+    "content": "GitHub\u00b7 Developer toolsJun 17, 2026, 19:00 UTC 6 months ago\n\n# Incident With Webhooks\n\n## Final update\n\nOn June 17, 2026, between 11:35 UTC and 19:20 UTC, the Webhooks service was degraded and delivered webhook payloads with missing installation information. On average, 11.3% of webhook deliveries were impacted. Customers relying on the installation field for authentication or routing were unable to process affected webhooks. [...] \n## Timeline [...] \nThis was due to a defect in a new delivery code path that failed to include installation data in webhook payloads. We mitigated the incident by disabling the feature flag controlling the new code path. We are working to improve our automated validation of webhook payloads, and introduce automated alerting for webhook payload regressions to reduce our time to detection and mitigation of issues like this one in the future. The following events were affected: branch\\_protection\\_configuration,",
+    "raw_content": null,
+    "id": "1c5a83-02"
+   },
+   {
+    "url": "https://www.nacionale.com/en/articles/is-github-down-actions-webhooks-outage-december-2",
+    "title": "GitHub Actions in partial outage, webhooks delayed",
+    "score": 0.7405498,
+    "content": "Partly: GitHub Actions is in a partial outage and webhooks are delayed, according to GitHub\u2019s status page, which opened an incident titled \u201cIncident with Webhooks and Actions\u201d at 16:26 UTC (11:26 a.m. ET) on Wednesday, December 2. The rest of GitHub is listed as working normally.\n\nWikimedia Commons\u00b7\n\nCC BY-SA 3.0\n\nGitHub rates the incident\u2019s impact as \u201cmajor\u201d in the status page\u2019s incident feed, and it was still under investigation at the latest update, posted at 11:34 a.m. ET. [...] \n# What GitHub has said\nGitHub has not said what caused the problem, how many users are affected or when it expects a fix.\n\nThe outage tracker StatusGator also lists the Webhooks and Actions incident as ongoing. Its user-submitted reports for GitHub on Wednesday were few, which suggests many users may not have noticed yet; Nacionale could not independently measure how many people are affected.",
+    "raw_content": null,
+    "id": "309610-03"
+   },
+   {
+    "url": "https://incidents.fru.dev/incidents/github-ffz2k716tlhx",
+    "title": "GitHub outage Feb 9, 2026: Degraded Performance in Webhooks",
+    "score": 0.7358315,
+    "content": "Incidentsby Glyph\n\nWho is down right now\n\nDown now35This week275\n\n35 down now \u00b7 275 this week\n\nGitHub \u00b7 Developer toolsFeb 9, 2026, 08:15 UTC 9mo9 months ago\n\n# Degraded Performance in Webhooks API and UI, Pull Requests\n\nMinorStorageUpdated 51d ago\n\nFeb 9, 08:15 UTCFeb 9, 11:26 UTC\n\nDuration\n\n3h 11m\n\nImpact\n\nMinor\n\nRoot cause\n\nStorage\n\nGitHub, 90 days\n\n73incidents\n\nAffected\n\nNot listed by the vendor.\n\nStatus page [...] \n\n## Final update\n\nOn February 9, 2026, between 07:05 UTC and 11:26 UTC, GitHub experienced intermittent degradation across Issues, Pull Requests, Webhooks, Actions, and Git operations. Approximately every 30 minutes, users encountered brief periods of elevated errors and timeouts lasting roughly 15 seconds each. [...] \n## Timeline\nOn February 9, 2026, between 07:05 UTC and 11:26 UTC, GitHub experienced intermittent degradation across Issues, Pull Requests, Webhooks, Actions, and Git operations. Approximately every 30 minutes, users encountered brief periods of elevated errors and timeouts lasting roughly 15 seconds each. During the incident window, approximately 1\u20132% of requests were impacted across these services, with Git operations experiencing up to 7% error rates during individual spikes.",
+    "raw_content": null,
+    "id": "8b7649-04"
+   },
+   {
+    "url": "https://uptimerobot.com/is-it-down/github/2026-11-12",
+    "title": "GitHub outage, 12 November 2026: Webhooks | UptimeRobot",
+    "score": 0.728362,
+    "content": "# GitHub outage, 12 November 2026: Webhooks\n## What happened?\nThe first was described as an \"Incident with Webhooks API\", with GitHub saying the Webhooks API was \"experiencing timeouts and errors impacting about 1% of customer traffic.\" That one ran 53 minutes, with GitHub reporting traffic had recovered by 19:20 UTC before marking it resolved at 19:33 UTC. The second incident started at 19:36 UTC and was labelled \"Disruption with Email Delivery\". [...] GitHub said users \"may be unable to sign-in, verify e-mail addresses, reset passwords, or receive e-mail notifications due to degradation with an upstream e-mail provider.\" That incident ran 2h 9m, the longest of the day, and GitHub later clarified that only users whose email was hosted by the affected upstream provider were impacted, while others saw normal service. It was marked resolved at 21:43 UTC. No independent user reports were filed during either window. [...] GitHub's component list names only Webhooks as affected, though the email disruption clearly touched a separate, unlisted dependency on an upstream provider. In both cases GitHub says a root cause analysis will be shared when available, but none has been published yet.\n\n## Learning\n\nThis is a case where the fault sat in GitHub's dependencies rather than in the core service you'd normally watch.",
+    "raw_content": null,
+    "id": "a36870-05"
+   },
+   {
+    "url": "https://www.host-tracker.com/en/is-github-down/incidents/2026-11-11-2022",
+    "title": "GitHub outage on November 11, 2026: Incident with Webhooks",
+    "score": 0.7280721,
+    "content": "# GitHub outage on November 11, 2026: Incident with Webhooks\n## Timeline\nWe are investigating reports of degraded performance for Webhooks\n2. Official Monitoring\nWebhooks is operating normally.\n3. Official Resolved\nOn November 11, 2026, from 20:05 to 21:02 UTC, customers experienced delayed or failed Actions workflow starts, webhook errors and delivery delays, slower GitHub Apps API requests, and reduced availability of Copilot features, including Code Review. GitHub Pages builds were also delayed. See  for further analysis. [...] In the Central US data residency stamp, between 20:06 and 20:50 UTC, about 63% of webhook API requests failed and 27% of deliveries were not recorded; those deliveries reached their destinations but remain unavailable to view or redeliver. The disruption was caused by an Azure Cosmos DB regional outage affecting database accounts used by these services.",
+    "raw_content": null,
+    "id": "984d24-06"
+   },
+   {
+    "url": "https://windowsforum.com/news/github-database-outage-disrupts-actions-and-webhooks-how-to-recover-missed-ci-triggers.455044/post-1019855",
+    "title": "GitHub Database Outage Disrupts Actions and Webhooks: How to Recover Missed CI Triggers",
+    "score": 0.72603726,
+    "content": "# Part of a Larger Pattern: AI Scale Meets Cloud Migration\u200b\nJust one week earlier, on November 25, GitHub suffered a critical 57-minute disruption from 15:55 UTC to 16:52 UTC across Actions, Git operations, pull requests, Issues, Packages, Pages, and webhooks. GitHub attributed that outage to \"high database load\" and restored service by reworking database load distribution.",
+    "raw_content": null,
+    "id": "171942-07"
+   },
+   {
+    "url": "https://incidents.fru.dev/incidents/github-f3kmjlk25vhd",
+    "title": "GitHub outage May 28, 2026: Webhook APIs and UI Degraded",
+    "score": 0.7208598,
+    "content": "Incidentsby Glyph\n\nWho is down right now\n\nDown now35This week275\n\n35 down now \u00b7 275 this week\n\nGitHub \u00b7 Developer toolsMay 28, 2026, 01:13 UTC 5mo5 months ago\n\n# Webhook APIs and UI Degraded\n\nMinorBugUpdated 51d ago\n\nMay 28, 01:13 UTCMay 28, 01:32 UTC\n\nDuration\n\n19m\n\nImpact\n\nMinor\n\nRoot cause\n\nBug\n\nGitHub, 90 days\n\n73incidents\n\nAffected\n\nNot listed by the vendor.\n\nStatus page [...] \n## Timeline\n1. Resolved\u00b7 May 28, 01:32 UTC\nOn May 28, 2026, between 00:54 UTC and 01:19 UTC, some users experienced errors when interacting with the Webhooks API, including webhook delivery history and configuration endpoints. On average, the error rate was 0.28% and peaked at 0.45%. This was due to a bug that caused a single Kubernetes pod to enter a CrashLoopBackOff after receiving a 500 with an empty response body from Cosmos DB. We mitigated the incident by restarting the service.",
+    "raw_content": null,
+    "id": "1b24b2-08"
+   },
+   {
+    "url": "https://incidents.fru.dev/incidents/github-gl7yhd7jx00v",
+    "title": "GitHub outage Nov 12, 2026: Incident with Webhooks API",
+    "score": 0.7189892,
+    "content": "GitHub\u00b7 Developer toolsNov 12, 2026, 18:43 UTC 4 weeks ago\n\n# Incident with Webhooks API\n\n## Final update\n\nOn November 12, 2026, between 17:59 UTC and 19:05 UTC, the GitHub Webhooks API experienced elevated latency and timeouts. During this time, about 1.23% of Webhooks API requests were slower than normal or timed out, peaking at about 3.63% of requests for a short period. 0.14% of webhook API requests failed during the incident. Webhook deliveries were unaffected. [...] \n## Timeline [...] \n\n### The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.\n3. Investigating \u00b7 Nov 12, 19:20 UTC\n### Webhooks API has traffic has recovered. We will continue to monitor for stability.\n4. Investigating \u00b7 Nov 12, 18:52 UTC\n### Webhooks API is experiencing timeouts and errors impacting about 1% of customer traffic. We are working through possible mitigation strategies.\n5. Investigating \u00b7 Nov 12, 18:43 UTC",
+    "raw_content": null,
+    "id": "30c3d1-09"
+   }
+  ],
+  "response_time": 0.72,
+  "request_id": "a27f521a-870a-4ecb-a037-619ab34a2f03"
+ }
+}

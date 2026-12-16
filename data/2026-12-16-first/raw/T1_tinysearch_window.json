@@ -1,0 +1,93 @@
+{
+ "task": "T1",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T07:41:24+00:00",
+ "query": "latest Node.js security release fixed versions",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 1181,
+ "response": {
+  "query": "latest Node.js security release fixed versions",
+  "results": [
+   {
+    "date": "2026-12-09T15:31:20Z",
+    "position": 1,
+    "site_name": "rubankarthick.com",
+    "snippet": "of bugs touches, who is exposed, and three checks I ran on old and new builds.\nNode.js shipped its December security releases today, 9 December: 26.15.0, 24.24.0 and 22.24.0. They fix 17 CVEs,",
+    "title": "Node.js 26.15.0, 24.24.0 and 22.24.0 fix 17 CVEs, including a remote HTTP/2 crash: what's in them, and three checks I ran",
+    "url": "https://rubankarthick.com/blog/node-js-26-15-0-24-24-0-and-22-24-0-fix-17-cves-including-a-remote-http-2-crash"
+   },
+   {
+    "date": "2026-12-13T01:20:00Z",
+    "position": 2,
+    "site_name": "techmeasured.com",
+    "snippet": "serve files through `respondWithFD()` over HTTP/2. No login needed, default settings |\n| CVE-2026-143942 | TLS | `socket.authorized` stays true after TLS 1.2 renegotiation to an untrusted client",
+    "title": "Node.js fixes 17 flaws, including a remote HTTP/2 crash and TLS identity bugs. Update to 26.15.0, 24.24.0 or 2",
+    "url": "https://techmeasured.com/security/nodejs-december-2026-security-releases-17-cves-4-high-http2-crash-tls-what-to-update"
+   },
+   {
+    "position": 3,
+    "site_name": "www.instagram.com",
+    "snippet": "Node.js December 2026 security releases: 17 flaws fixed in 26.15.0, 24.24.0 and 22.24.0. Node.js fixed 17 flaws on ...",
+    "title": "Node.js's 9 Dec security release fixes 17 CVEs, four rated high. Which ...",
+    "url": "https://www.instagram.com/p/Dg2g6jvAUjD/"
+   },
+   {
+    "date": "7 days ago",
+    "position": 4,
+    "site_name": "nodejs.org",
+    "snippet": "Updates are now available for the Node.js 26.x, 24.x, and 22.x release lines to address the following issues. HTTP/2: use-after-free of an in-flight file ...",
+    "title": "Wednesday, December 9, 2026 Security Releases",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+   },
+   {
+    "date": "2026-12-10T00:15:26Z",
+    "position": 5,
+    "site_name": "jmtechpower.com",
+    "snippet": "2026** the project published new versions of all three supported release lines:\n- **Node.js 26.15.0** (26.x, Active LTS) \u2014 17 CVEs fixed\n- **Node.js 24.24.0** (24.x, LTS) \u2014 16 CVEs fixed\n- **Node.js",
+    "title": "Update Node.js to 26.15.0, 24.24.0 or 22.24.0: four High-severity fixes in HTTP/2, TLS and PEM key parsing",
+    "url": "https://jmtechpower.com/article/256"
+   },
+   {
+    "date": "2026-12-09T11:15:45Z",
+    "position": 6,
+    "site_name": "patchstack.com",
+    "snippet": "On December 9, 2026, Node.js put out **22.24.0, 24.24.0 and 26.15.0**, a security release for every supported line. It fixes 17 vulnerabilities, scored between 3.3 and 8.1 on CVSS. Updating is the fix",
+    "title": "Node.js December 2026 Security Release: 17 Vulnerabilities Fixed",
+    "url": "https://patchstack.com/articles/nodejs-december-2026-security-release"
+   },
+   {
+    "position": 7,
+    "site_name": "medium.com",
+    "snippet": "This week the Node.js team shipped security releases for every supported line: 26.15.0, 24.24.0 and 22.24.0. Together they fix 17 vulnerabilities: 4 high ...",
+    "title": "Node.js Just Fixed 17 Security Bugs. Here's How to Check If You're Behind",
+    "url": "https://medium.com/@navadiyaha/node-js-just-fixed-17-security-bugs-heres-how-to-check-if-you-re-behind-aac73c28cb3e"
+   },
+   {
+    "date": "2026-12-10T07:05:36Z",
+    "position": 8,
+    "site_name": "safewebacademy.com",
+    "snippet": "| Release line | Vulnerable | Fixed |\n|---|---|---|\n| Node.js 26.x | before 26.15.0 | 26.15.0 |\n| Node.js 24.x | before 24.24.0 | 24.24.0 |\n| Node.js 22.x | before 22.24.0 | 22.24.0 |\n|",
+    "title": "Node.js Security Update: Node.js 26.15.0, 24.24.0 and 22.24.0 Fix 17 CVEs",
+    "url": "https://safewebacademy.com/nodejs-security-update-december-2026"
+   },
+   {
+    "position": 9,
+    "site_name": "www.facebook.com",
+    "snippet": "Node.js released security patches on 9 December for v22, v24 and v26. Node.js fixed 10 vulnerabilities in versions 22, 24 and 26. The fixed versions are 22.23. ...",
+    "title": "Node.js security patches released for v22, v24, and v26",
+    "url": "https://www.facebook.com/Shaz3e/posts/running-nodejs-in-production-nodejs-released-security-patches-on-9-december-for-/1490744756457259/"
+   },
+   {
+    "position": 10,
+    "site_name": "www.reddit.com",
+    "snippet": "Node.js released its December security update on December 9 for all current lines, 26.x, 24.x and 22.x. The patched builds are 26.15.0, 24.24.0 and 22.24.0.",
+    "title": "Node.js fixes 17 flaws in its December security release, including an HTTP/ ...",
+    "url": "https://www.reddit.com/r/node/comments/1ygpqps/nodejs_fixes_17_flaws_in_its_december_security/"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "task": "T5",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:02+00:00",
+ "query": "Gemini 4 Carbon API price per million tokens",
+ "window_minutes": 20160,
+ "status": 200,
+ "ms": 1002,
+ "response": {
+  "query": "Gemini 4 Carbon API price per million tokens",
+  "results": [
+   {
+    "date": "2026-12-15T00:00:00Z",
+    "position": 1,
+    "site_name": "tokenpricing.co",
+    "snippet": "the API pricing for Gemini 4 Carbon?\nPublished input pricing for Gemini 4 Carbon ranges from $0.009484 to $54.7945 per 1 million tokens across 18 providers. Output and cache-read pricing is listed",
+    "title": "Gemini 4 Carbon API Pricing \u2014 Compare Providers | TokenPricing",
+    "url": "https://tokenpricing.co/google/gemini-4-carbon"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "position": 2,
+    "site_name": "goremy.ai",
+    "snippet": "Standard-tier rates are now $4 per million input tokens (up from $2) and $20 per million output tokens (up from $10), according to Google's API pricing page,",
+    "title": "Gemini 4 Carbon and Argon API Price Increase: What It Costs - Remy",
+    "url": "https://goremy.ai/blog/articles/gemini-4-carbon-argon-api-price-increase"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "position": 3,
+    "site_name": "mlq.ai",
+    "snippet": "Standard-tier rates for Gemini 4 Carbon and Argon at $4 per million input tokens (up from $2) and $20 per million output tokens (up from $10).",
+    "title": "Google doubles API prices for its Gemini 4 Carbon and Argon coding ...",
+    "url": "https://mlq.ai/news/google-doubles-api-prices-for-gemini-4-carbon-and-argon-coding-models-as-launch-discounts-expire/"
+   },
+   {
+    "date": "2026-12-11T07:53:48Z",
+    "position": 4,
+    "site_name": "openbeat.io",
+    "snippet": "**Gemini 4 Carbon** costs **$4.00** per million input tokens and **$20.0** per million output tokens on the Google API, and **$0.20** per million cached input tokens. Context window: 1.0M tokens.",
+    "title": "Gemini 4 Carbon API pricing: $4.00 input, $20.0 output per 1M tokens",
+    "url": "https://openbeat.io/prices/gemini-4-carbon"
+   },
+   {
+    "date": "2026-12-11T00:00:00Z",
+    "position": 5,
+    "site_name": "tokenbill.dev",
+    "snippet": "Gemini 4 Carbon is a model from Google in the \u201cFlagship\u201d class. It costs $4.00 per million input tokens and $20.00 per million output tokens, and $0.20 per million cached input tokens. Below you can",
+    "title": "Gemini 4 Carbon API Price and Cost (Dec 2026) \u00b7 Token Bill",
+    "url": "https://tokenbill.dev/models/gemini-4-carbon"
+   },
+   {
+    "date": "Dec 5, 2026",
+    "position": 6,
+    "site_name": "levelup.gitconnected.com",
+    "snippet": "Gemini 4 Argon and Gemini 4 Carbon went from $2 per million input tokens and $10 per million output tokens to $4 and $20. Cached input went from $0.10 to $0.20.",
+    "title": "Gemini API Pricing Doubled: What Changed on December 1",
+    "url": "https://levelup.gitconnected.com/gemini-pricing-doubled-on-december-1-the-old-rate-was-always-called-introductory-c50044830a31"
+   },
+   {
+    "position": 7,
+    "site_name": "www.instagram.com",
+    "snippet": "Google's API price for Gemini 4 Carbon and Gemini 4 Argon is now $4 per million input tokens and $20 per million output tokens, up from the $2 and $10 they ...",
+    "title": "Google has doubled API prices for Gemini 4 Carbon and Argon as their ...",
+    "url": "https://www.instagram.com/p/DgrkjiJHTtb/"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "position": 8,
+    "site_name": "www.theregister.com",
+    "snippet": "Google has doubled API prices for Gemini 4 Carbon ... Input rates rise from $0.75 to $1.50 per million tokens, while output rates increase from $3.75 to $7.50.",
+    "title": "Google doubles API prices for Gemini coding models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+   },
+   {
+    "date": "2026-12-13T18:30:00Z",
+    "position": 9,
+    "site_name": "aiganak.com",
+    "snippet": "Gemini 4 Carbon cost per million tokens?\nGemini 4 Carbon costs $4 input, $0.2 cached input and $20 output per million tokens at Google's standard list price, checked 4 December 2026. Batch",
+    "title": "Gemini 4 Carbon API pricing: $4 / $20 per 1M tokens",
+    "url": "https://aiganak.com/llm-api-pricing/gemini-4-carbon"
+   },
+   {
+    "date": "3 days ago",
+    "position": 10,
+    "site_name": "mashable.com",
+    "snippet": "According to the price listing, the standard rates for both models are now $4 per million input tokens and $20 per million output tokens. The input rate doubled ...",
+    "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
+    "url": "https://mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

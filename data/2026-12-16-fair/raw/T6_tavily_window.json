@@ -1,0 +1,28 @@
+{
+ "task": "T6",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:19+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 2478,
+ "response": {
+  "query": "is gpt-5 still available in the OpenAI API",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+    "title": "OpenAI",
+    "content": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai \u00b7 12,235,245 followers [...] \n## Company details\n- Industry codes: SIC 7372, NAICS 513\n- Company type: Partnership\n- Business model: B2B, B2C \u00b7 SaaS\n- Social profiles:      \n- Logo: \n## Products and services\n- Business areas: Artificial Intelligence Research, Generative AI Models, AI Deployment and Enterprise Solutions, AI API Platform\n- Products: Generative AI Chat Interface, Enterprise AI Platform, AI API Access, Developer Tools and SDKs, AI Plugins and Extensions, Educational AI Tools [...] \n- Categories: technology/research, openai consulting services provider, openai consulting services, artificial intelligence and machine learning, technology, application-software, artificial-intelligence, platform, artificial general intelligence, development, human-level problems, research",
+    "score": 0.019870713,
+    "raw_content": null,
+    "id": "9a302c-00"
+   }
+  ],
+  "response_time": 2.29,
+  "request_id": "fd179289-70b5-459a-b2c0-f3adf9a33182"
+ }
+}

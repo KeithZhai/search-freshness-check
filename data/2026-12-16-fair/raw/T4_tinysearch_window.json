@@ -1,0 +1,96 @@
+{
+ "task": "T4",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:06:54+00:00",
+ "query": "vLLM latest release notes",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 757,
+ "response": {
+  "query": "vLLM latest release notes",
+  "results": [
+   {
+    "position": 1,
+    "site_name": "note.com",
+    "snippet": "In December 2026, the latest version 0.35.0 of vLLM, an open-source LLM inference engine, was officially released. This release integrates 1,709 commits from ...",
+    "title": "[News] vLLM 0.35.0 Released, Significantly Expanding Support for ...",
+    "url": "https://note.com/natty_toucan386/n/n1c2552ebb0ae?hl=en"
+   },
+   {
+    "date": "2026-12-10T06:34:09Z",
+    "position": 2,
+    "site_name": "releases.fru.dev",
+    "snippet": "### [vLLM 0.34.0](https://releases.fru.dev/releases/vllm-2026-11-16-vllm-0-34-0)\nvLLM 0.34.0 released with extensible KV caching enabled by default, support for 10 new models, performance",
+    "title": "vLLM release notes: what's new | Releases",
+    "url": "https://releases.fru.dev/products/vllm"
+   },
+   {
+    "date": "3 days ago",
+    "position": 3,
+    "site_name": "docs.vllm.ai",
+    "snippet": "Click here to view docs for the latest stable release. This API server is used only for demonstrating usage of AsyncEngine and simple performance benchmarks.",
+    "title": "API Server",
+    "url": "https://docs.vllm.ai/en/latest/examples/applications/api_server/"
+   },
+   {
+    "date": "8 hours ago",
+    "position": 4,
+    "site_name": "docs.vllm.ai",
+    "snippet": "You are viewing the latest developer preview docs. Click here to view docs for the latest stable release. logo vLLM Score OpenAI Chat Completion With Reasoning ...",
+    "title": "Score",
+    "url": "https://docs.vllm.ai/en/latest/examples/pooling/score/"
+   },
+   {
+    "date": "9 hours ago",
+    "position": 5,
+    "site_name": "recipes.vllm.ai",
+    "snippet": "Every change to the vLLM recipes, commits that changed recipes in their source repos, newest first. vLLM version in the GB300 c46 preset note #74349",
+    "title": "Changelog",
+    "url": "https://recipes.vllm.ai/changelog"
+   },
+   {
+    "date": "2026-12-10T00:00:00Z",
+    "position": 6,
+    "site_name": "vllm.ai",
+    "snippet": "Day-0 vLLM support for Mistral Large 4 with sparse MLA, cross-layer KV sharing, DSpark speculative decoding, DCP/PCP long context and NIXL P/D on NVIDIA Blackwell.](/blog/2026-10-29-mistral-large-4)",
+    "title": "vLLM Blog",
+    "url": "https://vllm.ai/blog/tags/speculative-decoding"
+   },
+   {
+    "date": "2026-12-15T00:00:00Z",
+    "position": 7,
+    "site_name": "vllm.ai",
+    "snippet": "## TL;DR\nWe nearly rewrote the all-reduce implementation in vLLM when a TP8 `rocprof` trace showed that QuickReduce cost nearly half of the prefill time, making it appear to be the main bottleneck.",
+    "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+    "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce"
+   },
+   {
+    "date": "2026-12-11T13:00:00Z",
+    "position": 8,
+    "site_name": "systemdesign.academy",
+    "snippet": "on one or more GPUs and answers many people at the same time through an OpenAI-style API. Version 0.35.0 came out on 8 December 2026, three weeks after 0.34. The release notes list 1,709 commits, most",
+    "title": "vLLM 0.35 explained: Python 3.14 images, two security fixes, what was removed, and how to upgrade safely",
+    "url": "https://systemdesign.academy/explained/vllm-0-35"
+   },
+   {
+    "date": "2026-12-13T05:47:44Z",
+    "position": 9,
+    "site_name": "systemdesignacademy.medium.com",
+    "snippet": "language model on their own GPUs and answer many users at once through an OpenAI-style API. Version 0.34.0 came out on 16 November 2026, with 1,061 commits from 412 contributors. I read the release",
+    "title": "vLLM 0.34 explained: bigger KV cache, 64-token block size and how to upgrade safely",
+    "url": "https://systemdesignacademy.medium.com/vllm-0-34-explained-why-the-kv-cache-got-bigger-on-the-same-gpu-and-three-settings-to-check-92287275a7d0"
+   },
+   {
+    "date": "6 days ago",
+    "position": 10,
+    "site_name": "docs.runpod.io",
+    "snippet": "The latest vLLM worker release, v2.30.3, is built on vLLM v0.32.0. The worker starts vllm serve with flags built from your environment variables. The tables ...",
+    "title": "vLLM environment variables",
+    "url": "https://docs.runpod.io/serverless/vllm/environment-variables"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

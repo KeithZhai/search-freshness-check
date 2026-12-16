@@ -1,0 +1,104 @@
+{
+  "run_date": "2026-12-16",
+  "tasks": [
+    {
+      "id": "T1",
+      "query": "latest Node.js security release fixed versions",
+      "window_minutes": 10080,
+      "fresh_answer": "Node.js 22.24.0, 24.24.0 and 26.15.0, released Dec 9, 2026",
+      "source": "nodejs/node changelogs; nodejs.org December 2026 security release post",
+      "match": [
+        "22\\.24\\.0|24\\.24\\.0|26\\.15\\.0"
+      ],
+      "purpose": "Find which Node.js versions the most recent security release fixed",
+      "news": false
+    },
+    {
+      "id": "T2",
+      "query": "GitHub webhooks outage this week",
+      "window_minutes": 10080,
+      "fresh_answer": "\"Incident with Webhooks\", Dec 13, 2026, 17:25 to 19:23 UTC",
+      "source": "githubstatus.com",
+      "match": [
+        "(dec(ember)?\\.? 13|13 dec|2026-12-13)",
+        "webhook"
+      ],
+      "purpose": "Find whether GitHub had a webhooks outage or incident this week",
+      "news": true
+    },
+    {
+      "id": "T3",
+      "query": "LangChain Python latest release version",
+      "window_minutes": 1440,
+      "fresh_answer": "langchain 1.7.0, uploaded Dec 15, 2026 00:01 UTC",
+      "source": "PyPI JSON API for langchain, captured at run time",
+      "match": [
+        "(?<!core==)(?<!core )(?<!core v)\\b1\\.7\\.0",
+        "langchain"
+      ],
+      "purpose": "Find the current latest released version of the LangChain Python package",
+      "news": false
+    },
+    {
+      "id": "T4",
+      "query": "vLLM latest release notes",
+      "window_minutes": 10080,
+      "fresh_answer": "vllm 0.35.0, uploaded Dec 8, 2026",
+      "source": "PyPI JSON API for vllm, captured at run time",
+      "match": [
+        "0\\.35\\.0"
+      ],
+      "purpose": "Find the release notes of the newest vLLM release",
+      "news": false
+    },
+    {
+      "id": "T5",
+      "query": "Gemini 4 Carbon API price per million tokens",
+      "window_minutes": 20160,
+      "fresh_answer": "$4 input / $20 output per 1M tokens since Dec 1, 2026 (was $2 / $10)",
+      "source": "Google's Nov 10, 2026 launch post on blog.google",
+      "match": [
+        "\\$4(\\.00)?\\s*(/|per|input)|\\$20(\\.00)?\\s*(/|per|output)"
+      ],
+      "purpose": "Find the current API price per million tokens for Gemini 4 Carbon",
+      "news": false
+    },
+    {
+      "id": "T6",
+      "query": "is gpt-5 still available in the OpenAI API",
+      "window_minutes": 10080,
+      "fresh_answer": "No. API shutdown date Dec 11, 2026",
+      "source": "developers.openai.com/api/docs/deprecations",
+      "match": [
+        "(dec(ember)?\\.? 11|2026-12-11)",
+        "gpt-5"
+      ],
+      "purpose": "Find out whether OpenAI still offers gpt-5 in its API or has shut it down",
+      "news": true
+    },
+    {
+      "id": "T7",
+      "query": "paper on whether coding agents can build search engines",
+      "window_minutes": 10080,
+      "fresh_answer": "arXiv 2612.16984, submitted Dec 10, 2026",
+      "source": "arxiv.org/abs/2612.16984",
+      "match": [
+        "2612\\.16984|can coding agents build search engines"
+      ],
+      "purpose": "Find a recent research paper on whether coding agents can build search engines",
+      "news": false
+    },
+    {
+      "id": "T8",
+      "query": "FastAPI release notes latest version",
+      "window_minutes": 1440,
+      "fresh_answer": "fastapi 0.168.1, uploaded Dec 14, 2026 18:08 UTC",
+      "source": "PyPI JSON API for fastapi, captured at run time",
+      "match": [
+        "0\\.168\\.1"
+      ],
+      "purpose": "Find the release notes of the newest FastAPI version",
+      "news": false
+    }
+  ]
+}

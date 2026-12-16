@@ -1,0 +1,100 @@
+{
+ "task": "T4",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T07:42:00+00:00",
+ "query": "vLLM latest release notes",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 769,
+ "response": {
+  "query": "vLLM latest release notes",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://gyanaangan.in/blog/vllm-0350-released-deepseek-v41-cuda-132-and-upgrade-checklist",
+    "title": "vLLM 0.35.0 Released: DeepSeek V4.1, CUDA 13.2 and Upgrade Checklist - GyanAangan Blog",
+    "score": 0.7592254,
+    "content": "# vLLM 0.35.0 Released: DeepSeek V4.1, CUDA 13.2 and Upgrade Checklist\nAI\n\nUpdated December 10, 2026. vLLM 0.35.0 arrived on December 8, with its Python distribution uploaded to PyPI the same day. For teams operating self-hosted language models, this is a compatibility and migration release as much as a model-support update. The most important question is not whether to install the latest version immediately, but whether your existing model, GPU and application contract survive the change. [...] \n\n## What changed in vLLM 0.35.0?\nThe official release notes identify expanded support for DeepSeek V4.1 on A100 and H100, alongside additional model integrations including Inkling 2 and Tencent HY4. Container builds now default to Python 3.14, NVIDIA builds move to CUDA 13.2.1, and AMD release artifacts use ROCm 10.1. These are upstream release facts, not results from our own hardware testing. [...] \n## Breaking changes to check before upgrading\n| Area | Migration action |\n|---|---|\n| Startup configuration | Audit removed options including --mamba-cache-mode and --disable-cascade-attn. |\n| Legacy entrypoints | Plan migration away from deprecated API and batch entrypoints before their scheduled removal. |",
+    "raw_content": null,
+    "id": "c5c13f-00"
+   },
+   {
+    "url": "https://www.systemdesign.academy/explained/vllm-0-35",
+    "title": "vLLM 0.35: what changed and how to upgrade safely",
+    "score": 0.7592254,
+    "content": "# What changed in vLLM 0.35?\nvLLM is a program that runs a large language model on one or more GPUs and answers many people at the same time through an OpenAI-style API. Version 0.35.0 came out on 8 December 2026, three weeks after 0.34. The release notes list 1,709 commits, most of them new GPU kernels, support for new models such as Kimi K3.1 Pro and Thinking Machines' Inkling 2, and faster decoding for particular models on particular GPUs. [...] Four changes matter to almost everyone who runs it. Two security bugs are fixed. The official Docker images now run Python 3.14 and CUDA 13.2. Several old models, flags and one structured-output backend are removed. And a new /health\\_generate endpoint tells you when the server can really generate text, not just that the process is up.\n\nIf you only read one part of this page, read the security section. Those two fixes are the reason not to stay on 0.34.",
+    "raw_content": null,
+    "id": "f179b7-01"
+   },
+   {
+    "url": "https://note.com/natty_toucan386/n/n1c2552ebb0ae?hl=en",
+    "title": "[News] vLLM 0.35.0 Released, Significantly Expanding Support for Latest LLMs\uff5cYoshi_it",
+    "score": 0.7525585,
+    "content": "# vLLM 0.35.0 Release Overview and Expanded Support for Latest LLMs\n## Standardization of new-generation hardware and execution environments (Python 3.14, CUDA 13.2, ROCm 10.1)\nIn vLLM 0.35.0, the standard versions of the runtime and various libraries that form the foundation of the operational environment have been significantly updated. The default Python environment for Docker release images has migrated from the previous Python 3.12 to Python 3.14.\n\nThe main updates for the hardware and driver layers are as follows. [...] The changes in inference latency after the environment update are shown in the graph below.\n\nFigure 2\n\n## Efficient memory management technology and acceleration mechanisms for decoding processing\n\n### KV cache optimization and elimination of memory fragmentation via PagedAttention\n\nThe biggest bottleneck in LLM inference processing lies in the management of KV cache memory, which holds the Key-Value vectors during model generation. [...] \n## Latest feature extensions and security enhancements for the inference engine\nIn vLLM 0.35.0, architectural integration and security measures have been thoroughly implemented. The previously existing Model Runner V1 has been completely removed, and the consolidation into Model Runner V2 is complete. As a result, optimizations for speculative decoding and context parallelism operate on a unified engine.",
+    "raw_content": null,
+    "id": "46354f-02"
+   },
+   {
+    "url": "https://note.com/natty_toucan386/n/n1c2552ebb0ae?hl=ko",
+    "title": "[\ub274\uc2a4]vLLM 0.35.0 \uacf5\uac1c, \ucd5c\uc2e0 LLM \ub300\uc751 \ub300\ud3ed \ud655\uc7a5\uff5cYoshi_it",
+    "score": 0.7520126,
+    "content": "\uc6d0\ubb38 \ubcf4\uae30\n\n\u898b\u51fa\u3057\u753b\u50cf\n\n# \\[\ub274\uc2a4]vLLM 0.35.0 \uacf5\uac1c, \ucd5c\uc2e0 LLM \ub300\uc751 \ub300\ud3ed \ud655\uc7a5\n\nYoshi_it\n\n> \uc624\ud508\uc18c\uc2a4 LLM \ucd94\ub860 \ubc0f \uc11c\ube59 \ud504\ub808\uc784\uc6cc\ud06c\uc778 vLLM\uc758 \ucd5c\uc2e0 \ubc84\uc804 0.35.0\uc774 \uacf5\uac1c\ub418\uc5b4, \ucd5c\uc2e0 \ubaa8\ub378\uc5d0 \ub300\ud55c \ub300\uc751 \ubc0f \ucd94\ub860 \uc131\ub2a5\uc774 \ud655\uc7a5\ub418\uc5c8\ub2e4. \ubc30\uacbd\uc5d0\ub294 \uae09\uaca9\ud788 \uace0\ub3c4\ud654\ub418\ub294 \uac70\ub300 \uc5b8\uc5b4 \ubaa8\ub378(LLM) \uc6b4\uc601\uc5d0 \uc788\uc5b4 \uba54\ubaa8\ub9ac \ud6a8\uc728 \ucd5c\uc801\ud654\uc640 \ucd94\ub860 \ucc98\ub9ac\ub7c9 \ud5a5\uc0c1\uc774 \uc2dc\uae09\ud55c \uacfc\uc81c\ub85c \ub5a0\uc624\ub978 \uc0c1\ud669\uc774 \uc788\ub2e4.\n\n## vLLM 0.35.0 \ub9b4\ub9ac\uc2a4 \uac1c\uc694 \ubc0f \ucd5c\uc2e0 LLM \ub300\uc751 \ud655\uc7a5\n\n### vLLM 0.35.0 \ubc1c\ud45c \uc694\uc810 \ubc0f \uc8fc\uc694 \uc5c5\ub370\uc774\ud2b8\n\n2026\ub144 12\uc6d4, \uc624\ud508\uc18c\uc2a4 LLM \ucd94\ub860 \uc5d4\uc9c4\uc778 vLLM\uc758 \ucd5c\uc2e0 \ubc84\uc804 0.35.0\uc774 \uc815\uc2dd\uc73c\ub85c \uacf5\uac1c\ub418\uc5c8\ub2e4. \uc774\ubc88 \ub9b4\ub9ac\uc2a4\uc5d0\uc11c\ub294 571\uba85\uc758 \uae30\uc5ec\uc790(\uadf8\uc911 193\uba85\uc774 \uc2e0\uaddc \ucc38\uc5ec)\uc5d0 \uc758\ud55c 1,709\uac74\uc758 \ucee4\ubc0b\uc774 \ud1b5\ud569\ub418\uc5b4, \ucd5c\uc2e0 \ubaa8\ub378\uacfc \ud558\ub4dc\uc6e8\uc5b4 \ub300\uc751\uc774 \ud655\uc7a5\ub418\uc5c8\ub2e4. \ub2e4\uc74c \uc2dc\uc2a4\ud15c \uad6c\uc131\ub3c4\ub294 \ucd5c\uc2e0 \ub300\uc751 \ubaa8\ub378\uc744 \ub098\ud0c0\ub0b8\ub2e4.\n\n\uadf8\ub9bc 1\n\n\uc8fc\uc694 \uc2e0\uae30\ub2a5 \ubc0f \ub300\uc751 \ubaa8\ub378\uc758 \uc694\uc810\uc740 \ub2e4\uc74c\uacfc \uac19\ub2e4. [...] \ubcf8 \ubc84\uc804\uc740 \uc5d0\uc9c0\ubd80\ud130 \ub370\uc774\ud130 \uc13c\ud130\uae4c\uc9c0\ub97c \ud3ec\uad04\ud558\ub294 \ucd94\ub860 \uae30\ubc18\uc73c\ub85c\uc11c\uc758 \uc9c0\uc704\ub97c \uacf5\uace0\ud788 \ud558\ub294 \uac83\uc774\ub2e4.\n\n### \uc2e0\uc138\ub300 \ud558\ub4dc\uc6e8\uc5b4\uc640 \uc2e4\ud589 \ud658\uacbd\uc758 \ud45c\uc900\ud654(Python 3.14\u00b7CUDA 13.2\u00b7ROCm 10.1)\n\nvLLM 0.35.0\uc5d0\uc11c\ub294 \uc6b4\uc601 \ud658\uacbd\uc758 \uae30\ubc18\uc774 \ub418\ub294 \ub7f0\ud0c0\uc784 \ubc0f \uac01\uc885 \ub77c\uc774\ube0c\ub7ec\ub9ac\uc758 \ud45c\uc900 \ubc84\uc804\uc774 \ub300\ud3ed \uc1c4\uc2e0\ub418\uc5c8\ub2e4. Docker \ub9b4\ub9ac\uc2a4 \uc774\ubbf8\uc9c0\uc758 \uae30\ubcf8 Python \ud658\uacbd\uc774 \uae30\uc874 Python 3.12\uc5d0\uc11c Python 3.14\ub85c \uc774\uc804\ub418\uc5c8\ub2e4.\n\n\ud558\ub4dc\uc6e8\uc5b4 \ubc0f \ub4dc\ub77c\uc774\ubc84 \uacc4\uce35\uc758 \uc8fc\uc694 \uc5c5\ub370\uc774\ud2b8 \ub0b4\uc6a9\uc740 \ub2e4\uc74c\uacfc \uac19\ub2e4.\n\n\ud658\uacbd \uc5c5\ub370\uc774\ud2b8 \ud6c4\uc758 \ucd94\ub860 \uc9c0\uc5f0 \uc2dc\uac04 \ubcc0\ud654\ub294 \ub2e4\uc74c \uadf8\ub798\ud504\uc640 \uac19\ub2e4.\n\n\uadf8\ub9bc 2 [...] \n## \ud6a8\uc728\uc801 \uba54\ubaa8\ub9ac \uad00\ub9ac \uae30\uc220\uacfc \ub514\ucf54\ub4dc \ucc98\ub9ac \uace0\uc18d\ud654 \uba54\ucee4\ub2c8\uc998\n### \ucd94\ub860 \uc5d4\uc9c4\uc758 \ucd5c\uc2e0 \uae30\ub2a5 \ud655\uc7a5 \ubc0f \ubcf4\uc548 \uac15\ud654\nvLLM 0.35.0\uc5d0\uc11c\ub294 \uc544\ud0a4\ud14d\ucc98 \ud1b5\ud569\uacfc \ubcf4\uc548 \ub300\ucc45\uc774 \ucca0\uc800\ud788 \uc774\ub8e8\uc5b4\uc84c\ub2e4. \uae30\uc874\uc5d0 \uc874\uc7ac\ud558\ub358 Model Runner V1\uc774 \uc644\uc804\ud788 \uc0ad\uc81c\ub418\uace0 Model Runner V2\ub85c\uc758 \uc77c\uc6d0\ud654\uac00 \uc644\ub8cc\ub418\uc5c8\ub2e4. \uc774\ub97c \ud1b5\ud574 \ucd94\ub860\uc801 \ub514\ucf54\ub529(Speculative Decoding)\uc774\ub098 \ucee8\ud14d\uc2a4\ud2b8 \ubcd1\ub82c \ucc98\ub9ac\uc758 \ucd5c\uc801\ud654\uac00 \ud1b5\ud569 \uc5d4\uc9c4 \uc704\uc5d0\uc11c \uc791\ub3d9\ud55c\ub2e4.\n\nLLM \ucd94\ub860 \uc5d4\uc9c4\uc758 \uc548\uc804\uc131\uc744 \ud3c9\uac00\ud55c \ud559\uc220 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74, \ub2e4\uc74c\uacfc \uac19\uc740 \uc2e4\ud0dc\uac00 \ubc1d\ud600\uc84c\ub2e4.",
+    "raw_content": null,
+    "id": "98c25c-03"
+   },
+   {
+    "url": "https://senn-tech.com/en/blog/vllm-0-35-0-upgrade-check-for-a-vllm-fork",
+    "title": "vLLM 0.35.0: Removed Flag in a Fork Launch \u00b7 senn-tech",
+    "score": 0.7501869,
+    "content": "\u2190Back to blog\n\n# vLLM 0.35.0 Fork Upgrade Check: One Flag Is Removed\n\nvLLM 0.35.0 was released on 8 December 2026: 1709 commits from 571 contributors, new models, new base images and 24 security pull requests. For a shop that runs its own vLLM fork, a smaller number matters on first read: this release removes three flags from the command line, and flags of that kind sit where nobody expects them, in the launch file of a running lane. [...] \n## What v0.35.0 contains\nFrom the release notes: Kimi K3.1 Pro is servable end to end on NVIDIA Blackwell and AMD MI355X, Tencent HY4 and HY4 Flash are new, as are Inkling 2 Small and Mini from Thinking Machines, NVIDIA Nemotron Shortcut, Liquid AI LFM3-Omni and MiniCPM5-15B-A2.5B, plus DeepSeek-V4.1 support on A100 (SM80) and H100 (SM90). The release images jump from Python 3.12 to Python 3.14 and from CUDA 13.0.3 to CUDA 13.2.1, and the ROCm images to ROCm 10.1. [...] \n## What we checked on 9 December\n| Check point from v0.35.0 | What the release changes | What an operator has to check |\n|---|---|---|\n| Deleted command-line flags | `--mamba-cache-mode`, `--log-config-file`, `--disable-cascade-attn` are gone (#63830, #67679, #68789) | read every flag line of the launch file against those three names |\n| Legacy entrypoints | `grpc_server`, `api_server`, `run_batch` deprecated, gone in v0.37.0 (#66688) | check launch file and callers for those three names |",
+    "raw_content": null,
+    "id": "1ced5f-04"
+   },
+   {
+    "url": "https://www.genaiinfra.com/posts/2026-12-11-five-bullet-friday",
+    "title": "5-Bullet Friday \u2014 December 11, 2026 \u2014 GenAIInfra",
+    "score": 0.7446563,
+    "content": "# 5-Bullet Friday December 11, 2026\n## vLLM 0.35 extends the inference data path\nDecember 8. The new vLLM release expands model support across accelerator architectures and introduces GPUDirect Storage-based KV-cache offloading. Updated GPU communication paths and newer CUDA, ROCm and Python image baselines make this more than a model compatibility update. [...] Why it matters: Moving cache data beyond GPU memory can increase effective capacity, but storage latency and contention become part of the serving critical path. Canary the complete driver, runtime and extension stack. Measure cache-hit and miss latency, time to first token and sustained throughput under realistic concurrent requests rather than assuming offload always improves performance.\n\nSource: vLLM v0.35.0 release notes.",
+    "raw_content": null,
+    "id": "353eb5-05"
+   },
+   {
+    "url": "https://yoshi0731.com/site2/2026/12/10/news-vllm-0-35-0-released-significantly-expanding-support-for-the-latest-llms",
+    "title": "[News] vLLM 0.35.0 Released, Significantly Expanding Support for the Latest LLMs | yoshi_jp-news_blog",
+    "score": 0.73810315,
+    "content": "# \\[News] vLLM 0.35.0 Released, Significantly Expanding Support for the Latest LLMs\n## Key Highlights and Major Updates of the vLLM 0.35.0 Release\nFigure 1\n\nThe key new features and supported model highlights are as follows:  \n\u2013 Direct Support for New-Generation LLMs: New additions include Kimi K3.1 Pro, Tencent HY4 / HY4 Flash, Thinking Machines Inkling 2 Small (594B-A17B, 1M context), NVIDIA Nemotron Shortcut, Liquid AI LFM3-Omni, and DeepSeek-V4.1.  \n\u2013 Optimization for State-of-the-Art Accelerators: Dedicated decoding processes and speculative decoding have been enhanced for NVIDIA Blackwell (GB300) and AMD MI355X accelerators. [...] \n## Standardization of New-Generation Hardware and Execution Environments (Python 3.14, CUDA 13.2, ROCm 10.1)\n\u2013 Refresh of the NVIDIA CUDA Environment: The default build environment has been upgraded to CUDA 13.2.1, with FlashInfer 0.7.6.post1 integrated. This improved the end-to-end throughput of GLM-5.3-Flash on the GB300 by 27.0%.  \n\u2013 Upgrade of the AMD ROCm Environment: Upgraded to AITER v0.1.30.post2 alongside ROCm 10.1. The decode steps for DeepSeek-V4.1-Flash using eight MI300X accelerators became up to 2.16x faster, and the output throughput of Kimi-K3 on the MI355X increased by 46.2%. [...] \n# Efficient Memory Management Technology and High-Speed Decode Processing Mechanisms\n## Latest Feature Enhancements and Security Hardening of the Inference Engine\nvLLM 0.35.0 features thorough architecture integration and security measures. The previously existing Model Runner V1 has been completely removed, completing the consolidation into Model Runner V2. As a result, optimizations for speculative decoding and context parallelism now run on a unified engine.",
+    "raw_content": null,
+    "id": "f7f0c1-06"
+   },
+   {
+    "url": "https://vllm.ai?ref=reservoir.live",
+    "title": "vLLM",
+    "score": 0.72603726,
+    "content": "# The High-Throughput and Memory-Efficient inference and serving engine for LLMs\n## Latest from vLLM\nRead the blog\n3. Dec 8  \n   \\\n   vLLM v0.35.0 is out: New models  \n   \\\n   1709 commits from 571 contributors \u00b7 Python 3.14, CUDA 13.2, and ROCm 10.1 \u00b7 Major NVIDIA decode and prefill speedups  \n   \\\n   \ud83d\ude80Release",
+    "raw_content": null,
+    "id": "c85ac5-07"
+   },
+   {
+    "url": "https://releases.sh/hugging-face/transformers",
+    "title": "Transformers Release Notes & Changelog \u00b7 December 2026 \u2014 Release Notes Index",
+    "score": 0.717309,
+    "content": "# Transformers\n## vLLM remote code restored; Llama4 forward crash fixed\nThe patch restores backward compatibility for vLLM remote code, including the renamed cache and modeling\\_attn\\_mask\\_utils, and exposes past\\_key\\_values in MBartDecoderLayer.forward. Strided checkpoint reads on PyTorch 2.9 are fixed, and expert parallelism now works with tp\\_plan={}.\n\nRead more \u2197Copy link\n\nNov 21, 2026\n\nNov 21, 2026\n\n## KV cache renamed to cache; Omnilingual ASR covers 1,600 languages\n\nTransformers \u00b7 v5.24.0",
+    "raw_content": null,
+    "id": "461d33-08"
+   },
+   {
+    "url": "https://sysnote.net/news/vllm-0-35-adds-a-health-check-that-runs-the-model-on-idle-gpus",
+    "title": "vLLM 0.35 adds a health check that runs the model on idle GPUs \u2014 sysnote",
+    "score": 0.7153245,
+    "content": "News Dec 10, 23:16\n\n# vLLM 0.35 adds a health check that runs the model on idle GPUs\n\nA vLLM server can be alive and still be the wrong place to send an inference request. In vLLM 0.35.0, released December 8, the Python and Rust frontends gained `/health_generate`. On an idle engine rank, it can ask each worker to run a small model pass and wait for the device to finish. The older `/health` endpoint checks whether the server and engine processes are alive. [...] \n## Comments\n### This week\n- vLLM 0.35 Python 3.14 in release Docker images, CUDA 13.2 default build, Blackwell FP8 kernels for Qwen4 sparse attention, Mamba1 models removed, Kimi K3.1 Pro and Inkling 2 support\n- Claude Code 2.1.339 Warns that auto mode's built-in safety check is ending for sessions without the server-side check; Haiku 5.5 on Bedrock/Vertex/Foundry; fixes double-counted first message after a pause",
+    "raw_content": null,
+    "id": "53f05c-09"
+   }
+  ],
+  "response_time": 0.58,
+  "request_id": "9ab5fdc2-0fbb-4536-8bc7-8ad25fe682d3"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "task": "T8",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T07:42:55+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 2278,
+ "response": {
+  "query": "FastAPI release notes latest version",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://apidoc.factorialhr.com/changelog/changelog_2027-01-01",
+    "title": "2027-01-01 Release Notes",
+    "content": "# 2027-01-01 Release Notes\n## Documents &gt; Document\n### Request\nNew Field `deleted_by_id` has been added  \nAccess identifier recorded as the one who moved the documents to the trash bin, refers to /employees/employees endpoint. required for api key requests; requests made on behalf of a user ignore it and record that user. [...] \n## Integrations &gt; Syncable state\n### Request\nNew Field `sync_type` has been added  \nThe type of synchronization to filter by, in \"namespace/resource\" form. takes precedence over resource\\_syncable\\_type, which is ambiguous when several sync types share a resource (for example employees/employee). [...] \n## Webhooks\n### Payloads\nNew Field `employee_group_id` has been added  \nThe employee group the employee belongs to. references employees/employee\\_groups.",
+    "score": 0.08449275,
+    "raw_content": null,
+    "id": "b1208e-00"
+   },
+   {
+    "url": "https://shopify.dev/changelog/release-notes/2027-01",
+    "title": "2027-01: Release notes",
+    "content": "# 2027-01: Release notes\n2027-01 is available as a release candidate for development testing until January 1, 2027, when it becomes stable:\n\n2026 2027 2028\n\nQ4 Q1 Q2 Q3 Q4 Q1\n\nDecember 14, 2026\n*   2027-01 RC Stable Unsupported\nFor use in development For use in production Not usable\n\nLearn more about API versioning\n\nLearn more about API versioning [...] Shopify API release schedule\n| Stable version | Release date | Accessible until | Status |\n| --- | --- | --- | --- |\n| 2027-01 | January 1, 2027 | January 16, 2028 15:00 UTC | Release candidate | [...] \n## Anchor to Payments Apps APIPayments Apps API\nOct 30, 2026\n*  ",
+    "score": 0.0433658,
+    "raw_content": null,
+    "id": "d68041-01"
+   },
+   {
+    "url": "https://doi.org/10.1007/978-3-032-32726-0_43",
+    "title": "GoPark: An AI-Powered Parking Recommendation System | Springer Nature Link",
+    "score": 0.031618766,
+    "content": "# GoPark: An AI-Powered Parking Recommendation System\n## Abstract\nThis paper presents GoPark, an end-to-end system for real-time parking lot monitoring integrated with a personalized recommendation engine. The system backend, developed using FastAPI, connects to a PostgreSQL database to manage parking and user data. The core of the system utilizes the You Only Look Once (YOLO) object detection model to determine stall status (\u2019empty\u2019 or \u2019occupied\u2019) from real-time video feeds. [...] \n## References\nGoogle Scholar\n\nPostGIS Project, PostGIS 3.4.0 Manual: Spatial Relationships and Measurements, (2024)\n\nGoogle Scholar\n\nBayer, M.: SQLAlchemy 2.0 Documentation: Object Relational Tutorial, (2024)\n\nGoogle Scholar\n\nRamirez, S.: FastAPI: SQL (Relational) Databases, FastAPI Documentation, (2024)\n\nGoogle Scholar\n\nDownload references\n\n## Author information\n\n### Authors and Affiliations\n\nUniversity of the Pacific, Stockton, CA, USA\n\nGia Huy Phung, Kai-Hsin Hung & Franco Lorenzino",
+    "raw_content": null,
+    "id": "3952d0-02"
+   },
+   {
+    "url": "https://github.com/MISP/MISP/releases",
+    "title": "Releases \u00b7 MISP/MISP \u00b7 GitHub",
+    "score": 0.020924192,
+    "content": "# MISP 2.5.54 Release Notes\nWe strongly recommend that all users update. Several fixes change how existing API calls and settings behave, so please read the upgrade notes below first.\n\nThe release also brings new workflow capabilities (exporting events through misp-modules and sending the export by webhook), sync and sharing-group fixes, and a round of API consistency fixes. [...] \n## Upgrade Notes (read before updating)\n### API behaviour changes\n- REST `events/edit` answers 400 to a body whose uuid names a different event than the URL.\n- The unused `tag_ids` shorthand on attribute saves is gone. Use `Tag` or `AttributeTag`. Tags given by id now respect tag restrictions.\n- `events/importModule` and `events/handleModuleResults` require the add permission. [...] \n## Before you upgrade\n  check that they are still listed in`app/composer.json` first: the web updater resets that  \n  file, and`composer update` removes packages it no longer lists.",
+    "raw_content": null,
+    "id": "7b557d-03"
+   },
+   {
+    "url": "https://zread.ai/gitleaks/gitleaks/4-latest-updates",
+    "title": "Latest Updates | gitleaks/gitleaks | Zread",
+    "score": 0.015967654,
+    "content": "# The v8.30.x Release Line\n## v8.30.0 \u2014 Recursive Decoding Goes Default\nThe single most impactful change in the v8.30 line is the commit 0 to 5 - notes on recursive decoding (#1994), merged on November 26, 2025. Previously, `--max-decode-depth` defaulted to `0`, meaning gitleaks would not attempt to unwrap base64, URL-encoding, or other layered encodings before running its regex engine. The new default is 5. [...] \n## v8.30.1 \u2014 Latest Stable, With a Tagging Wrinkle\nv8.30.1 shipped on March 12, 2026, and is the current latest release. However, it arrived with a git hygiene problem: the tag points to commit `83d9cd684c87d95d656c1458ef04895a7f1cbd8e`, which is not reachable from `master` . As Tag v8.30.1 not an ancestor of master, breaks pre-commit autoupdate (#2086) documents, this orphaned tag causes `pre-commit autoupdate` to consistently downgrade back to `v8.30.0`, because pre-commit only considers tags reachable from the default branch. [...] The issue has been open since April 2026 with no resolution yet. The suggested fix is straightforward \u2014 merge the tag into `master` and release `v8.30.2` \u2014 but it has not happened. This is the kind of infrastructure friction that accumulates when a project enters maintenance mode.",
+    "raw_content": null,
+    "id": "a16446-04"
+   },
+   {
+    "url": "https://docs.snowflake.cn/en/release-notes/2024/8_12",
+    "title": "March 26-27, 2024 \u2014 8.12 Release Notes (with behavior changes) | Snowflake Documentation",
+    "score": 0.015784562,
+    "content": "# March 26-27, 2024 \u2014 8.12 Release Notes (with behavior changes)\u00b6\nAttention\n\nThe release has completed.\n\nFor differences between the in-advance and final versions of these release notes, see Release Notes Change Log.\n\n## Behavior Change Bundles\u00b6\n\nThis release contains the following behavior change bundles:\n\nThe status for each bundle will change in the next behavior change release, planned for April 2024; however, this schedule is subject to change. [...] \n## Data Pipeline Updates\u00b6\n### Schema detection and evolution for Kafka connector with Snowpipe Streaming \u2014 General Availability\u00b6\nFor more information, see Schema detection and evolution for Kafka connector with Snowpipe Streaming classic. [...] \n## Release Notes Change Log\u00b6\n| Announcement | Update | Date |\n|---|---|---|\n| Release notes | Initial publication (preview) | 26-Mar-24 |",
+    "raw_content": null,
+    "id": "40562f-05"
+   },
+   {
+    "url": "https://github.com/jackwener/opencli-mcp/blob/main/CHANGELOG.md",
+    "title": "BrowserMCP/CHANGELOG.md at main \u00b7 jackwener/BrowserMCP \u00b7 GitHub",
+    "score": 0.01302049,
+    "content": "- fix: release notes come from the leading Unreleased section, which the release consumes\n- fix: a secret read in a js call stays redacted when the same call submits, navigates or closes its page: every Tab operation records the page's secret field values before it runs\n- fix: redaction replaces all secrets in one pass, so a secret that appears inside the marker no longer corrupts it [...] \n<!--THE END-->\n- Drain dispatched API work within the call timeout; handle unobserved RPC failures and prevent late callbacks from affecting later calls.\n- Validate persistent JavaScript execution through the native host and MCP, with Node 22/24/26 release checks.\n- Chrome extension remains at 0.0.18; this release changes the local host only.\n<!--THE END--> [...] \n- Remove unused favicon-badge hooks, protocol-version and context IDs, ignored adapter options, dead CLI flags, and misleading resource-change notifications for tab events. Restore idle cleanup timers after a service-worker restart, and require bearer tokens in headers rather than URL query strings.\n- Redesign the virtual cursor with a compact rounded pointer, blue glow, curved long moves, and reduced-motion support. Interrupted moves now report that they did not arrive.",
+    "raw_content": null,
+    "id": "909e5c-06"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0SwbpqKkv_k",
+    "title": "You Ask, I Answer: How to Write Customer Facing Release Notes?",
+    "content": "# You Ask, I Answer: How to Write Customer Facing Release Notes?\n## Channel: Christopher Penn (verified)\n5.49K subscribers [...] \n\n### Description\nPosted: 2026-12-20\nIn this episode, you'll learn how to turn dense git commit messages into customer-facing release notes with prompt chaining. You will build an ideal customer profile and a product context document before you write a single prompt. You will pull change detail from Jira and Confluence instead of git, where the product intent lives. You will decide which changes earn a customer benefit and which ones stay internal. [...] 00:00 - Introduction\n00:31 - Start With Your Ideal Customer Profile\n01:02 - Give the Model Product Context\n01:27 - Why the Git Change Log Fails You\n01:51 - Pull the Story From Jira and Confluence\n02:32 - Connect Your Ticketing System to the AI\n02:56 - Not Every Change Deserves a Customer Benefit\n03:43 - Extracting Features Before You Write Copy\n04:16 - The Prompt That Produces Plain Language Notes\n04:47 - The Core Takeaway\n05:01 - Call to Action",
+    "score": 0.012673736,
+    "raw_content": null,
+    "id": "81ebd3-07"
+   },
+   {
+    "url": "https://kimbodo.com/category/ai-news-research/github-release-monitoring/page/7",
+    "title": "GitHub Release Monitoring | KIMBODO",
+    "score": 0.011732464,
+    "content": "Findings \\ 2026-09-27 v1.103.0 fix(proxy): unregister logging callbacks removed from the stored conf\u2026 \\ 2026-09-27 1.64.1.dev20260926 Streamlit nightly 1.64.1.dev20260926 Where Kimbodo Comes In Kimbodo builds and operates this in production for businesses \u2014 see our AI Application Development practice, or Estimate My AI Application. Sources \\ v1.103.0 \\ 1.64.1.dev20260926 [...] Findings \\ 2026-09-25 v0.40.0 What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. ollama pull qwen3.8 ollama run qwen3.8 During the pre-release we will be testing and enabling additional models. Full Changelog: v0.34.4...v0.40.0-rc0\u2026 [...] Findings \\ 2026-09-24 v0.34.4 What's Changed server: fix intermittent \"model not found\" errors. by @rick-github in #18438 server: apply structured outputs in a single pass on thinking models by @jessegross in #18479 app: avoid System Events for ChatGPT/Codex detection by @hoyyeva in #18601 llama.cpp: version update by @dhiltgen in #18577 MLX: version bump by\u2026",
+    "raw_content": null,
+    "id": "51d06f-08"
+   },
+   {
+    "url": "https://ilovedotnet.org/blogs/from-debt-to-discipline-managing-nuget-dependency-technical-debt-in-dotnet",
+    "title": "From Debt to Discipline: Managing NuGet Dependency Technical Debt in .NET - I \u2764\ufe0f DotNet",
+    "score": 0.009859855,
+    "content": "# I \u2764\ufe0f .NET\n## NuGet\n### Why we gonna do?\nSkipping five major releases of a heavily used package is a different category of problem entirely. Each skipped major version introduces a new set of breaking API changes that must be addressed before the next version can be applied. If each major version requires two days of migration work, five versions is not ten days \u2014 it is ten days of cascading changes where each step depends on completing the previous one, multiplied by the risk that the package's dependencies have also drifted. [...] \n### How we gonna do?\nHere is a concrete ADR for a team that discovered a CVE in a package they cannot immediately upgrade due to a breaking API change in the newer version:",
+    "raw_content": null,
+    "id": "c2b7a0-09"
+   }
+  ],
+  "response_time": 2.03,
+  "request_id": "e86ff55d-c26f-4d18-8e0a-d4e90c03f438"
+ }
+}

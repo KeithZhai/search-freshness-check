@@ -1,0 +1,94 @@
+{
+ "task": "T7",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:27+00:00",
+ "query": "paper on whether coding agents can build search engines",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 3385,
+ "response": {
+  "query": "paper on whether coding agents can build search engines",
+  "results": [
+   {
+    "date": "6 days ago",
+    "position": 1,
+    "site_name": "academy.dair.ai",
+    "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce ...",
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://academy.dair.ai/papers/can-coding-agents-build-search-engines-2612.16984"
+   },
+   {
+    "date": "2026-12-12T06:00:00Z",
+    "position": 2,
+    "site_name": "glonce.com",
+    "snippet": "A new paper asks whether coding agents can autonomously build effective and efficient search engines in real-world scenarios. To",
+    "title": "Search-Engine Bench tests whether coding agents can build search engines",
+    "url": "https://glonce.com/search-engine-bench-tests-whether-coding-agents-can"
+   },
+   {
+    "date": "5 days ago",
+    "position": 3,
+    "site_name": "www.opentrain.ai",
+    "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? Implementation. No maintained code for this paper yet.",
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://www.opentrain.ai/papers/can-coding-agents-build-search-engines--arxiv-2612.16984/"
+   },
+   {
+    "date": "1 day ago",
+    "position": 4,
+    "site_name": "theresanaiforthat.com",
+    "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce ...",
+    "title": "Can Coding Agents Build Search Engines? | Paper",
+    "url": "https://theresanaiforthat.com/paper/can-coding-agents-build-search-engines/"
+   },
+   {
+    "position": 5,
+    "site_name": "recsys.substack.com",
+    "snippet": "This paper from Knowledgator asks whether a multimodal embedding model needs separate towers. ... whether coding agents can build and optimize search ...",
+    "title": "Can Coding Agents Build Search Engines?, Recovering from Early ...",
+    "url": "https://recsys.substack.com/p/can-coding-agents-build-search-engines"
+   },
+   {
+    "date": "6 days ago",
+    "position": 6,
+    "site_name": "papers.cool",
+    "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce ...",
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://papers.cool/arxiv/2612.16984"
+   },
+   {
+    "date": "2026-12-11T04:25:55Z",
+    "position": 7,
+    "site_name": "huggingface.co",
+    "snippet": "agents](/papers?q=coding%20agents) autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the",
+    "title": "Paper page - Can Coding Agents Build Search Engines?",
+    "url": "https://huggingface.co/papers/2612.16984"
+   },
+   {
+    "date": "2026-12-12T01:00:00Z",
+    "position": 8,
+    "site_name": "aimodeling.com",
+    "snippet": "on its own? A new paper on arXiv ('Can Coding Agents Build Search Engines?', [https://arxiv.org/abs/2612.16984](https://arxiv.org/abs/2612.16984)) turns that question into a benchmark:",
+    "title": "Coding Agents Build Search Engines: Best Score 52.7",
+    "url": "https://aimodeling.com/en/news/slug/coding-agents-search-engine-bench"
+   },
+   {
+    "position": 9,
+    "site_name": "x.com",
+    "snippet": "Can coding agents build search engines? A new benchmark with 47 realistic tasks tests whether agents can implement and optimize real search systems under fixed ...",
+    "title": "\"Can coding agents build search engines? A new benchmark with 47 ...",
+    "url": "https://x.com/HuggingPapers/status/2132207416670666837"
+   },
+   {
+    "position": 10,
+    "site_name": "www.youtube.com",
+    "snippet": "Problem: can coding agents build good, fast search engines? \u00b7 Before: pass/fail code tests, or fixed models scored offline \u00b7 Key idea: grade agent-built systems\u00a0...",
+    "title": "Can Coding Agents Build Search Engines? (Paper Explained)",
+    "url": "https://www.youtube.com/watch?v=Mxs7oMowrTc"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

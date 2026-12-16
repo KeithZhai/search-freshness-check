@@ -1,0 +1,97 @@
+{
+ "task": "T1",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:16+00:00",
+ "query": "latest Node.js security release fixed versions",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 375,
+ "response": {
+  "query": "latest Node.js security release fixed versions",
+  "results": [
+   {
+    "date": "Jan 13, 2026",
+    "position": 1,
+    "site_name": "www.endorlabs.com",
+    "snippet": "Node.js released a security patch addressing eight vulnerabilities: four denial of service ones that lead to crashes or memory leaks, including ...",
+    "title": "Eight for One: Multiple Vulnerabilities Fixed in the Node.js Runtime",
+    "url": "https://www.endorlabs.com/learn/eight-for-one-multiple-vulnerabilities-fixed-in-the-node-js-runtime"
+   },
+   {
+    "date": "2026-11-25T00:00:00Z",
+    "position": 2,
+    "site_name": "optimux.io",
+    "snippet": "# Node.js November Security Releases Fix HTTP/2 and TLS Bugs\nNode.js 22.23.5, 24.22.3 and 26.13.1 fix 16 vulnerabilities, seven of them high, most in HTTP/2 and TLS. What changed and how Optimux",
+    "title": "Node.js November Security Releases Fix HTTP/2 and TLS Bugs",
+    "url": "https://optimux.io/news/nodejs-security-releases-november-2026"
+   },
+   {
+    "date": "2026-12-09T11:15:45Z",
+    "position": 3,
+    "site_name": "patchstack.com",
+    "snippet": "On December 9, 2026, Node.js put out **22.24.0, 24.24.0 and 26.15.0**, a security release for every supported line. It fixes 17 vulnerabilities, scored between 3.3 and 8.1 on CVSS. Updating is the fix",
+    "title": "Node.js December 2026 Security Release: 17 Vulnerabilities Fixed",
+    "url": "https://patchstack.com/articles/nodejs-december-2026-security-release"
+   },
+   {
+    "date": "7 days ago",
+    "position": 4,
+    "site_name": "nodejs.org",
+    "snippet": "Updates are now available for the Node.js 26.x, 24.x, and 22.x release lines to address the following issues.",
+    "title": "Wednesday, December 9, 2026 Security Releases",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+   },
+   {
+    "date": "Nov 10, 2026",
+    "position": 5,
+    "site_name": "tuxcare.com",
+    "snippet": "Node.js plans fixes for 22, 24, and 26 on November 11, but EOL lines get no upstream patch. How CloudLinux and ELS users get fixed builds.",
+    "title": "Node.js November 11 Security Release and EOL Version Fixes",
+    "url": "https://tuxcare.com/blog/node-js-november-security-updates/"
+   },
+   {
+    "date": "Jun 23, 2026",
+    "position": 6,
+    "site_name": "www.herodevs.com",
+    "snippet": "Updated November 20, 2026: Node.js 26 is now Active LTS and 24 is in Maintenance LTS, the November 11, 2026 security release (26.13.1, 24.22.3, ...",
+    "title": "Node.js Versions: Latest Releases & EOL Dates (Nov 2026)",
+    "url": "https://www.herodevs.com/blog-posts/node-js-end-of-life-dates-you-should-be-aware-of"
+   },
+   {
+    "date": "2026-12-09T00:00:00Z",
+    "position": 7,
+    "site_name": "cybernative.ai",
+    "snippet": "sixteen vulnerabilities |\n| 24 (LTS) | 24.22.3 | all sixteen vulnerabilities |\n| 22 (Maintenance LTS) | 22.23.5 | eleven of the sixteen vulnerabilities |\n| 20 and older | no release | end of life |",
+    "title": "Node.js 24.22.3, 22.23.5, 26.13.1 (11 Nov): is yours patched?",
+    "url": "https://cybernative.ai/guides/node-security-release-november-2026-is-my-node-patched"
+   },
+   {
+    "date": "Nov 11, 2026",
+    "position": 8,
+    "site_name": "nodejs.org",
+    "snippet": "Updates are now available for the 26.x, 24.x, 22.x Node.js release lines for the following issues. Patched vulnerabilities. This security ...",
+    "title": "Wednesday, November 11, 2026 Security Releases",
+    "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases"
+   },
+   {
+    "date": "2026-11-20T09:02:19Z",
+    "position": 9,
+    "site_name": "developer.upsun.com",
+    "snippet": "On October 21, 2026, the Node.js project released Node.js 26.12.1, 24.22.1, and 22.23.4. These versions fix several vulnerabilities across the 26.x, 24.x, and 22.x release lines. The most notable is a",
+    "title": "Node.js Brotli RCE and October 2026 security releases: what to check",
+    "url": "https://developer.upsun.com/posts/releases/nodejs-brotli-rce-and-october-2026-security-releases-what-to-check"
+   },
+   {
+    "date": "7 days ago",
+    "position": 10,
+    "site_name": "computingforgeeks.com",
+    "snippet": "Node.js 26.15.0, 24.24.0 and 22.24.0 fix 17 CVEs, including an HTTP/2 crash and an mTLS bypass. Check exposure and patch on Linux, ...",
+    "title": "Node.js December 2026 Security Release: Check and Patch",
+    "url": "https://computingforgeeks.com/nodejs-cve-2026-143941/"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

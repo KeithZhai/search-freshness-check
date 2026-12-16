@@ -1,0 +1,105 @@
+{
+ "task": "T2",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:06:33+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 1331,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "results": [
+   {
+    "date": "2026-12-12T01:22:26Z",
+    "position": 1,
+    "publisher": "outagedeck.com",
+    "site_name": "outagedeck.com",
+    "snippet": "[Incident with Webhooks](https://outagedeck.com/incidents/github-incident-with-webhooks-2026-11-11)\n[GitHub API](https://outagedeck.com/services/github-api)\nUpdated Dec 1, 2026, 7:14 PM UTC",
+    "title": "GitHub outage and incident history",
+    "url": "https://outagedeck.com/providers/github/incidents"
+   },
+   {
+    "date": "2026-12-10T17:05:00Z",
+    "position": 2,
+    "publisher": "status.blacksmith.sh",
+    "site_name": "status.blacksmith.sh",
+    "snippet": "and Issues ([https://www.githubstatus.com/incidents/07jlls0lbzmr](https://www.githubstatus.com/incidents/07jlls0lbzmr)), and over the same window we have been receiving fewer webhooks from GitHub.",
+    "title": "Github reporting disruption with some services - Blacksmith Status",
+    "url": "https://status.blacksmith.sh/incidents/01M9GFFATEYAN4QDYV4WADMB8P"
+   },
+   {
+    "date": "2026-12-10T17:27:45Z",
+    "position": 3,
+    "publisher": "microsoftradar.com",
+    "site_name": "microsoftradar.com",
+    "snippet": "| 2 Dec 2026, 19:08 UTC |\n\n| 2 Dec | Major outage \u00b7 4 h 25 min [Incident with Webhooks and Actions](https://microsoftradar.com/incidents/github-121bhnw0ptrb-incident-with-webhooks-and-actions/) |",
+    "title": "Is GitHub webhooks down? Live status \u2013 MicrosoftRadar",
+    "url": "https://microsoftradar.com/status/github-webhooks"
+   },
+   {
+    "date": "2026-12-16T01:36:42Z",
+    "position": 4,
+    "publisher": "uptizm.com",
+    "site_name": "uptizm.com",
+    "snippet": "that started at 17:22 UTC and ended at 18:14 UTC after lasting 51 minutes has been resolved, with users reporting problems including unresponsive servers and error messages. Public outage reports",
+    "title": "Is GitHub down?",
+    "url": "https://uptizm.com/status/github"
+   },
+   {
+    "date": "14 hours ago",
+    "position": 5,
+    "publisher": "pulsetic.com",
+    "site_name": "pulsetic.com",
+    "snippet": "Recent Outage History ; Incident with Webhooks. Dec 13, 2026 \u00b7 7:13 PM, 1h 47m ; Incident with Copilot. Dec 10, 2026 \u00b7 6:01 PM, 58m ; Disruption with some GitHub ...",
+    "title": "Is GitHub Down? GitHub Status & Outage Tracker",
+    "url": "https://pulsetic.com/status/github/"
+   },
+   {
+    "date": "2026-12-10T22:31:00Z",
+    "position": 6,
+    "publisher": "liveordown.com",
+    "site_name": "liveordown.com",
+    "snippet": "## GitHub Webhooks is operational\nFrom GitHub\u2019s official status page, read Dec 10, 22:31 UTC. [Open the official page](https://www.githubstatus.com/).\n\nstarted on Dec 2, 16:26 UTC and lasted 4",
+    "title": "Is GitHub Webhooks Down? Live Status and Outage History | LiveOrDown",
+    "url": "https://liveordown.com/github/status/webhooks"
+   },
+   {
+    "position": 7,
+    "publisher": "X",
+    "site_name": "x.com",
+    "snippet": "On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API ...",
+    "title": "Post",
+    "url": "https://x.com/githubstatus/status/2132590823237628194"
+   },
+   {
+    "position": 8,
+    "publisher": "youtube.com",
+    "site_name": "www.youtube.com",
+    "snippet": "GitHub webhooks stopped firing on Sunday, or a Copilot workflow went quiet? GitHub confirmed the problem and fixed it the same afternoon.",
+    "title": "GitHub Copilot Webhooks Down? Fixed \u2014 What To Check (2026)",
+    "url": "https://www.youtube.com/watch?v=vnQOXa4Ar5E"
+   },
+   {
+    "date": "2026-12-13T19:13:56Z",
+    "position": 9,
+    "publisher": "securlabs.org",
+    "site_name": "securlabs.org",
+    "snippet": "- **About** GitHub (API & Actions)\n- **Detected** Dec 13, 7:13 PM UTC\nIncident with Webhooks: We are investigating reports of degraded performance for Webhooks\n## Details\n- **indicator**",
+    "title": "Service Disruption: GitHub (API & Actions) (Partially Degraded Service)",
+    "url": "https://securlabs.org/incident/outage_github_1797189236"
+   },
+   {
+    "date": "2026-12-13T16:44:46Z",
+    "position": 10,
+    "publisher": "instatus.com",
+    "site_name": "instatus.com",
+    "snippet": "- [Dec24 PM UTC \u00b7 lasted 4 hGitHub \u00b7 Incident with Webhooks and Actions1,113/hr](https://instatus.com/now/github.com/outages/2026-12-02-17)\n\npeaked at 3,285 reports an hour and lasted about 4 hours.",
+    "title": "Is GitHub down? \u2013 GitHub status",
+    "url": "https://instatus.com/now/github.com"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

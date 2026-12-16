@@ -1,0 +1,92 @@
+{
+ "task": "T3",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:40+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 210,
+ "response": {
+  "query": "LangChain Python latest release version",
+  "results": [
+   {
+    "date": "2026-12-14T00:00:00Z",
+    "position": 1,
+    "site_name": "vibecodingturkey.com",
+    "snippet": "and latest version\nThe latest version of LangChain (Python) is 1.6.0, released on December 10, 2026.\n\n| [1.6.0](https://vibecodingturkey.com/releases/langchain/1.6.0) | December 10, 2026 | |",
+    "title": "LangChain (Python) changelog: latest version 1.6.0",
+    "url": "https://vibecodingturkey.com/releases/langchain"
+   },
+   {
+    "position": 2,
+    "site_name": "docs.langchain.com",
+    "snippet": "Latest major version: Full support with active development (ACTIVE status) Both LangChain and LangGraph 1.0 are designated as LTS releases: Version 1.0 will ...",
+    "title": "Versioning - Docs by LangChain",
+    "url": "https://docs.langchain.com/oss/python/versioning"
+   },
+   {
+    "date": "2026-12-10T00:00:00Z",
+    "position": 3,
+    "site_name": "docs.langchain.com",
+    "snippet": "11, 2026**\n## `langchain` v1.5.0\nLangChain 1.5 adds decision models and decision-driven middleware. This entry also highlights recent improvements across core and integration packages since",
+    "title": "Changelog",
+    "url": "https://docs.langchain.com/oss/python/releases/changelog.md"
+   },
+   {
+    "position": 4,
+    "site_name": "docs.langchain.com",
+    "snippet": "LangChain v1 is a focused, production-ready foundation for building agents. the standard way to build agents in LangChain 1.0.",
+    "title": "What's new in LangChain v1",
+    "url": "https://docs.langchain.com/oss/python/releases/langchain-v1"
+   },
+   {
+    "position": 5,
+    "site_name": "docs.langchain.com",
+    "snippet": "Python 3.11 or later required: langchain 1.5 and langchain-core 1.8 drop Python 3.10 support. Upgrade Python before upgrading these packages.",
+    "title": "Changelog - Docs by LangChain",
+    "url": "https://docs.langchain.com/oss/python/releases/changelog"
+   },
+   {
+    "position": 6,
+    "site_name": "docs.langchain.com",
+    "snippet": "Requires Python 3.11+ LangChain provides integrations to hundreds of LLMs and thousands of other integrations. These live in independent provider packages.",
+    "title": "Install LangChain",
+    "url": "https://docs.langchain.com/oss/python/langchain/install"
+   },
+   {
+    "date": "2026-12-15T00:01:11Z",
+    "position": 7,
+    "site_name": "releasealert.dev",
+    "snippet": "with LLMs through composability\n| | Version | Date | Stability |\n|---|---|---|---|\n| | 1.7.0 | Dec 14, 2026 | Stable |\n| | 1.6.0 | Dec 10, 2026 | Stable |\n| | 1.5.3 | Dec 8, 2026 | Stable |\n| |",
+    "title": "langchain on Python Package Index | Release Alert",
+    "url": "https://releasealert.dev/pypi/langchain"
+   },
+   {
+    "date": "Jun 1, 2012",
+    "position": 8,
+    "site_name": "www.npmjs.com",
+    "snippet": "Typescript bindings for langchain. Latest version: 1.6.12, last published: 10 hours ago. Start using langchain in your project by running ...",
+    "title": "langchain",
+    "url": "https://www.npmjs.com/package/langchain"
+   },
+   {
+    "date": "2026-12-14T20:34:04Z",
+    "position": 9,
+    "site_name": "github.com",
+    "snippet": "| `1` | `1` | `\"\"\"Main entrypoint into LangChain.\"\"\"` | |\n| `2` | `2` | `` | |\n| `3` | `` | `-__version__ = \"1.6.0\"` | |\n| `` | `3` | `+__version__ = \"1.7.0\"` | |\n\n|\n| `` | `23` | `+version =",
+    "title": "release(langchain): 1.7.0 (#42480) \u00b7 langchain-ai/langchain@10e4924",
+    "url": "https://github.com/langchain-ai/langchain/commit/10e49245bf80fac129416d3857e21cc03abd7db8"
+   },
+   {
+    "position": 10,
+    "site_name": "pypi.org",
+    "snippet": "langchain 1.7.0. Building applications with LLMs through composability. pip install langchain. Copy PIP instructions.",
+    "title": "LangChain",
+    "url": "https://pypi.org/project/langchain/"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

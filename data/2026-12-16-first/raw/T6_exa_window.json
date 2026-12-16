@@ -1,0 +1,128 @@
+{
+ "task": "T6",
+ "vendor": "exa",
+ "variant": "window",
+ "utc": "2026-12-16T07:44:48+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 671,
+ "response": {
+  "requestId": "52b0c2bafa62ddce9071024606fb6495",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://dechuks-hub.github.io/llmshift/models/openai/gpt-5/",
+    "title": "gpt-5 retirement date and replacement (OpenAI)",
+    "url": "https://dechuks-hub.github.io/llmshift/models/openai/gpt-5/",
+    "publishedDate": "2026-12-10T00:00:00.000Z",
+    "highlights": [
+     "# `gpt-5`\n\nOpenAI retired gpt-5 on 11 December 2026. Replacement: `gpt-6.2-sol`.\n\n| Provider | OpenAI |\n| --- | --- |\n| Status | retired (an unpinned alias) |\n| Shutdown date | 2026-12-11 |\n| Deprecated on | 2026-06-11 |\n| Replacement | `gpt-6.2-sol` |\n| Source | https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations |\n| Note | alias; model page lists only snapshot gpt-5-2025-08-07, which shuts down 2026-12-11 (alias itself not listed on deprecations page - inferred) |\n\n...\n\n## The error you get now\n\nCalls to a model after its shutdown fail. The answer usually reads (the wording varies by SDK and endpoint):\n\n```\nError code: 404 - model_not_found: The model `gpt-5` does not exist or you do not have access to it.\n```"
+    ]
+   },
+   {
+    "id": "https://news.sulat.com/2026/12/14/openai-model-retirements/",
+    "title": "OpenAI retires gpt-5 and o3 in its API - Sulat AI & Tech News",
+    "url": "https://news.sulat.com/2026/12/14/openai-model-retirements/",
+    "publishedDate": "2026-12-14T06:35:00.000Z",
+    "author": "JP Caparas",
+    "highlights": [
+     "Developer Tools/ 14 December 2026\n\n# OpenAI retires gpt-5 and o3 in its API\n\nOpenAI shut down gpt-5, o3 and their pro versions in the API on 11 December. I called every retired ID and its replacement to see what comes back.\n\nBy JP Caparas\u00b7 14 Dec 2026\u00b7 6 minute read\u00b7 Source / OpenAI deprecations\n\nIllustration: Sulat, featuring the OpenAI logo\n\nAt a glance\n\n- OpenAI shut down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro in the API on 11 December, after six months' notice.\n- The retired IDs return a 404, and the named replacements gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna answer.\n- gpt-6.2-sol rejects temperature, top_p and a minimal or none reasoning effort, so swapping the ID alone can fail.\n- Next up: new fine-tuning jobs close 15 December, the tts models go 6 January, and GPT-4o and GPT-4.1 go 14 January.\n\nOn 11 December OpenAI ended API access to gpt-5, o3, gpt-5-pro and o3-pro. OpenAI listed the dates and replacements on its deprecations page, and gave six months\u2019 notice, posted on 11 June. A request pinned to any of those IDs now fails.\n\nI called every retired ID and each replacement with a real key. The retired ones return a 404, and the replacements answer. The replacements also reject a few request settings the old models accepted, so swapping the ID alone isn\u2019t always enough.\n\nEach retired ID has one named replacement.\n\n## What was retired\n\nEvery ID below has a shutdown date of 11 December 2026. OpenAI lists the same replacement for the dated snapshots. Fine-tuned versions follow their base model\u2019s schedule.\n\n| Retired ID | Replacement named by OpenAI |\n| --- | --- |\n| gpt-5, gpt-5-2025-08-07 | gpt-6.2-sol |\n| gpt-5-mini | gpt-6.1-terra |\n| gpt-5-nano | gpt-6-luna |\n| gpt-5-pro | gpt-6.2-sol with `reasoning.mode: pro` in the Responses API |\n| o3, o3-2025-04-16 | gpt-6.2-sol |\n| o3-pro | gpt-6.2-sol with `reasoning.mode: pro` in the Responses API |\n\n## What my calls returned\n\nI sent a one-line prompt to each ID on the Responses API. gpt-5, gpt-5-mini, gpt-5-nano and gpt-5-pro came back 404 with a `model_not_found` error that says the model has been deprecated and links to the deprecations page. o3 and o3-pro returned the same 404 code with a plainer message, that the model does not exist or you do not have access to it. The same gpt-5 call on Chat Completions fails the same way. gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna each answered.\n\nThe retired IDs return a 404; the replacements answer.\n\nThe models endpoint carries the dates too. Each model object has a `shutdown_date` field. A model that isn\u2019t scheduled to go returns null there.\n\n```\ncurl https://api.openai.com/v1/models/gpt-5.1 \\\n  -H \"Authorization: Bearer $OPENAI_API_KEY\"\n```\n\n```\n{\n  \"id\": \"gpt-5.1\",\n  \"object\": \"model\",\n  \"created\": 1762800673,\n  \"owned_by\": \"system\",\n  \"shutdown_date\": \"2027-04-01\"\n}\n```\n\ngpt-6.2-sol, gpt-6.1-terra, gpt-6-luna and gpt-realtime-2.1-mini all returned null. The retired gpt-5, o3, gpt-5-pro and o3-pro IDs have also dropped out of the `/v1/models` list."
+    ],
+    "image": "https://news.sulat.com/wp-content/uploads/2026/12/hero-openai-model-retirements-server-aisle-logo.jpg"
+   },
+   {
+    "id": "https://docs.byesu.com/en/errors/openai-api-404-model-not-found",
+    "title": "OpenAI API 404 model_not_found: Retired IDs & Replacement Map | Byesu API Docs",
+    "url": "https://docs.byesu.com/en/errors/openai-api-404-model-not-found",
+    "publishedDate": "2026-12-10T00:00:00.000Z",
+    "highlights": [
+     "OpenAI intentionally returns the same HTTP 404 error whether a model string is misspelled,\n\n...\n\n```\n{\n  \"error\": {\n    \"message\": \"The model 'gpt-5' does not exist or you do not have access to it.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,"
+    ],
+    "image": "https://byesu.com/media/brand/og-en.png"
+   },
+   {
+    "id": "https://www.datastudios.org/post/openai-shuts-down-gpt-5-o3-api-december-11-gpt-6-migration-costs",
+    "title": "OpenAI shuts down GPT-5 and o3 in the API: GPT-6 replacements and migration costs",
+    "url": "https://www.datastudios.org/post/openai-shuts-down-gpt-5-o3-api-december-11-gpt-6-migration-costs",
+    "publishedDate": "2026-12-13T07:53:43.000Z",
+    "author": "Graziano Stefanelli",
+    "highlights": [
+     "OpenAI has shut down GPT-5 and o3 in its API, together with GPT-5 mini, GPT-5 nano, GPT-5 pro and o3-pro. The shutdown date of December 11, 2026 was set on OpenAI's deprecations page with a notice dated June 11, 2026, and the developer model pages for GPT-5, GPT-5 mini and o3 now label both the aliases and their dated snapshots as \"Shut down\". According to the deprecations page, a model in that state no longer accepts requests through the standard API.\n\nEach retired model has a named successor in OpenAI's deprecation table. GPT-5 and o3 move to gpt-6.2-sol, GPT-5 mini moves to gpt-6.1-terra and GPT-5 nano moves to gpt-6-luna. GPT-5 pro and o3-pro have no dedicated replacement ID, and OpenAI points their users to gpt-6.2-sol with the reasoning mode set to pro in the Responses API. Fine-tuned models built on any of the six retired bases follow the same shutdown schedule as the base model, so they stopped working on the same day.\n\n...\n\n## OPENAI GPT-5 AND O3 SHUTDOWN: WHICH MODEL IDS STOPPED WORKING.\n\nThe retirement covers six models and their dated snapshots. Any application still sending one of these IDs to the Chat Completions or Responses API needs a new model name before it can serve traffic again.\n\n| Retired model ID | Snapshot | Replacement named by OpenAI | Notice date | Shutdown date |\n| --- | --- | --- | --- | --- |\n| gpt-5 | gpt-5-2025-08-07 | gpt-6.2-sol | Jun 11, 2026 | Dec 11, 2026 |\n| gpt-5-mini | gpt-5-mini-2025-08-07 | gpt-6.1-terra | Jun 11, 2026 | Dec 11, 2026 |\n| gpt-5-nano | gpt-5-nano-2025-08-07 | gpt-6-luna | Jun 11, 2026 | Dec 11, 2026 |\n| gpt-5-pro | gpt-5-pro-2025-10-06 | gpt-6.2-sol, reasoning mode pro | Jun 11, 2026 | Dec 11, 2026 |\n| o3 | o3-2025-04-16 | gpt-6.2-sol | Jun 11, 2026 | Dec 11, 2026 |\n| o3-pro | o3-pro-2025-06-10 | gpt-6.2-sol, reasoning mode pro | Jun 11, 2026 | Dec 11, 2026 |\n\nThere is one inconsistency in OpenAI's own documentation. The deprecation table names gpt-6.2-sol as the successor to GPT-5, while the archived GPT-5 model page recommends \"the latest GPT-6.2 Astra\". The deprecation table is the formal migration path, and GPT-6.2 Sol is the closer match in price and positioning; teams that used GPT-5 for its hardest coding work may still want to test the Astra line, where the current flagship, GPT-6.3 Astra, is listed at $8.00 input and $40.00 output."
+    ],
+    "image": "https://static.wixstatic.com/media/c5719c_9fd6d4e8ab004a66b0c0c1e65b6bb9ea~mv2.jpg/v1/fill/w_1536,h_864,al_c,q_85/c5719c_9fd6d4e8ab004a66b0c0c1e65b6bb9ea~mv2.jpg"
+   },
+   {
+    "id": "https://developerscodex.com/openai-gpt-5-o3-api-shutdown/",
+    "title": "OpenAI Shuts Down GPT-5 API and o3, and One Replacement Costs 4x More | Developers Codex",
+    "url": "https://developerscodex.com/openai-gpt-5-o3-api-shutdown/",
+    "publishedDate": "2026-12-11T17:57:01.000Z",
+    "author": "DC Team",
+    "highlights": [
+     "OpenAI shut down its original GPT-5 API family and o3 reasoning models on December 11, 2026, ending standard API requests across six model families, their dated snapshots, and any fine-tuned models built on top of them. According to OpenAI's official deprecations schedule and each individual model reference page checked on December 11, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, and `o3-pro` now carry `Status: Shut down`.\n\n...\n\n## Which GPT-5 API and o3 models shut down on December 11\n\nOpenAI gave six months of advance notice on June 11, 2026, matching its published deprecation policy for generally available models. On December 11, all twelve listed aliases and snapshots entered the shutdown state, meaning they no longer accept requests through standard API endpoints:\n\n- `gpt-5` and `gpt-5-2025-08-07`\n- `gpt-5-mini` and `gpt-5-mini-2025-08-07`\n- `gpt-5-nano` and `gpt-5-nano-2025-08-07`\n- `gpt-5-pro` and `gpt-5-pro-2025-10-06`\n- `o3` and `o3-2025-04-16`\n- `o3-pro` and `o3-pro-2025-06-10`\n\nThree scope details matter if you are triaging an outage right now. First, OpenAI's deprecations documentation states that fine-tuned models follow the exact shutdown date of their underlying base model, so custom `ft:` IDs anchored to these snapshots go offline on the same day. Second, this cutoff applies to the developer API only; consumer ChatGPT and Codex retirements follow separate timelines. Third, OpenAI notes that enterprises needing extra runway can contact sales to ask about dedicated capacity for continued access past a model's shutdown date, though standard pay-as-you-go endpoints will not serve them."
+    ],
+    "image": "https://developerscodex.com/images/posts/openai-gpt-5-o3-api-shutdown-social.jpg"
+   },
+   {
+    "id": "https://opentools.ai/news/gpt-5-o3-api-shutdown-december-11-migrate-gpt-6-2-sol-terra-luna-guide",
+    "title": "GPT-5 and o3 API shutdown on December 11: which GPT-6 model replaces each one, and what it costs | OpenTools",
+    "url": "https://opentools.ai/news/gpt-5-o3-api-shutdown-december-11-migrate-gpt-6-2-sol-terra-luna-guide",
+    "publishedDate": "2026-12-11T18:15:21.000Z",
+    "author": "OpenTools Team",
+    "highlights": [
+     "By OpenTools Team \u00b7 December 11, 2026\n\nOpenAI shut off gpt\u20115, gpt\u20115\u2011mini, gpt\u20115\u2011nano, gpt\u20115\u2011pro, o3 and o3\u2011pro in its API on December 11, 2026. Here is the GPT\u20116 model that replaces each one, what it costs, the GPT\u20116.2 behavior changes to test and the shutdowns coming next.\n\nIs your app still calling GPT-5 or o3?\n\nOpenAI shuts off GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro in its API today, December 11, 2026. Any app still sending requests to those model IDs needs a new model string now, or those calls stop working.\n\nOpenAI announced the shutdown on June 11, so this is not a surprise.\n\n...\n\nWhich OpenAI models shut down on December 11, 2026?\n\nOpenAI's API deprecations page lists six model families with a December 11, 2026 shutdown date, each with a June 11, 2026 notice date:\n\n| Model shutting down | Snapshot ID | OpenAI's recommended replacement |\n| --- | --- | --- |\n| gpt-5 | gpt-5-2025-08-07 | gpt-6.2-sol |\n| gpt-5-mini | gpt-5-mini-2025-08-07 | gpt-6.1-terra |\n| gpt-5-nano | gpt-5-nano-2025-08-07 | gpt-6-luna |\n| gpt-5-pro | gpt-5-pro-2025-10-06 | gpt-6.2-sol with reasoning.mode set to pro (Responses API) |\n| o3 | o3-2025-04-16 | gpt-6.2-sol |\n| o3-pro | o3-pro-2025-06-10 | gpt-6.2-sol with reasoning.mode set to pro (Responses API) |\n\nOpenAI defines \"shutdown\" as the point when a model \"no longer accepts requests through the standard API\".\n\nThe deprecations page also says fine-tuned versions of these models follow the base model's schedule, so a fine-tune built on gpt-5-mini goes away today too.\n\nA retirement notice that only covers ChatGPT or Codex does not set an API date. This one is an API shutdown.\n\n...\n\nOpenAI says some developers may be able to buy dedicated capacity for continued access after a shutdown date, through its sales team. That is a sales conversation, not a setting, so treat it as a last resort."
+    ],
+    "image": "https://imagedelivery.net/FCiXvK7dG4mSm_W_033WNA/editorial-news-1e37d2cfaf58e75ded4f7f1cd3680b1c2a305738c3c1064483adb2adb6194702/editorialhero"
+   },
+   {
+    "id": "https://d3x-solutions.com/openai-gpt-5-shutdown-model-lifecycle-runbook/",
+    "title": "OpenAI shuts gpt-5 and o3: model IDs now need a lifecycle policy | D3X",
+    "url": "https://d3x-solutions.com/openai-gpt-5-shutdown-model-lifecycle-runbook/",
+    "publishedDate": "2026-12-11T09:36:24.000Z",
+    "author": "D3X Solutions",
+    "highlights": [
+     "As of 11 December 2026, six OpenAI API models are shut down: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro. According to OpenAI\u2019s API deprecations page, a shut-down model \u201cno longer accepts requests through the standard API\u201d, so any production code still naming one of these IDs gets an error instead of an answer. The fix is a model ID swap plus a regression run. The lesson is bigger. Model IDs are dependencies with expiry dates, and most teams still don\u2019t manage them that way.\n\n## What happened\n\nOpenAI\u2019s deprecations table gives each retired model a recommended replacement. For most callers the change is mechanical. The two pro models are the exception, because they need a parameter and a specific API, not just a new string.\n\n| Retired model | Recommended replacement |\n| --- | --- |\n| gpt-5 (gpt-5-2025-08-07) | gpt-6.2-sol |\n| gpt-5-mini (gpt-5-mini-2025-08-07) | gpt-6.1-terra |\n| gpt-5-nano (gpt-5-nano-2025-08-07) | gpt-6-luna |\n| gpt-5-pro (gpt-5-pro-2025-10-06) | gpt-6.2-sol with reasoning.mode: pro in the Responses API |\n\n...\n\nThe developer community has also turned up some sharp edges. On the OpenAI developer forum thread on 2026 shutdowns, one contributor flagged that aliases and the snapshots they point to aren\u2019t always listed consistently. Another found that retired models can still appear in the models endpoint while rejecting requests. A model showing up in a list is not proof that you can call it."
+    ],
+    "image": "https://d3x-solutions.com/wp-content/uploads/2026/12/openai-gpt-5-shutdown-model-lifecycle-runbook-1280x720.jpg"
+   },
+   {
+    "id": "https://modeldrop.dev/guides/llm-api-changes.html",
+    "title": "LLM API changes (updated Dec 11, 2026) \u00b7 Modeldrop",
+    "url": "https://modeldrop.dev/guides/llm-api-changes.html",
+    "publishedDate": "2026-12-15T00:00:00.000Z",
+    "highlights": [
+     "Updated 2026-12-15\n\nShort answer (as of December 11, 2026): in the last 30 days, OpenAI shut down `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3` and `o3-pro` (December 11\n\n...\n\n## Last 30 days: releases, price changes and shutdowns\n\n| Date | Lab | Type | Change | What to do |\n| --- | --- | --- | --- | --- |\n| Dec 11 | OpenAI | Shutdown | `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, `o3-pro`. Replacements named by OpenAI: `gpt-6.2-sol` (for `gpt-5`, `o3`), `gpt-6.1-terra` (`gpt-5-mini`), `gpt-6-luna` (`gpt-5-nano`) (source). | Calls to these IDs fail. Switch and test now. |"
+    ],
+    "image": "https://modeldrop.dev/og.png"
+   },
+   {
+    "id": "https://origami.sa/en/blog/gpt-5-deprecation-date/",
+    "title": "GPT-5 Deprecation Date Is December 11: Is Your Company's Software Still Running on GPT-5 or o3?",
+    "url": "https://origami.sa/en/blog/gpt-5-deprecation-date/",
+    "publishedDate": "2026-12-10T00:00:00.000Z",
+    "author": "Origami Team",
+    "highlights": [
+     "OpenAI shuts down six models in its API on Thursday, December 11, 2026: GPT-5, GPT-5 mini, GPT-5 nano, GPT-5\n\n...\n\n- gpt-5 (and its dated snapshot gpt-5-2025-08-07): replacement gpt-6.2-sol.\n\n...\n\nThe announcement covers the API that software is built on."
+    ],
+    "image": "https://origami.sa/images/blog/gpt-5-deprecation-date.webp"
+   },
+   {
+    "id": "https://dev.to/jimclydegm/openai-gpt-5-and-o3-api-shutdown-migration-guide-434m",
+    "title": "OpenAI GPT-5 and o3 API Shutdown: Migration Guide - DEV Community",
+    "url": "https://dev.to/jimclydegm/openai-gpt-5-and-o3-api-shutdown-migration-guide-434m",
+    "publishedDate": "2026-12-13T11:15:50.000Z",
+    "author": "Jim Clyde Monge",
+    "highlights": [
+     "Posted on Dec 13 \u2022 Originally published at zeniteq.com\n# OpenAI GPT-5 and o3 API Shutdown: Migration Guide\n*Six OpenAI model families reach their scheduled API shutdown date on December 11, 2026, making replacement selection and deployment checks urgent.*\nOpenAI\u2019s GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3, and o3-pro reach their scheduled standard API shutdown date today, December 11, 2026. OpenAI\u2019s deprecation table includes their dated snapshots, so pinning an older version does not preserve access.\nThe retirement was announced on June 11, 2026. Today marks the effective shutdown date, not a new deprecation announcement. Production systems still sending these model IDs need a migration, including applications where an affected model sits quietly in a fallback route or scheduled job.\nOpenAI lists three replacement destinations: GPT-6.2 Sol, GPT-6.1 Terra, and GPT-6 Luna. The immediate task is to identify every retiring ID in use, choose the listed successor, and validate the requests that matter before routing production traffic.\n## GPT-5 and o3 Replacement Models\nOpenAI assigns all six retiring families a December 11, 2026 shutdown date, with GPT-6.2 Sol replacing GPT-5, GPT-5 pro, o3, and o3-pro. GPT-5 mini maps to GPT-6.1 Terra, while GPT-5 nano maps to GPT-6 Luna.\n|Retiring model family|OpenAI\u2019s listed replacement|Scope|\n|GPT-5|GPT-6.2 Sol|Alias and dated snapshots|\n|GPT-5 mini|GPT-6.1 Terra|Alias and dated snapshots|\n|GPT-5 nano|GPT-6 Luna|Alias and dated snapshots|\n|GPT-5 pro|GPT-6.2 Sol|Alias and dated snapshots|\n|o3|GPT-6.2 Sol|Alias and dated snapshots|\n|o3-pro|GPT-6.2 Sol|Alias and dated snapshots|\nThese mappings come from OpenAI\u2019s retirement guidance. The same guidance says fine-tuned versions follow their base model\u2019s shutdown schedule. Where an affected fine-tune exists, a custom model ID is therefore not an exemption.\nA dated snapshot is not an exemption either. OpenAI\u2019s GPT-5 model page lists both `gpt-5` and `gpt-5-2025-08-07` as shut down. Snapshot pinning stabilizes model behavior during its supported lifetime; it does not extend that lifetime.\nOpenAI provides a shutdown date without a clock time or timezone. The deprecations table also still labels these entries \u201cDeprecated,\u201d while the GPT-5 model page says \u201cShut down.\u201d Those labels do not establish endpoint-by-endpoint timing, so a successful request should not be treated as an extension. Dedicated-capacity customers may have separate arrangements and should check their terms.\n## Check Shutdown Dates Through the Models API\nOpenAI documents an optional `shutdown\\_date` field on model endpoints, giving developers a machine-readable retirement signal for GPT-5, o3, and other models. For this retirement, the published date to track is December 11, 2026.\nThe following shell example requests the model list and displays entries that contain a non-null shutdown date:\n```\ncurl --fail --silent --show-error \\\n  https://api.openai.com/v1/models \\\n  -H \"Authorization: Bearer $OPENAI_API_KEY\" \\\n  | jq '.data[]\n        | select(.shutdown_date != null)\n        | {id, shutdown_date}'\n```\nThe example requires `curl`, `jq`, and an API key stored in `OPENAI\\_API\\_KEY`. It reads model metadata; it does not send an inference request or modify a deployment.\n\n...\n\n* **Handle missing fields.** An absent optional field is not proof of indefinite support."
+    ]
+   }
+  ],
+  "searchTime": 471.5,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

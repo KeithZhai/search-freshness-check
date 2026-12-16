@@ -1,0 +1,100 @@
+{
+ "task": "T8",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:42:48+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 1829,
+ "response": {
+  "query": "FastAPI release notes latest version",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://fastapi.tiangolo.com/release-notes",
+    "title": "Release Notes - FastAPI",
+    "content": "# Release Notes\u00b6\n## 0.111.1 (2024-07-14)\u00b6\n### Upgrades\u00b6\n- \u2796 Remove `orjson` and `ujson` from default dependencies. PR #11842 by @tiangolo.\n  - These dependencies are still installed when you install with `pip install \"fastapi[all]\"`. But they are not included in `pip install fastapi`.\n- These dependencies are still installed when you install with\n- \ud83d\udcdd Restored Swagger-UI links to use the latest version possible. PR #11459 by @UltimateLobster. [...] \n## 0.85.0 (2022-09-15)\u00b6\n### Features\u00b6\n- \u2b06 Upgrade version required of Starlette from `0.19.1` to `0.20.4`. Initial PR #4820 by @Kludex.\n  - This includes several bug fixes in Starlette.\n- \u2b06\ufe0f Upgrade Uvicorn max version in public extras: all. From `>=0.12.0,<0.18.0` to `>=0.12.0,<0.19.0`. PR #5401 by @tiangolo. [...] \n## 0.63.0 (2020-12-20)\u00b6\n### Features\u00b6\n- \u2728 Improve type annotations, add support for mypy --strict, internally and for external packages. PR #2547 by @tiangolo.\n### Breaking changes\u00b6\n- \u2b06\ufe0f Upgrade Uvicorn when installing `fastapi[all]` to the latest version including `uvloop`, the new range is `uvicorn[standard] >=0.12.0,<0.14.0`. PR #2548 by @tiangolo.\n### Fixes\u00b6\n- \ud83d\udc1b PR #2547 (read above) also fixes some false-positive mypy errors with `callbacks` parameters and when using the `OAuth2` class.",
+    "score": 0.7685595,
+    "raw_content": null,
+    "id": "2f7312-00"
+   },
+   {
+    "url": "https://www.skakarh.com/blog/fastapi-0-137-1-released",
+    "title": "FastAPI Release Notes 2026: 79 Best Updates Explained",
+    "score": 0.7902067,
+    "content": "FastAPI release notes move fast: since June 2026 the project shipped 79 versions, from 0.137.0 to 0.165.0. This page tracks every release that changes how your API behaves, grouped by series, with what each change means for your tests. These FastAPI release notes are updated every week. [...] > Latest version: FastAPI 0.165.0 (November 18, 2026). Adds configurable form parsing limits, one day after 0.164.0 added request body size limits. Upgrade: `pip install -U \"fastapi[standard]\"`. Minimum Python: 3.11 (Python 3.10 support was dropped in 0.162.6). [...] \n# FastAPI Release Notes 0.162 to 0.165: Limits, Concurrency and Python 3.15\n## FastAPI 0.162.0 \u2013 0.162.7 (October 23 \u2013 November 13, 2026)\n- 0.162.0: restores default handling for omitted boolean form fields (breaking, see the list above).\n- 0.162.3: adds Python 3.15 support and updates the locked Pydantic version to 2.14.3.\n- 0.162.4: requires AnyIO 4.1.0 or newer at runtime.\n- 0.162.5 and 0.162.7: fix synchronous and async `yield` dependency clean-up when a request is cancelled.\n- 0.162.6: drops Python 3.10 support.",
+    "raw_content": null,
+    "id": "21d4bc-01"
+   },
+   {
+    "url": "https://fastapi.xiniushu.com/hy/release-notes",
+    "title": "Release Notes - FastAPI",
+    "content": "\u0531\u0576\u0581\u0576\u0565\u056c \u057a\u0561\u0580\u0578\u0582\u0576\u0561\u056f\u0578\u0582\u0569\u0575\u0561\u0576\u0568\n* Latest Changes\n* 0.95.0 \n  + Highlights\n  + Features\n  + Docs\n* 0.94.1 \n  + Fixes\n* 0.94.0 \n  + Upgrades\n  + Docs\n  + Translations\n  + Internal\n* 0.93.0 \n  + Features\n  + Docs\n  + Translations\n  + Internal\n* 0.92.0 \n  + Upgrades\n* 0.91.0 \n  + Upgrades\n* 0.90.1 \n  + Upgrades\n  + Docs\n  + Translations\n  + Internal\n* 0.90.0 \n  + Upgrades\n  + Docs\n  + Translations\n  + Internal\n* 0.89.1 \n  + Fixes\n  + Docs\n  + Translations\n* 0.89.0 [...] \n# Release Notes\u00b6\n## 0.63.0\u00b6\n### Features\u00b6\n* \u2728 Improve type annotations, add support for mypy --strict, internally and for external packages. PR #2547 by @tiangolo.\n### Breaking changes\u00b6\n* \u2b06\ufe0f Upgrade Uvicorn when installing `fastapi[all]` to the latest version including `uvloop`, the new range is `uvicorn[standard] >=0.12.0,<0.14.0`. PR #2548 by @tiangolo.\n### Fixes\u00b6\n* \ud83d\udc1b PR #2547 (read above) also fixes some false-positive mypy errors with `callbacks` parameters and when using the `OAuth2` class. [...] \n## 0.35.0\u00b6\n* Fix typo in routing `assert`. PR #419 by @pablogamboa.\n* Fix typo in docs. PR #411 by @bronsen.\n* Fix parsing a body type declared with `Union`. PR #400 by @koxudaxi.\n## 0.34.0\u00b6\n* Upgrade Starlette supported range to include the latest `0.12.7`. The new range is `0.11.1,<=0.12.7`. PR #367 by @dedsm.\n* Add test for OpenAPI schema with duplicate models from PR #333 by @dmontagu. PR #385.\n## 0.33.0\u00b6\n* Upgrade Pydantic version to `0.30.0`. PR #384 by @jekirl.",
+    "score": 0.7620701,
+    "raw_content": null,
+    "id": "07a86a-02"
+   },
+   {
+    "url": "https://releasebot.io/updates/tiangolo/fastapi",
+    "title": "FastAPI Updates by Tiangolo - November 2026 - Releasebot",
+    "content": "# FastAPI Updates & Release Notes\n## 0.162.6\n  \n  FastAPI adds an official coding-agent skill for version-aware guidance and drops Python 3.10 support.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with\n  \n  `uvx library-skills` in your project. See Develop with AI.\n  \n  ### Breaking Changes\n  \n  \ud83d\udca5 Drop support for Python 3.10. PR #16737 by @tiangolo.\n  \n  Original source\n- ## Similar to FastAPI with recent updates:\n- Nov 11, 2026 [...] \n## 0.162.4\n  \n  FastAPI adds an official coding-agent skill for version-aware guidance and requires AnyIO 4.1.0 or newer at runtime.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI.\n### Fixes\n  - \ud83d\udc1b Require AnyIO 4.1.0 or newer at runtime. PR #16730 by @tiangolo.\n- Nov 10, 2026 [...] \n## 0.162.3\n  \n  FastAPI adds Python 3.15 support, updates Pydantic, and introduces an official skill to help coding agents follow version-specific features and recommended patterns. The release also refreshes the documentation theme and expands translated docs.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI.",
+    "score": 0.7210562,
+    "raw_content": null,
+    "id": "09dda0-03"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/fastapi_release-notes-activity-7488181186343669760-3bcM",
+    "title": "Release Notes \u00b6 | FastAPI",
+    "score": 0.7027341,
+    "content": "Several FastAPI bug-fix releases in a row, the latest is 0.140.13 \ud83d\udc1e \n\nRelease Notes \u00b6 fastapi.tiangolo.com\n\nNever miss a beat on the app\n\nDon\u2019t have the app? Get it in the Microsoft Store.",
+    "raw_content": null,
+    "id": "0c4337-04"
+   },
+   {
+    "url": "https://fastapi.tiangolo.com/id/release-notes",
+    "title": "https://fastapi.tiangolo.com/id/release-notes/",
+    "score": 0.6801355,
+    "content": "# Release Notes\u00b6\n## 0.115.14\u00b6\n### Internal\u00b6\n* \u2b06 [pre-commit.ci] pre-commit autoupdate. PR #13823 by [@pre-commit-ci[bot]]().\n## 0.115.13\u00b6\n\n### Fixes\u00b6\n* \ud83d\udc1b Fix truncating the model's description with form feed (`\\f`) character for Pydantic V2. PR #13698 by @YuriiMotov. [...] \n### Upgrades\u00b6\n* \u2b06\ufe0f Update ReDoc to version 2.x. PR #9700 by @joakimnordling.\n### Docs\u00b6\n* \ud83d\udcdd Add annotations to HTTP middleware example. PR #11530 by @Kilo59.\n* \ud83d\udcdd Clarify in CORS docs that wildcards and credentials are mutually exclusive. PR #9829 by @dfioravanti.\n* \u270f\ufe0f Fix typo in docstring. PR #13532 by @comp64.\n* \ud83d\udcdd Clarify guidance on using `async def` without `await`. PR #13642 by @swastikpradhan1999.\n* \ud83d\udcdd Update exclude-parameters-from-openapi documentation links. PR #13600 by @timonrieger. [...] \n* \u270f\ufe0f Fix syntax error in `docs/en/docs/tutorial/handling-errors.md`. PR #13623 by @gsheni.\n* \ud83d\udcdd Fix typo in documentation. PR #13599 by @Taoup.\n* \ud83d\udcdd Fix liblab client generation doc link. PR #13571 by @EFord36.\n* \u270f\ufe0f Fix talk information typo. PR #13544 by @blueswen.\n* \ud83d\udcdd Add External Link: Taiwanese talk on FastAPI with observability . PR #13527 by @blueswen.",
+    "raw_content": null,
+    "id": "877752-05"
+   },
+   {
+    "url": "https://python.libhunt.com/fastapi-changelog/0.136.3",
+    "title": "fastapi v0.136.3 release notes (2026-05-23) | LibHunt",
+    "score": 0.6796041,
+    "content": "- Awesome Python Logo\n<!--THE END-->\n- Categories\n- Newsletter\n- Submit\n- Login\n<!--THE END-->\n- \n<!--THE END-->\n- Subscribe\n- Submit\n- Categories\n- About\n- Login\n<!--THE END-->\n1. Awesome Python\n2. fastapi\n3. Changelog\n4. Current: 0.136.3 [...] \n\n# fastapi v0.136.3\n## Version Release Notes from May 23, 2026 (7 months ago)\nTake the Python Developer Survey - About 6 minutes on the tools, libraries and AI you use with Python. You get the results by email. Take the survey \u00bb\n\n## \u00ab Changelog History\n\n## fastapi v0.136.3 Release Notes\n\nRelease Date: 2026-05-23 // 7 months ago\n- #### \ud83d\udd28 Refactors\n  - 0\ufe0f\u20e3 \u267b\ufe0f Do not accept underscore headers when using `convert_underscores=True` (the default). PR #15589 by @tiangolo.\n<!--THE END--> [...] \n- All Versions\n- Previous v0.136.2\n- Next v0.137.0\n- Latest Version\nAbout\n\nYour go-to Python Toolbox. Our goal is to help you find the software and libraries you need. Made by developers for developers. The collection of libraries and resources is based on the Awesome Python List and direct contributions here. To add a new package, please, check the contribute section.\n\nSite Links:\n\nPython Newsletter Categories Tags Changelogs About\n\nBecome a sponsor\n\nMore from LibHunt",
+    "raw_content": null,
+    "id": "62c6c8-06"
+   },
+   {
+    "url": "https://releasebot.io/updates/tiangolo",
+    "title": "Tiangolo Release Notes - December 2026 Latest Updates - Releasebot",
+    "score": 0.66082937,
+    "content": "# Tiangolo Release Notes\n## Tiangolo Products\nTiangolo logo\n  \n  ## 0.165.1\n  \n  FastAPI adds an official skill to help coding agents follow features and recommended patterns for each installed version, and fixes multiple file upload pickers in Swagger UI. The update also refreshes translations and dependencies.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI. [...] Tiangolo logo\n  \n  ## 0.162.6\n  \n  FastAPI adds an official coding-agent skill for version-aware guidance and drops Python 3.10 support.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with\n  \n  `uvx library-skills` in your project. See Develop with AI.\n  \n  ### Breaking Changes\n  \n  \ud83d\udca5 Drop support for Python 3.10. PR #16737 by @tiangolo.\n  \n  Original source\n- Nov 11, 2026 [...] \nTiangolo logo\n  \n  ## 0.162.3\n  \n  FastAPI adds Python 3.15 support, updates Pydantic, and introduces an official skill to help coding agents follow version-specific features and recommended patterns. The release also refreshes the documentation theme and expands translated docs.\n  \n  FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI.",
+    "raw_content": null,
+    "id": "b2af24-07"
+   },
+   {
+    "url": "https://fastapi-restful.netlify.app/release-notes",
+    "title": "Release Notes - FastAPI RESTful",
+    "score": 0.6474639,
+    "content": "Skip to content\n* Latest changes\n* 0.6.0\n* 0.5.0\n* 0.4.5\n* 0.4.4\n* 0.4.3\n* 0.4.2\n* 0.4.1\n* 0.4.0\n* 0.3.1\n* 0.3.0\n* 0.2.4.1\n* 0.2.4\n* 0.2.2\n* 0.2.1\n* 0.2.0\n* 0.1.1\n* 0.1.0 [...] \n\n# Release Notes\n## 0.6.0\u00b6\n## Latest changes\u00b6\n\n* Fix bug where `Request.url_for` is not working as intended [yuval9313/FastApi-RESTful#90]\n* Update multiple dependencies using @dependebot\n* Fix `repeat_every` is only running once #142\n## 0.5.0\u00b6\n* Bump sqlalchemy from 1.4.48 to 2.0.19 by @dependabot in #202\n* Pydantic v2 by @ollz272 in #199\n* fix ci not run by @ollz272 in #208\n## 0.4.5\u00b6\n* Change the lock of fastapi to enable more versions of it to be installed [...] \n\n## 0.4.4\u00b6\n* Move to ruff for linting, etc.\n* Update various dependencies\n* Stop supporting Python 3.6\n* Deprecate InferringRouter (as its functionality is now built into `fastapi.APIRouter`)\n* Resolve various deprecationwarnings introduced by sqlalchemy 1.4.\n* Add support to Python 3.11\n* Change package description to avoid errors with pypi as mentioned here",
+    "raw_content": null,
+    "id": "78534d-08"
+   },
+   {
+    "url": "https://github.com/fastapi/fastapi-cli/blob/main/release-notes.md",
+    "title": "fastapi-cli/release-notes.md at main \u00b7 fastapi/fastapi-cli \u00b7 GitHub",
+    "content": "# Release Notes\n## 0.0.33 (2026-11-11)\n### Upgrades\n## Latest Changes\n\n* \u2b06\ufe0f Add support for Python 3.15 and 3.15t. PR #515 by @tiangolo.\n* \u2b06\ufe0f Bump Typer min version to `0.26.1`. PR #496 by @YuriiMotov. [...] \n## 0.0.27 (2026-06-18)\n### Features\n* \u2728 Add `FASTAPI_PUBLIC_URL` env var to configure app's public URL that is shown on startup. PR #381 by @YuriiMotov.\n## 0.0.26 (2026-06-18)\n\n* \ud83d\udeb8 Show tip on how to configure `entrypoint` in `pyproject.toml`. PR #389 by @YuriiMotov.\n## 0.0.25 (2026-06-18)\n\n* \ud83d\udeb8 Show import string source. PR #388 by @YuriiMotov.\n* \u2728 Include the version of `fastapi-cloud-cli` to the output of `--version`. PR #341 by @YuriiMotov. [...] \n### Internal\n* \u2b06 Bump fastapi-cloud-cli from 0.15.1 to 0.16.0. PR #361 by [@dependabot[bot]]().\n* \u2b06 Bump uvicorn from 0.42.0 to 0.44.0. PR #359 by [@dependabot[bot]]().\n* \u2b06 Bump ty from 0.0.28 to 0.0.29. PR #356 by [@dependabot[bot]]().\n* \u2b06 Bump fastapi-new from 0.0.5 to 0.0.6. PR #357 by [@dependabot[bot]]().\n* \ud83d\udd28 Add pre-commit hook to ensure latest release header has date. PR #323 by @YuriiMotov.\n* \u2b06 Bump ruff from 0.15.8 to 0.15.9. PR #354 by [@dependabot[bot]]().",
+    "score": 0.6425446,
+    "raw_content": null,
+    "id": "82a3f8-09"
+   }
+  ],
+  "response_time": 1.63,
+  "request_id": "f7d7ca48-3aba-40aa-a421-0d227921aaf2"
+ }
+}

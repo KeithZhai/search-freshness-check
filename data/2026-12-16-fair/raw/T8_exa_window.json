@@ -1,0 +1,124 @@
+{
+ "task": "T8",
+ "vendor": "exa",
+ "variant": "window",
+ "utc": "2026-12-16T08:07:43+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 1205,
+ "response": {
+  "requestId": "333b96d608ebac93e0c58db681ffce77",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://packages.msys2.org/base/mingw-w64-python-fastapi",
+    "title": "Base Package: mingw-w64-python-fastapi - MSYS2 Packages",
+    "url": "https://packages.msys2.org/base/mingw-w64-python-fastapi",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "Base Package: mingw-w64-python-fastapi - MSYS2 Packages\n\n#### Base Package: mingw-w64-python-fastapi\n\nDescription:\n: FastAPI framework, high performance, easy to learn, fast to code, ready for production (mingw-w64) \nBase Group(s):\n: - \nHomepage:\n: https://github.com/fastapi/fastapi\nChangelog:\n: https://fastapi.tiangolo.com/release-notes/\nRepository:\n: https://github.com/fastapi/fastapi\nLicense(s):\n: MIT\nVersion:\n: 0.168.1-1\nExternal:\n: Anitya\n: python-fastapi\nArch Linux\n: 0.168.1\nGentoo\n: 0.168.1\nPyPI\n: 0.168.1\nRepology\n: python-fastapi\nVulnerabilities:\n: - \n: ---\nBinary Packages:\n: ucrt64\n: - mingw-w64-ucrt-x86_64-python-fastapi\nclang64\n: - mingw-w64-clang-x86_64-python-fastapi\nclangarm64\n: - mingw-w64-clang-aarch64-python-fastapi\n\n Last Update: 2026-12-16 07:32:41 [Request update]"
+    ]
+   },
+   {
+    "id": "https://vulners.com/osv_root/OSV:ROOT-APP-PYPI-GHSA-F56C-V883-VX8R",
+    "title": "ROOT-APP-PYPI-GHSA-F56C-V883-VX8R GHSA-f56c-v883-vx8r in f... - vulnerability database | Vulners.com",
+    "url": "https://vulners.com/osv_root/OSV:ROOT-APP-PYPI-GHSA-F56C-V883-VX8R",
+    "publishedDate": "2026-12-15T08:38:49.000Z",
+    "author": "Google",
+    "highlights": [
+     "# ROOT-APP-PYPI-GHSA-F56C-V883-VX8R GHSA-f56c-v883-vx8r in fastapi - Patched by Root\n\n\ud83d\uddd3\ufe0f 15 Dec 2026 08:38:49 Reported by Google\n\nType\n\nosv_root\n\n\ud83d\udd17 osv.dev\ud83d\udc41 3 Views\n\nFastAPI vulnerability patched by Root for PyPI; multiple fixed versions available.\n\nRoot has patched GHSA-f56c-v883-vx8r in the fastapi package for Root:PyPI. Multiple fixed versions available."
+    ],
+    "image": "https://vulners.com/static/img/og/bulletin-v1.jpg"
+   },
+   {
+    "id": "https://hippiekiller.net/cve/CVE-2026-63470",
+    "title": "CVE-2026-63470: fastapi-code-generator creates FastAPI applications from OpenAPI files. | The Security Standard",
+    "url": "https://hippiekiller.net/cve/CVE-2026-63470",
+    "publishedDate": "2026-12-15T15:34:04.000Z",
+    "highlights": [
+     "###\n\n...\n\nfastapi-code-generator creates FastAPI applications from OpenAPI files. Prior to 0.8.1, the generator inserts Operation.summary into a generated route-handler docstring as a triple-double-quoted string without escaping embedded\u2026"
+    ]
+   },
+   {
+    "id": "https://vulnerability.circl.lu/vuln/BREW-FASTAPI-CVE-2026-111189",
+    "title": "BREW-FASTAPI-CVE-2026-111189 - Vulnerability-Lookup",
+    "url": "https://vulnerability.circl.lu/vuln/BREW-FASTAPI-CVE-2026-111189",
+    "publishedDate": "2026-12-16T02:19:00.000Z",
+    "highlights": [
+     "#### BREW-FASTAPI-CVE-2026-111189 PYSEC-2026-4405 \n\nVulnerability from osv_homebrew Published 2026-12-16 Updated 2026-12-16 Source website \n\nSummary\n\nUse-after-free in orjson.loads() when decoding a released memoryview\n\nDetails\n\n`orjson.loads()` reads the buffer address and length of a C-contiguous `memoryview` without checking whether the view has been released. If an application passes a released view after its backing storage has been freed, the decoder reads from freed memory. This can crash the process or expose data from another request if the allocator has reused the memory for that request.\n\nUpstream\n\n PYSEC-2026-4405 CVE-2026-111189 GHSA-XX49-6MPH-J9XM \n\nReferences\n\n| URL | Type |\n| --- | --- |\n| https://osv.dev/vulnerability/CVE-2026-111189 | ADVISORY |\n| https://blog.trailofbits.com/2026/12/10/unpatched\u2026 | ARTICLE |\n| https://github.com/ijl/orjson/blob/1d9ee1c3f98c23\u2026 | WEB |\n| https://github.com/ijl/orjson/blob/bd00937c5c46ab\u2026 | WEB |\n\nImpacted products\n\n 1 product \n\n| Ecosystem | Package | Version |\n| --- | --- | --- |\n| Homebrew | fastapi pkg:brew/fastapi | Affected: \u2265 0.111.0, < 0.112.0 (ecosystem) |\n\n```\n{\n  \"affected\": [\n    {\n      \"ecosystem_specific\": {\n        \"fix\": \"bump\",\n        \"range_state\": \"fixed\",\n        \"resource\": \"orjson\",\n        \"resource_purl\": \"pkg:pypi/orjson@3.10.5\"\n      },\n      \"package\": {\n        \"ecosystem\": \"Homebrew\",\n        \"name\": \"fastapi\",\n        \"purl\": \"pkg:brew/fastapi\"\n      },\n      \"ranges\": [\n        {\n          \"events\": [\n            {\n              \"introduced\": \"0.111.0\"\n            },\n            {\n              \"fixed\": \"0.112.0\"\n            }\n          ],\n          \"type\": \"ECOSYSTEM\"\n        }\n      ]\n    }\n  ],\n  \"database_specific\": {\n    \"confidence\": \"high\",\n    \"source\": \"matched\",\n    \"strategy\": \"registry\",\n    \"upstream_evidence\": [\n      {\n        \"ecosystem\": \"PyPI\",\n        \"key\": \"pkg:pypi/orjson@3.10.5\",\n        \"name\": \"orjson\",\n        \"resource\": \"orjson\",\n\n...\n\n\"subject_version\": \"3.10.5\"\n      }\n    ]\n  },\n\n...\n\nVulnerability from cvelistv5 Published 2026-12-10 Updated 2026-12-14\n\nTitle Use-After-Free Read When Decoding a Released Memoryview\n\nSummary\n\nAffects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request\u2019s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild."
+    ],
+    "image": "https://vulnerability.circl.lu/static/img/VL-hori-coul.png"
+   },
+   {
+    "id": "https://secure.software/pypi/packages/scalar-fastapi",
+    "title": "scalar-fastapi@1.14.1 - PyPI Package Security & Malware Scan | ReversingLabs Spectra Assure Community",
+    "url": "https://secure.software/pypi/packages/scalar-fastapi",
+    "publishedDate": "2026-12-15T14:56:49.000Z",
+    "highlights": [
+     "scalar-fastapi@1.14.1 - PyPI Package Security & Malware Scan | ReversingLabs Spectra Assure Community\n\n...\n\n# scalar-fastapi\n\nArtifact: \n\nPackage artifact\n\nFastAPI plugin to serve beautiful, interactive API documentation from OpenAPI/Swagger documents.\n\nLi"
+    ],
+    "image": "https://secure.software/pypi/opengraph/scalar-fastapi/"
+   },
+   {
+    "id": "http://www.lpqz.cn/news/134450",
+    "title": "\u591a\u534f\u8bae\u652f\u6301\u5b9e\u6218\uff1a\u7528 LiteLLM \u8ba9\u4e00\u4e2a\u6a21\u578b\u540c\u65f6\u8bb2 OpenAI\u3001Responses \u548c Anthropic \u4e09\u79cd\u201c\u65b9\u8a00\u201d\u5e76\u63a5\u5165 TaoToken-\u5317\u4eac\u5c27\u56fe\u7f51\u7edc\u79d1\u6280\u6709\u9650\u516c\u53f8",
+    "url": "http://www.lpqz.cn/news/134450",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "author": "\u5c27 \u5c27\u56fe\u5185\u5bb9\u56e2\u961f 10+ \u5e74\u8425\u9500\u5efa\u7ad9\u7ecf\u9a8c\u6c89\u6dc0",
+    "highlights": [
+     "\u539f\u521b\u5185\u5bb9\u56e2\u961f\n\n\u53d1\u5e03\u65f6\u95f4\uff1a 2026/12/16 15:06:24\n\n...\n\npython3 -m venv ~/litellm-venv ~/litellm-venv/bin/pip install -i https://pypi.tuna.tsinghua.edu.cn/simple \\ litellm[proxy] fastapi0.115.12 sse-starlette2.2.1\u8fd9\u91cc\u9501\u4e86\u4e24\u4e2a\u7248\u672c\u539f\u56e0\u5728\u6392\u969c\u7ae0\u8282\u5c55\u5f00\u3002 ... 5. \u672c\u7bc7\u5e38\u89c1\u9519\u6392\u67e5\u542f\u52a8\u5373 ImportError\u63d0\u793a\u627e\u4e0d\u5230get_flat_dependant\u3002\u8fd9\u662f LiteLLM \u4e0e\u65b0\u7248 fastapi \u4e0d\u517c\u5bb9\u3002\u65b0\u7248 fastapi \u79fb\u9664\u4e86\u8fd9\u4e2a\u5185\u90e8\u51fd\u6570\u800c LiteLLM \u8fd8\u5728\u5f15\u7528\u3002\u9501fastapi0.115.12\u5373\u53ef\u3002\u9501\u4e86 fastapi \u540e SSE \u6d41\u5f0f\u5f02\u5e38\u3002\u65e7 fastapi \u4f1a\u628a starlette \u62c9\u5230\u8f83\u4f4e\u7248\u672c\u800c\u65b0\u7248 sse-starlette \u8981\u6c42\u66f4\u9ad8\u7248\u672c starlette\u4e24\u8005\u51b2\u7a81\u3002\u518d\u9501sse-starlette2.2.1\u5bf9\u9f50\u6d41\u5f0f\u5c31\u6b63\u5e38\u4e86\u3002"
+    ]
+   },
+   {
+    "id": "https://usmannadeem.com/fastapi-tutorial-for-beginners-part-6/",
+    "title": "FastAPI Tutorial for Beginners: Depends & API Key Part 6",
+    "url": "https://usmannadeem.com/fastapi-tutorial-for-beginners-part-6/",
+    "publishedDate": "2026-12-15T17:21:37.000Z",
+    "author": "Muhammad Usman Nadeem",
+    "highlights": [
+     "# FastAPI Tutorial for Beginners: Depends, API Key Auth & APIRouter (Part 6)\n\nAuthor\n\n- Muhammad Usman Nadeem \n\nPublished\n\nDecember 15, 2026\n\n...\n\nThe code below is tested with FastAPI 0.165.2, SQLModel 0.0.50 and Pydantic 2.14 on Python 3.13, and the same code is in the part-6 tag of the AskBot repo on GitHub.\n\n...\n\n```\nfastapi[standard]==0.165.2"
+    ],
+    "image": "https://usmannadeem.com/wp-content/uploads/2026/12/fastapi-tutorial-for-beginners-part-6.jpg"
+   },
+   {
+    "id": "https://prox.com.br/how-to-build-a-high-performance-api-gateway-with-fastapi",
+    "title": "How to Build a High\u2011Performance API Gateway with FastAPI - Prox Technology",
+    "url": "https://prox.com.br/how-to-build-a-high-performance-api-gateway-with-fastapi",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "# How to Build a High\u2011Performance API Gateway with FastAPI\n\n 2026-12-16 By Mitchell Cross 13 min read 1148 views \n\nWhen you need a single ... FastAPI, with its async\u2011first design and automatic OpenAPI generation, is surprisingly well\u2011suited for that role."
+    ],
+    "image": "https://prox.com.br/logo.svg"
+   },
+   {
+    "id": "https://dev.to/aman179102/designing-fault-tolerant-ai-pipelines-async-batching-and-circuit-breakers-in-fastapi-e9d",
+    "title": "Designing Fault-Tolerant AI Pipelines: Async Batching and Circuit Breakers in FastAPI - DEV Community",
+    "url": "https://dev.to/aman179102/designing-fault-tolerant-ai-pipelines-async-batching-and-circuit-breakers-in-fastapi-e9d",
+    "publishedDate": "2026-12-15T18:57:13.000Z",
+    "author": "Aman Kumar",
+    "highlights": [
+     "Aman Kumar\n\n Posted on Dec 15 \u2022 Originally published at dev.to \n\n# Designing Fault-Tolerant AI Pipelines: Async Batching and Circuit Breakers in FastAPI\n\n...\n\nIn this article, we will examine the architecture of a fault-tolerant AI ingestion and inference"
+    ],
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdupilhrv74s1ey4bt35l.png"
+   },
+   {
+    "id": "https://dev.to/soneboost/how-do-you-structure-a-production-ready-fastapi-project-that-scales-from-mvp-to-millions-5bml",
+    "title": "How Do You Structure a Production-Ready FastAPI Project That Scales from MVP to Millions? - DEV Community",
+    "url": "https://dev.to/soneboost/how-do-you-structure-a-production-ready-fastapi-project-that-scales-from-mvp-to-millions-5bml",
+    "publishedDate": "2026-12-15T12:00:00.000Z",
+    "author": "SoneBoost",
+    "highlights": [
+     "SoneBoost\nPosted on Dec 15\n# How Do You Structure a Production-Ready FastAPI Project That Scales from MVP to Millions?\nWhen building a high-throughput API backend in FastAPI, cramming\n\n...\n\nHere is how to structure a production-grade FastAPI application."
+    ]
+   }
+  ],
+  "searchTime": 1067.9,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

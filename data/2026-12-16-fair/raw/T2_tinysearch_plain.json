@@ -1,0 +1,105 @@
+{
+ "task": "T2",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:26+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 1278,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "results": [
+   {
+    "position": 1,
+    "publisher": "X",
+    "site_name": "x.com",
+    "snippet": "ALERT: GitHub is experiencing an OUTAGE. The company says a cascading failure disrupted GitHub Actions, notifications, webhooks and its Slack integration.",
+    "title": "Coin Bureau on X: \"\u26a0\ufe0fALERT",
+    "url": "https://x.com/coinbureau/status/2128204697626636675"
+   },
+   {
+    "date": "Nov 25, 2026",
+    "position": 2,
+    "publisher": "Neowin",
+    "site_name": "www.neowin.net",
+    "snippet": "Investigating - We are investigating reports of degraded performance for Actions and Webhooks. We will update the post if and when more details are available.",
+    "title": "Hundreds report GitHub outage as website is currently down [Update]",
+    "url": "https://www.neowin.net/news/hundreds-report-github-outage-as-website-is-currently-down/"
+   },
+   {
+    "date": "2026-12-08T23:22:44Z",
+    "position": 3,
+    "publisher": "statusfield.com",
+    "site_name": "statusfield.com",
+    "snippet": "GitHub Webhooks API experienced elevated latency and timeouts. During this time, about 1.23% of Webhooks API requests were slower than normal or timed out, peaking at about 3.63% of requests for a",
+    "title": "GitHub Incident History",
+    "url": "https://statusfield.com/services/github/incidents"
+   },
+   {
+    "position": 4,
+    "publisher": "Instagram",
+    "site_name": "www.instagram.com",
+    "snippet": "\u26a0\ufe0f @github Actions, webhooks, pull requests and other developer services were affected, delaying critical workflows. \u2713 Services have since recovered, but the ...",
+    "title": "\ud83d\udea8\ud83c\udf0d GLOBAL TECH ALERT: GITHUB OUTAGE DISRUPTS ...",
+    "url": "https://www.instagram.com/p/DgfXXxztX98/"
+   },
+   {
+    "date": "2026-12-10T17:27:45Z",
+    "position": 5,
+    "publisher": "microsoftradar.com",
+    "site_name": "microsoftradar.com",
+    "snippet": "| 2 Dec 2026, 19:08 UTC |\n\n| 2 Dec | Major outage \u00b7 4 h 25 min [Incident with Webhooks and Actions](https://microsoftradar.com/incidents/github-121bhnw0ptrb-incident-with-webhooks-and-actions/) |",
+    "title": "Is GitHub webhooks down? Live status \u2013 MicrosoftRadar",
+    "url": "https://microsoftradar.com/status/github-webhooks"
+   },
+   {
+    "date": "2026-12-16T01:36:42Z",
+    "position": 6,
+    "publisher": "uptizm.com",
+    "site_name": "uptizm.com",
+    "snippet": "that started at 17:22 UTC and ended at 18:14 UTC after lasting 51 minutes has been resolved, with users reporting problems including unresponsive servers and error messages. Public outage reports",
+    "title": "Is GitHub down?",
+    "url": "https://uptizm.com/status/github"
+   },
+   {
+    "date": "2026-11-17T13:55:28Z",
+    "position": 7,
+    "publisher": "statusgator.com",
+    "site_name": "statusgator.com",
+    "snippet": "### GitHub Webhooks is up\n### GitHub Webhooks outage reports\n11 outage reports in the last 24 hours\n\nis currently **up** . For the most recent updates, check the 'Recent Outages and Issues'",
+    "title": "GitHub Webhooks Status. Check if GitHub Webhooks is down or having an outage. | StatusGator",
+    "url": "http://statusgator.com/services/github/webhooks"
+   },
+   {
+    "date": "Nov 17, 2026",
+    "position": 8,
+    "publisher": "docs.github.com",
+    "site_name": "docs.github.com",
+    "snippet": "Use webhooks and GitHub Actions workflows to respond when the status of an issue changes. To get the latest status of an issue, fetch the issue with the REST ...",
+    "title": "Issue status webhooks and workflows",
+    "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "position": 9,
+    "publisher": "Nacionale",
+    "site_name": "www.nacionale.com",
+    "snippet": "GitHub says Actions is in a partial outage and webhooks are running slow since 11:26 a.m. ET on December 2. Git, pull requests and the API are working. By ...",
+    "title": "Is GitHub down? Actions has a partial outage and webhooks are delayed",
+    "url": "https://www.nacionale.com/en/articles/is-github-down-actions-webhooks-outage-december-2"
+   },
+   {
+    "date": "2026-12-11T04:16:40Z",
+    "position": 10,
+    "publisher": "alertmybusiness.com",
+    "site_name": "alertmybusiness.com",
+    "snippet": "# Is GitHub Webhooks down right now?\nGitHub reports Webhooks as working normally, since 3 Dec 2026, 6:08 am (9 days). 1 outage recorded in the last 90 days, each with its own page below.\n\n-",
+    "title": "Is GitHub Webhooks down right now?",
+    "url": "https://alertmybusiness.com/app/status/github/webhooks"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "task": "T6",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T08:07:12+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 2208,
+ "response": {
+  "query": "is gpt-5 still available in the OpenAI API",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.facebook.com/rene.turcios.5811/videos/openai-is-shutting-down-gpt-5-on-its-api-today-and-any-app-still-calling-it-brea/1675651297438611",
+    "title": "Rene Turcios on Facebook: \"OpenAI is shutting down GPT-5 on its API today, and any app still calling it breaks. Six models stop\u2026\"",
+    "content": "# Rene Turcios on Facebook: \"OpenAI is shutting down GPT-5 on its API today, and any app still calling it breaks. Six models stop\u2026\"\n\nOpenAI is shutting down GPT-5 on its API today, and any app still calling it breaks. [...] Six models stop accepting requests December 11: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, per OpenAI. This is the API shutdown, GPT-5 already left the ChatGPT model menu back in February. Custom GPTs also retire for most plans today, pages become inaccessible though past chats stay, per OpenAI and iTechopia.\nMy take: never hard code one model and pray. Keep your files and tools portable so a shutdown is a settings change, not a rebuild.\nAI generated video of me talking. [...] #OpenAI #GPT5 #AIAgents\n- Author: Rene Turcios\n- Posted: 2026-12-11T18:12:13+00:00\n- Reactions: 2\n- Comment count: 2\n- Hashtags: #openai, #gpt5, #AIAgents\n- Privacy: Public",
+    "score": 0.81479084,
+    "raw_content": null,
+    "published_date": "Fri, 11 Dec 2026 18:12:13 GMT",
+    "id": "fe90e1-00"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mckervey_on-december-11-openai-shuts-off-api-access-activity-7531451130736754689-Ntz1",
+    "title": "On December 11, OpenAI shuts off API access to GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro. | Nate McKervey",
+    "content": "On December 11, OpenAI shuts off API access to GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro. We're seeing a lot of MSPs and AI consultancies updating one by one for their customers. It reminds me of the days when IT admins used to log into servers to patch. You don't patch servers box by box. [...] It won't be the last time. OpenAI gave six months' notice on this one, which is fair, and the same deprecations page already lists GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini for January 14. Model retirements are becoming a regular maintenance window, the same way Patch Tuesday is. [...] Treat a model like a patch level: \u2192 one place to see which model each customer runs \u2192 try the new model on a ring of customers first, against their real tasks \u2192 roll it out to everyone else on a schedule A new model should be a setting, not a project. That's how Apexti's customers run models in Toolbelt. Do you have a different approach that works for you? I'd love to hear!",
+    "score": 0.7994423,
+    "raw_content": null,
+    "published_date": null,
+    "id": "cf4518-01"
+   },
+   {
+    "url": "https://thedefiant.io/frontier/ai/openai-shuts-down-gpt-5-and-o3-in-its-developer-api",
+    "title": "OpenAI Shuts Down GPT-5 and o3 in Its Developer API | Frontier",
+    "content": "# OpenAI Shuts Down GPT-5 and o3 in Its Developer API\nThe six-model cutoff follows a June notice. OpenAI\u2019s retirement schedule directs GPT-5 and o3 users to GPT-6.2 Sol.\n\nBy:\n\nAIThe Defiant\u2022OpenAI Shuts Down GPT-5 and o3 in Its Developer API\n\nThe six-model cutoff follows a June notice. OpenAI\u2019s retirement schedule directs GPT-5 and o3 users to GPT-6.2 Sol.\n\nLoading this article\u2026",
+    "score": 0.7483523,
+    "raw_content": null,
+    "published_date": "Fri, 11 Dec 2026 16:38:22 GMT",
+    "id": "b4e89a-02"
+   },
+   {
+    "url": "https://www.instagram.com/p/Dg2rs2CDkb1",
+    "title": "Apex Cloud Development on Instagram: \"6 OpenAI models are being shut off today. As of December 11, OpenAI is removing six model snapshots \u2026\"",
+    "content": "# Apex Cloud Development on Instagram: \"6 OpenAI models are being shut off today. As of December 11, OpenAI is removing six model snapshots \u2026\"\n\n6 OpenAI models are being shut off today.\n\nAs of December 11, OpenAI is removing six model snapshots from its API, and GPT-5 and o3 are among them. If your app, chatbot or workflow still calls one of these models, it needs to move to a supported model to keep working.\n\nHere's a quick checklist: [...] #AINews #OpenAI #GPT5 #OpenAIAPI #AIUpdate #ArtificialIntelligence #GenerativeAI #AIForBusiness #APIMigration #SoftwareDevelopment #CloudSolutions #TechNews #Developers #AIIntegration #DigitalTransformation #ApexCloudDev\n\n[Image: Photo by Apex Cloud Development on December 12, 2026. May be a graphic of poster and text.] [...] \n- Author: @apex_cloud_ (Apex Cloud Development)\n- Posted: 2026-12-12T16:00:10+00:00\n- Type: feed\n- Hashtags: #ainews #openai #gpt5 #openaiapi #aiupdate #artificialintelligence #generativeai #aiforbusiness #apimigration #softwaredevelopment #cloudsolutions #technews #developers #aiintegration #digitaltransformation #apexclouddev\n- Likes: 0\n- Comments: 0",
+    "score": 0.72545415,
+    "raw_content": null,
+    "published_date": "Sat, 12 Dec 2026 16:00:10 GMT",
+    "id": "34a9cb-03"
+   },
+   {
+    "url": "https://community.openai.com/t/will-gpt-5-mini-api-continue-working-after-its-scheduled-shutdown-on-december-11-2026/1428224",
+    "title": "Will GPT-5 Mini API Continue Working After Its Scheduled Shutdown on December 11, 2026? - Deprecations - OpenAI Developer Community",
+    "content": "model in our production application.&lt;/p&gt; &lt;p&gt;According to the official OpenAI deprecation documentation, GPT-5 Mini is scheduled for shutdown on December 11, 2026.&lt;/p&gt; &lt;p&gt;We would appreciate clarification on the following questions:&lt;/p&gt; &lt;ol&gt; &lt;li&gt; &lt;p&gt;&lt;strong&gt;API Availability:&lt;/strong&gt; Will GPT-5 Mini completely stop accepting API requests on December 11, 2026, or is there any possibility that existing integrations will continue working [...] temporarily after this date?&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;&lt;strong&gt;Existing Production Users:&lt;/strong&gt; Will the shutdown affect all existing production users immediately, or is there any grace period for applications already using the model?&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;&lt;strong&gt;Shutdown Timing:&lt;/strong&gt; At what exact time and timezone on December 11, 2026, will API access be discontinued?&lt;/p&gt; &lt;/li&gt; &lt;li&gt; [...] raw-link raw-topic-link'&gt;Clarification needed: Is only gpt-5-mini-2025-08-07 deprecated, or the entire gpt-5-mini family?&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/api/deprecations/32' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #3AB54A'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Deprecations&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div",
+    "score": 0.6278371,
+    "raw_content": null,
+    "published_date": "Wed, 09 Dec 2026 14:21:10 GMT",
+    "id": "ecf040-04"
+   },
+   {
+    "url": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537",
+    "title": "GPT-Live-1.1 has arrived in the API - Announcements - OpenAI Developer Community",
+    "content": "itemtype=' &lt;meta itemprop='position' content='4'&gt; &lt;span class=\"link-top-line\"&gt; &lt;a itemprop='url' href=' class='title raw-link raw-topic-link'&gt;Announcing GPT-5.1 in the API&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/api/7' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #f4ac36'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;API&lt;/span&gt; [...] &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;api&lt;/a&gt; ,&nbsp; &lt;a href=' class='discourse-tag'&gt;gpt-5&lt;/a&gt; &lt;/div&gt; &lt;/div&gt; &lt;/td&gt; &lt;td class=\"replies\"&gt; &lt;span class='posts' title='posts'&gt;7&lt;/span&gt; &lt;/td&gt; &lt;td class=\"views\"&gt; &lt;span class='views' title='views'&gt;1846&lt;/span&gt; &lt;/td&gt; &lt;td&gt; November 18, 2025 &lt;/td&gt; &lt;/tr&gt; &lt;tr class=\"topic-list-item\" [...] #92278F'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Feedback&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;gpt-4&lt;/a&gt; ,&nbsp; &lt;a href=' class='discourse-tag'&gt;api&lt;/a&gt; ,&nbsp; &lt;a href=' class='discourse-tag'&gt;realtime&lt;/a&gt; &lt;/div&gt; &lt;/div&gt; &lt;/td&gt; &lt;td class=\"replies\"&gt; &lt;span class='posts' title='posts'&gt;1&lt;/span&gt;",
+    "score": 0.55552566,
+    "raw_content": null,
+    "published_date": "Fri, 20 Nov 2026 04:12:19 GMT",
+    "id": "87a58e-05"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning",
+    "title": "Azure OpenAI reasoning models - GPT-6 Astra and GPT-5 - Microsoft Foundry | Microsoft Learn",
+    "content": "# Python lark\n## Responses API\n`{ \"model\": \"gpt-5-2025-08-07\", \"input\": \"please calculate the area of a circle with radius equal to the number of 'r's in strawberry\", \"tools\": [ { \"type\": \"custom\", \"name\": \"lark_tool\", \"format\": { \"type\": \"grammar\", \"syntax\": \"lark\", \"definition\": \"start: QUESTION NEWLINE ANSWER\\nQUESTION: /[^\\\\n?]{1,200}\\\\?/\\nNEWLINE: /\\\\n/\\nANSWER: /[^\\\\n!]{1,200}!/\" } } ], \"tool_choice\": \"required\" }`\n\nMicrosoft Entra ID:\n\n`from openai import OpenAI from azure.identity import [...] \n# API and feature support\n| Feature | gpt-6-astra, 2026-09-03 | gpt-6-sol, 2026-09-22 | gpt-6-luna, 2026-09-22 | gpt-6.1-sol, 2026-09-29 | gpt-6.1-terra, 2026-10-26 | gpt-6.2-astra, 2026-11-17 | gpt-6.2-sol, 2026-11-17 |\n|---|---|---|---|---|---|---|---|\n| Chat Completions API | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 |\n| Responses API | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 |\n| Streaming | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 | \u2705 |\n| Functions/tools | \u27052 | \u27051 | \u27051 | \u27052 | \u27051 | \u27052 | \u27052 | [...] \n1 On the Chat Completions API, these models support function tools only when `reasoning_effort` is `none`. To use function tools with reasoning, use the Responses API. See Tool calling with reasoning models.  \n2 These models support function tools only on the Responses API. On the Chat Completions API, requests that include function tools fail. See Tool calling with reasoning models.\n\nNote",
+    "score": 0.385259,
+    "raw_content": null,
+    "published_date": "Fri, 20 Nov 2026 00:00:00 GMT",
+    "id": "e29545-06"
+   },
+   {
+    "url": "https://community.openai.com/t/users-seek-stable-access-to-the-original-gpt-6-chat-latest-experience/1421629",
+    "title": "Users seek stable access to the original GPT-6 chat-latest experience - Feature requests - OpenAI Developer Community",
+    "content": "GPT-6.2 is not an adequate replacement for everyone.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Why is almost nobody talking about this?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;I see plenty of conversations about GPT-5.6, GPT-6 Sol, and GPT-6.2.&lt;/p&gt; &lt;p&gt;But very few people seem to recognize GPT-6 Chat as a distinct experience worth preserving.&lt;/p&gt; &lt;p&gt;I am worried that the original conversational model will disappear without most people even realizing what they have lost.&lt;/p&gt; [...] use the chat-latest models available via the API in the same way you would use a checkpointed model in production applications.&lt;/p&gt; &lt;p&gt;Unfortunately this has never been possible, and the public guidance has always been to avoid using these models for production use cases.&lt;/p&gt; &lt;p&gt;The chat models are regularly updated, for example, with the rollout of the interactive UI. [...] underlying model snapshot will be regularly updated.\u00bb&lt;/p&gt; &lt;p&gt;This is expected behavior, and the general guidance remains to use a checkpointed model for production until it is retired.&lt;br&gt; The models used for ChatGPT instant are readily available and it\u2019s a little feature to offer them via API as well.&lt;/p&gt; &lt;/div&gt; &lt;meta itemprop='upvoteCount' content='0'&gt;&lt;meta itemprop='url' content=' &lt;/div&gt; &lt;div id='post\\_3' itemprop=\"suggestedAnswer\"",
+    "score": 0.19590157,
+    "raw_content": null,
+    "published_date": "Fri, 27 Nov 2026 09:59:30 GMT",
+    "id": "f48fc6-07"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT\u20116.3 Astra",
+    "content": "# GPT-6.3 Astra\n## Expanding what you can build with AI.\nMedium effort\n\nWe\u2019re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we\u2019re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. [...] \n## Pricing and availability\nGPT\u20116.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as `gpt-6.3-astra`. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens). [...] \n## Author\n*   ChatGPT(opens in a new window)\n*   ChatGPT Business(opens in a new window)\n*   ChatGPT Enterprise(opens in a new window)\n*   ChatGPT for Education(opens in a new window)\n*   Codex\n*   Dots(opens in a new window)\n*   Release Notes\nAPI Platform\n*   Overview\n*   API Log In(opens in a new window)\n*   Docs(opens in a new window)\nBusiness\n*   Overview\n*   Solutions\n*   Resources\n*   Plugins\n*   Customer Stories\n*   Partner Network\n*   Contact Sales\nDevelopers",
+    "score": 0.11357959,
+    "raw_content": null,
+    "published_date": "Sat, 12 Dec 2026 03:00:00 GMT",
+    "id": "7981f8-08"
+   },
+   {
+    "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+    "title": "OpenAI",
+    "content": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai \u00b7 12,235,245 followers [...] \n## Company details\n- Industry codes: SIC 7372, NAICS 513\n- Company type: Partnership\n- Business model: B2B, B2C \u00b7 SaaS\n- Social profiles:      \n- Logo: \n## Products and services\n- Business areas: Artificial Intelligence Research, Generative AI Models, AI Deployment and Enterprise Solutions, AI API Platform\n- Products: Generative AI Chat Interface, Enterprise AI Platform, AI API Access, Developer Tools and SDKs, AI Plugins and Extensions, Educational AI Tools [...] \n- Categories: technology/research, openai consulting services provider, openai consulting services, artificial intelligence and machine learning, technology, application-software, artificial-intelligence, platform, artificial general intelligence, development, human-level problems, research",
+    "score": 0.019870713,
+    "raw_content": null,
+    "id": "513ff5-09"
+   }
+  ],
+  "response_time": 1.84,
+  "request_id": "9fe69da5-dc21-4e60-b0c7-19dba957c48a"
+ }
+}

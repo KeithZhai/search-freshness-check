@@ -1,0 +1,100 @@
+{
+ "task": "T1",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:19+00:00",
+ "query": "latest Node.js security release fixed versions",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 199,
+ "response": {
+  "query": "latest Node.js security release fixed versions",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://yo@dev.to/devopsdaily/nodejs-november-2026-security-release-how-we-tracked-and-patched-it-of",
+    "title": "Node.js November 2026 Security Release: How We Tracked and Patched It - DEV Community",
+    "score": 0.8017807,
+    "content": "# Node.js November 2026 Security Release: How We Tracked and Patched It\n## TL;DR\n- Fixed versions: Node.js 22.23.5 , 24.22.3 and 26.13.1. `https://nodejs.org/dist/index.json` marks all three as security releases.\n- What was fixed: 16 CVEs: 7 high, 6 medium, 3 low. All seven high-severity ones are in HTTP/2 and TLS handling: remote crashes, server memory sent to the peer, and a client-certificate bypass. llhttp, undici, sqlite and brotli were updated too. [...] \n## The announcement and the release\nYou can confirm the fixed versions yourself:\n```\ncurl -s https://nodejs.org/dist/index.json | python3 -c '\nimport sys, json\nfor r in json.load(sys.stdin):\n    if r[\"version\"] in (\"v26.13.1\", \"v24.22.3\", \"v22.23.5\"):\n        print(r[\"version\"], r[\"date\"], \"security:\", r[\"security\"])'\n\nv26.13.1 2026-11-10 security: True\nv24.22.3 2026-11-10 security: True\nv22.23.5 2026-11-11 security: True\n\n```",
+    "raw_content": null,
+    "id": "ce2e12-00"
+   },
+   {
+    "url": "https://www.konfirmity.com/advisories/nodejs-october-2026-security-releases",
+    "title": "Node.js October 2026 Security Release Advisory | Konfirmity",
+    "score": 0.7921428,
+    "content": "# Node.js October 2026 Security Releases\n## Are you affected?\nServers, CLIs, build tools, serverless functions\n  \n  Update needed\n  \n  Upgrade to 22.23.5, 24.22.3 or 26.13.1 or later. These releases include the October and November security fixes.\n  \n  Fixed versions\n- You run Node.js 20 or older\nIncluding 21, 23 and 25\n  \n  Act now\n  \n  No fix is coming. Node.js 20 reached end of life on 30 April 2026. Plan a move to a supported Node.js 22, 24 or 26 release.\n  \n  Details\n- Your services are not reachable from the internet [...] \n## Fixed versions\n| Fixed Node.js version for each release line |  |  |\n|---|---|---|\n| Release line | Status | Fixed in |\n| Node.js 26 (Lithium) | Active LTS since 28 October 2026 | 26.12.1 |\n| Node.js 24 (Krypton) | LTS, in maintenance since 20 October 2026 | 24.22.1 |\n| Node.js 22 (Jod) | Maintenance LTS until 30 April 2027 | 22.23.4 |\n| Node.js 25, 23 and 21 | End of life | No fix |\n| Node.js 20 (Iron) and older | End of life since 30 April 2026 | No fix | [...] \nUse 22.23.5, 24.22.3 or 26.13.1 or later for the October fixes and the additional HTTP/2, HTTPS and TLS security fixes.Node.js November security release.\n\n### End-of-life lines\n\nThe Node.js security post states thatend-of-life versions are always affected when a security release occurs. Node.js 20 reached end of life on 30 April 2026 and Node.js 25 on 1 June 2026. The Node.js project recommends that production applications use only Active LTS or Maintenance LTS releases.",
+    "raw_content": null,
+    "id": "d9d3ea-01"
+   },
+   {
+    "url": "https://www.osbbd.com/news/nodejs-security-release-november-2026",
+    "title": "Node.js Security Release Nov 2026: 16 CVEs, Fixed Versions",
+    "score": 0.78596646,
+    "content": "# Node.js Security Release: 16 Fixes in 22.23.5, 24.22.3 and 26.13.1\n1. What was fixed, and which lines it touches\n2. What needs a condition to be exploitable\n3. Which versions are covered\nNode.js published security releases on November 11, 2026 that fix 16 vulnerabilities: 7 rated high, 6 medium and 3 low. The patched versions are 22.23.5, 24.22.3 and 26.13.1. Every supported line is affected, and most of the high-severity bugs sit in the HTTP/2 and TLS code that servers use by default. Details are in the project\u2019s security release announcement. [...] Check your version with `node --version`. If it is below the patched number for your line, upgrade. The release also updates three bundled dependencies: llhttp (22.x, 24.x, 26.x), undici (24.x, 26.x) and SQLite (22.x, 24.x). [...] \n## What needs a condition to be exploitable\nTLS resumption and certificate checking are covered in our guides to TLS session resumption and OCSP and CRL.\n\n## Which versions are covered\n\nThe release patches only 22.x, 24.x and 26.x. Node.js 27 is still at alpha. For older versions, see the support dates on our Node.js 20, Node.js 22, Node.js 24 and Node.js 26 lifecycle pages, and our end-of-life software guide for what unsupported software means.\n\n## Questions\n\nWhich Node.js version fixes these vulnerabilities?",
+    "raw_content": null,
+    "id": "bf5d77-02"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/es/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.7823301,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1. The final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version y process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "7318c3-03"
+   },
+   {
+    "url": "https://www.gitwatchman.com/blog/nodejs-security-release-check",
+    "title": "Node.js Security Releases: Check If Your Version Is Patched | GitWatchman",
+    "score": 0.7823301,
+    "content": "# Node.js Security Releases: Check If Your Version Is Patched\n## 1. What the October 21 Node.js Security Release Fixed\nFixed versions: 22.23.4, 24.22.1 and 26.12.1. The announcement lists 22.x, 24.x and 26.x as affected by CVE-2026-111497: upgrade to at least the fixed version of your line. The 20.x line is end-of-life and has no fix. [...] Where each line stands, from the Node.js release schedule:\n| Line | Status on October 25, 2026 | Fixed in |\n|---|---|---|\n| 26.x | Current, scheduled to become LTS on October 28, 2026 | 26.12.1 |\n| 24.x | Maintenance LTS since October 20, 2026 | 24.22.1 |\n| 22.x | Maintenance LTS until April 30, 2027 | 22.23.4 |\n| 20.x | End-of-life since April 30, 2026 | No fix |",
+    "raw_content": null,
+    "id": "7819b6-04"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/fr/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.7818308,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1. Les final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version et process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "42a079-05"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/tr/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.78133065,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1. Bu final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version ve process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "9ad128-06"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/pt/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.7799929,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1. O final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version e process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "f6498e-07"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/hi/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.7799929,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1. \u0926 final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version \u0914\u0930 process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "4cbd94-08"
+   },
+   {
+    "url": "https://www.penligent.ai/hackinglabs/ja/node-js-november-2026-security-release",
+    "title": "Node.js November 2026 Security Release: Fixed Versions",
+    "score": 0.7799929,
+    "content": "Updated November 12, 2026: the November 11 Node.js security releases are available as 22.23.5, 24.22.3 and 26.13.1.\u305d\u306e final Node.js security announcement lists 16 patched issues, with High as the highest severity, plus dependency updates. Replace release-day preparation tickets with branch-specific deployment and active-process evidence. [...] \n# Prioritize by the affected feature and the application path\nNode.js November 2026 corrected releases are 22.23.5, 24.22.3 and 26.13.1, with active-runtime and offline-instance verification.\n\n## Prove which runtime handles work\n\nCapture the executable path, runtime version, deployment revision and instance identity from trusted startup or restricted process diagnostics. Node.js documents process.version \u305d\u3057\u3066 process.execPath. Running node -v in a fresh shell identifies that new process, which may differ from a long-lived worker.",
+    "raw_content": null,
+    "id": "9edb50-09"
+   }
+  ],
+  "response_time": 0.01,
+  "request_id": "ff73ee8b-cefe-4263-84c4-1c948f57c51a"
+ }
+}

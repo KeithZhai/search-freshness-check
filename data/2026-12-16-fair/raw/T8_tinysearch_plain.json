@@ -1,0 +1,87 @@
+{
+ "task": "T8",
+ "vendor": "tinysearch",
+ "variant": "plain",
+ "utc": "2026-12-16T08:07:35+00:00",
+ "query": "FastAPI release notes latest version",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 900,
+ "response": {
+  "query": "FastAPI release notes latest version",
+  "results": [
+   {
+    "position": 1,
+    "site_name": "fastapi.tiangolo.com",
+    "snippet": "0.70.0 (2021-10-07)\u00b6 This release just upgrades Starlette to the latest version, 0.16.0 , which includes several bug fixes and some small breaking changes.",
+    "title": "Release Notes - FastAPI - Tiangolo.com",
+    "url": "https://fastapi.tiangolo.com/release-notes/"
+   },
+   {
+    "position": 2,
+    "site_name": "github.com",
+    "snippet": "released this 5 hours ago. FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version.",
+    "title": "Releases \u00b7 fastapi/fastapi",
+    "url": "https://github.com/fastapi/fastapi/releases"
+   },
+   {
+    "position": 3,
+    "site_name": "fastapi-utils.davidmontague.xyz",
+    "snippet": "Latest changes 0.6.0. Change the lock of fastapi to enable more versions of it to be installed 0.4.4\u00b6",
+    "title": "Release Notes - FastAPI Utilities",
+    "url": "https://fastapi-utils.davidmontague.xyz/release-notes/"
+   },
+   {
+    "position": 4,
+    "site_name": "pypi.org",
+    "snippet": "Released: Dec 14, 2026 Latest release 1 maintainer PyPI data Data sourced directly from PyPI's database. Release files for fastapi 0.168.1",
+    "title": "fastapi",
+    "url": "https://pypi.org/project/fastapi/"
+   },
+   {
+    "position": 5,
+    "site_name": "github.com",
+    "snippet": "Run and manage FastAPI apps. Update latest-changes to 0.6.1. Include the version of fastapi-cloud-cli to the output of --version . FastAPI version 0.112.0 has ...",
+    "title": "fastapi-cli/release-notes.md at main",
+    "url": "https://github.com/fastapi/fastapi-cli/blob/main/release-notes.md"
+   },
+   {
+    "position": 6,
+    "site_name": "fastapi.xiniushu.com",
+    "snippet": "This release just upgrades Starlette to the latest version, 0.16.0 , which includes several bug fixes and some small breaking changes.",
+    "title": "Release Notes",
+    "url": "https://fastapi.xiniushu.com/hy/release-notes/"
+   },
+   {
+    "position": 7,
+    "site_name": "fastapi.tiangolo.com",
+    "snippet": "The first thing you should do is to \"pin\" the version of FastAPI you are using to the specific latest version that you know works correctly for your application ...",
+    "title": "About FastAPI versions",
+    "url": "https://fastapi.tiangolo.com/deployment/versions/"
+   },
+   {
+    "position": 8,
+    "site_name": "en.wikipedia.org",
+    "snippet": "FastAPI is a web framework for building HTTP-based service APIs in Python 3.8+. It was first released in 2018. Stable release 0.168.1 [2]",
+    "title": "FastAPI",
+    "url": "https://en.wikipedia.org/wiki/FastAPI"
+   },
+   {
+    "position": 9,
+    "site_name": "x.com",
+    "snippet": "FastAPI framework, high performance, easy to learn, fast to code, ready for production. Web APIs with Python type hints. By @tiangolo.",
+    "title": "FastAPI",
+    "url": "https://x.com/FastAPI"
+   },
+   {
+    "position": 10,
+    "site_name": "releasebot.io",
+    "snippet": "Browse a full list of updates made to FastAPI by Tiangolo. Follow to get all release notes by email, RSS, and more.",
+    "title": "FastAPI Updates by Tiangolo - December 2026",
+    "url": "https://releasebot.io/updates/tiangolo/fastapi"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

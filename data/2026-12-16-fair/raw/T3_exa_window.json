@@ -1,0 +1,122 @@
+{
+ "task": "T3",
+ "vendor": "exa",
+ "variant": "window",
+ "utc": "2026-12-16T08:06:46+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 959,
+ "response": {
+  "requestId": "7f1e8f36bcecbfdc865501d3c9fbfc31",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://githubplay.com/app/langchain-ai/langchain",
+    "title": "langchain Official Latest Download (source) - Releases Binary | GitHubPlay",
+    "url": "https://githubplay.com/app/langchain-ai/langchain",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "\u00a9 2026 GitHubPlay.com \u00b7 Curated open source software directory, trending projects & direct release downloads. Data powered by GitHub API. Not affiliated with GitHub, Inc.\n\n# langchain\n\nStars\u2b50 150.8K Downloads 11.2K 24h Trend\u2193 38.9% Platforms source Last Update 2026-12-16 License MIT\n\n...\n\nLangChain is a framework for building agents and LLM-powered applications. ... Written in Python, licensed under MIT, with 150,843 stars on GitHub.\n\n...\n\n## Download \u00b7 langchain==1.7.0\n\nlangchain==1.7.0 langchain-core==1.9.5 langchain-openai==1.8.10 langchain-openai==1.8.9 langchain-fireworks==1.8.1 langchain-anthropic==1.9.1 langchain-mistralai==1.2.1 langchain==1.6.0 langchain-core==1.9.4 langchain-core==1.9.3 langchain==1.5.3 langchain==1.5.3.dev2 langchain-openai==1.8.8 langchain-core==1.9.2 langchain==1.5.3.dev1\n\n#### Other\n\nlangchain-1.7.0.tar.gz Other \u00b7 Universal \u00b7 739 KB sha256: 3bc542540004ad1af9390593f774e16601068eb6e82e1f36364a3b89ef5d74d4\n\n\u219314 Download\n\nlangchain-1.7.0-py3-none-any.whl Other \u00b7 Universal \u00b7 188 KB sha256: 5ba88989e2d3f06e25f82f71bbf9f62f1a7813a9363ff532416f21d23552c89e\n\n\u219312 Download\n\nSource-code-langchain==1.7.0.tar.gz source \u00b7 any \u00b7 -\n\nSource-code-langchain==1.7.0.zip source \u00b7 any \u00b7 -\n\n...\n\nWhere can I download the latest release of langchain?\n\nYou can download the latest official release (langchain==1.7.0) directly via GitHubPlay or GitHub Releases, supporting source."
+    ],
+    "image": "https://repository-images.githubusercontent.com/552661142/1655d21d-7b6c-4ee2-a08b-cd6d4bb756ec"
+   },
+   {
+    "id": "https://one-dot.kr/article/github-3b0c3e0788a6ec07ab22",
+    "title": "LangChain \ub77c\uc774\ube0c\ub7ec\ub9ac 1.7.0 \ubc84\uc804 \ucd9c\uc2dc \u2014 ONE DOT",
+    "url": "https://one-dot.kr/article/github-3b0c3e0788a6ec07ab22",
+    "publishedDate": "2026-12-15T21:07:23.000Z",
+    "author": "ONE DOT \ud3b8\uc9d1\uc2e4",
+    "highlights": [
+     "LangChain \ub77c\uc774\ube0c\ub7ec\ub9ac 1.7.0 \ubc84\uc804 \ucd9c\uc2dc \u2014 ONE DOT\n\n# LangChain \ub77c\uc774\ube0c\ub7ec\ub9ac 1.7.0 \ubc84\uc804 \ucd9c\uc2dc\n\nLangChain \ub9b4\ub9ac\uc2a4 \ub178\ud2b8\uc5d0 \ub530\ub974\uba74 1.7.0 \ubc84\uc804\uc774 \uacf5\uac1c\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc774\ubc88 \uc5c5\ub370\uc774\ud2b8\ub294 \uc131\ub2a5 \uac1c\uc120\uacfc \ubcf4\uc548\uc744 \uc704\ud55c \ubbf8\ub4e4\uc6e8\uc5b4 \uc218\uc815, \uadf8\ub9ac\uace0 \uc5d0\uc774\uc804\ud2b8 \uc774\ubca4\ud2b8 \uc2a4\ud2b8\ub9ac\ubc0d \ud6c4\ud06c\uc758 \uc9c0\uc6d0 \uc911\ub2e8 \uc548\ub0b4\ub97c \ud3ec\ud568\ud569\ub2c8\ub2e4.\n\n\uc6d0\ubb38 \ucd9c\ucc98 \u00b7 LangChain \u00b7 GitHub \u00b7 \uc6d0\ubb38 2026.12.15\n\n\ucd9c\ucc98\uc640 \ub0b4\uc6a9 \uad6c\ubd84\n\n\ube0c\ub9ac\ud551\uc740 \uc6d0\ubb38\uc5d0 \ub2f4\uae34 \uc18c\uc2dd\uacfc \uc8fc\uc7a5\uc744 \uc815\ub9ac\ud569\ub2c8\ub2e4. \ubc1c\ud45c\uc790\uc758 \uc131\ub2a5\u00b7\ud6a8\uacfc \uc8fc\uc7a5\uacfc \ub9ac\ubdf0\uc5b4\uc758 \ud3c9\uac00\ub294 \ub3c5\ub9bd\uc801\uc73c\ub85c \uac80\uc99d\ub41c \uc0ac\uc2e4\uc744 \ub73b\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uc6d0\ub2f7\uc758 \uc758\uacac\uacfc \ud65c\uc6a9 \uc81c\uc548\uc740 \ubcc4\ub3c4 \uad6c\uc5ed\uc5d0 \ud45c\uc2dc\ud569\ub2c8\ub2e4.\n\n...\n\n## \ud575\uc2ec \ube0c\ub9ac\ud551.\n\n1. PIIMiddleware \ucd9c\ub825\uac12\uc758 \uc2a4\ud2b8\ub9ac\ubc0d \ubc0f \uc800\uc7a5 \uc804 \ub9c8\uc2a4\ud0b9 \ucc98\ub9ac \uae30\ub2a5 \ubcf4\uc644\n2. \uc0dd\ub7b5\ub41c \ubbf8\ub4e4\uc6e8\uc5b4 \uc785\ub825\uac12 \uc2a4\ud06c\ub7ec\ube59 \uacfc\uc815\uc744 \uc0dd\ub7b5\ud558\uc5ec \uc131\ub2a5 \ucd5c\uc801\ud654\n3. \uc5d0\uc774\uc804\ud2b8 v3 \uc774\ubca4\ud2b8 \uc2a4\ud2b8\ub9ac\ubc0d \ud6c4\ud06c \uae30\ub2a5\uc5d0 \ub300\ud55c \uc9c0\uc6d0 \uc911\ub2e8(deprecate) \uacf5\uc9c0\n\n...\n\nLangChain \ub9b4\ub9ac\uc2a4 \ub178\ud2b8\uc5d0 \ub530\ub974\uba74, langchain \ub77c\uc774\ube0c\ub7ec\ub9ac 1.7.0 \ubc84\uc804\uc774 \uc5c5\ub370\uc774\ud2b8\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc774\ubc88 \uc5c5\ub370\uc774\ud2b8\ub294 \uc8fc\ub85c \ubbf8\ub4e4\uc6e8\uc5b4\uc640 \uad00\ub828\ub41c \ubcf4\uc548 \ubc0f \uc131\ub2a5 \ucd5c\uc801\ud654\uc5d0 \uc911\uc810\uc744 \ub450\uace0 \uc788\uc2b5\ub2c8\ub2e4.\n\n...\n\n## \ub354 \uae4a\uc740 \ub9e5\ub77d\uc740 \uc6d0\ubb38\uc5d0\uc11c.\n\nLangChain langchain==1.7.0\n\nLangChain \u00b7 GitHub \uc6d0\ubb38 \uc77d\uae30 \uc218\uc9d1\ub41c \uc6d0\ubb38 \ubc1c\ucdcc\u00b7\uac8c\uc2dc\ubb3c \ubcf8\ubb38\uc744 AI\ub85c \uc694\uc57d\ud588\uc2b5\ub2c8\ub2e4. \uc804\uccb4 \uae30\uc0ac\u00b7\uc601\uc0c1\uc758 \ub0b4\uc6a9\uc744 \ubaa8\ub450 \ud655\uc778\ud55c \uac83\uc740 \uc544\ub2c8\uba70, \uc694\uc57d\uc5d0 \uc624\ub958\uac00 \uc788\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc138\ubd80 \uc0ac\ud56d\uc740 \uc6d0\ubb38\uc744 \ud655\uc778\ud574 \uc8fc\uc138\uc694."
+    ],
+    "image": "https://one-dot.kr/news-assets/og-cover.png"
+   },
+   {
+    "id": "https://vibefix.work/en/explore/langchain-1-7-0-pii-redaction-before-streaming-december-2026",
+    "title": "LangChain 1.7.0 Moves the Redaction Gate Upstream: Streams and Checkpoints No Longer Write Raw PII First | VibeFix",
+    "url": "https://vibefix.work/en/explore/langchain-1-7-0-pii-redaction-before-streaming-december-2026",
+    "publishedDate": "2026-12-15T12:14:44.000Z",
+    "highlights": [
+     "News VibeFix editorial Dec 15, 2026\u00b7 Updated Dec 16, 2026\n\n# LangChain 1.7.0 Moves the Redaction Gate Upstream: Streams and Checkpoints No Longer Write Raw PII First\n\nLangChain released 1.7.0 on December 15, fixing an ordering flaw in PIIMiddleware: with output redaction enabled, raw personal data was streamed through all five stream modes and saved into checkpoints before the hooks redacted it afterwards. The fix moves redaction into the model and tool call wrappers so it happens before writing, at the cost of token streaming, while tool arguments, structured_response, tracing and two other paths still carry raw text.\n\nLangChain released langchain 1.7.0 on December 15. The GitHub release is timestamped December 15, 2026, 00:01 UTC, five days after 1.6.0, and the changelog is strikingly short \u2014 four entries in total: the release itself, a middleware performance tweak, a deprecation notice for the agent's v3 event streaming hooks, and one fix that makes PIIMiddleware redact output before it is streamed or persisted. Three of the four are housekeeping.\n\n...\n\nof ... . ... 2 ... 0 ... 0 ... internal ... in ... 8\n\n...\n\n## Sources\n\n- LangChain: langchain==1.7.0 release (Dec 15, 2026)\n- LangChain: PR #41580 redact PIIMiddleware output before it streams or persists\n- LangChain docs: Guardrails / PII detection"
+    ],
+    "image": "https://media.vibefix.work/content-media/a56f3ccd-38fe-490f-a5d3-6edb6bc228d5/2026/12/047ec25c-cb3c-4da5-a97c-fc85912dad09.webp"
+   },
+   {
+    "id": "https://en.ittrip.xyz/ai/langchain-pii-output",
+    "title": "How to redact email in LangChain streams and saved conversations | IT trip",
+    "url": "https://en.ittrip.xyz/ai/langchain-pii-output",
+    "publishedDate": "2026-12-15T20:24:10.000Z",
+    "highlights": [
+     "# How to redact email in LangChain streams and saved conversations\n\n 2026 12/16 \n\nA clean final answer cannot tell you what the browser received earlier. In Python LangChain 1.7.0, set `apply_to_output=True` on `PIIMiddleware` to redact matching email addresses before the agent writes the reply. Check the stream and intermediate checkpoints separately.\n\nConcept illustration of redacting contact details before delivery\n\n## Choose the right boundary\n\nThe December 15 release at 00:01 UTC changes when the middleware acts. Earlier, model or tool nodes could write the original message before a later hook replaced it. A client could already have displayed it.\n\nInput checking is on by default. Output and tool-result checks are off. Input checking runs before the model call. Check your own intake records independently. We will put a synthetic address only in the reply.\n\n## Compare two local runs\n\nUse a clean environment with external tracing and log forwarding off. The first run deliberately returns a fake address. No external model or API key is needed. Run the first line and the command for your platform.\n\n```\npython -m venv .venv\n# Windows PowerShell\n.\\.venv\\Scripts\\python.exe -m pip install \"langchain==1.7.0\"\n# macOS / Linux\n.venv/bin/python -m pip install \"langchain==1.7.0\"\n```\n\n...\n\n## Sources\n\n- langchain==1.7.0\n- GitHub release metadata\n- GitHub PR #41580"
+    ],
+    "image": "https://en.ittrip.xyz/wp-content/uploads/2026/12/2026-12-16-langchain-pii-output.jpg"
+   },
+   {
+    "id": "https://ai-trend.me/en/",
+    "title": "AI Trend Research",
+    "url": "https://ai-trend.me/en/",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "# December 16, 2026\n\nLast updated 12.16 16:00\n\n...\n\nLangChain 1.7.0 fixed PIIMiddleware so that it redacts personal\n\n...\n\n37. P3 LangChain 1.7.0 deprecates v3 event streaming hooks for agents and fixes PIIMiddleware output masking LangChain \u00b7 Original"
+    ],
+    "image": "https://ai-trend.me/static/og-default.jpg?v=7f870f70c2"
+   },
+   {
+    "id": "https://thaitrn.github.io/gitpulse/vi/repo/langchain-ai/langchain/",
+    "title": "langchain-ai/langchain \u2014 Python",
+    "url": "https://thaitrn.github.io/gitpulse/vi/repo/langchain-ai/langchain/",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "highlights": [
+     "langchain-ai/langchain \u2014 Python\n\n# langchain-ai/ langchain\n\nThe agent engineering platform.\n\n150,832 sao 25,309 fork Python MIT c\u1eadp nh\u1eadt 2026-12-15\n\n## \u0110\u00e0 t\u0103ng sao\n\nH\u00f4m nay+31 (+0.0%) Tu\u1ea7n n\u00e0y+241\n\n...\n\nD\u1eef li\u1ec7u kho l\u1ea5y t\u1eeb API GitHub. C\u1eadp nh\u1eadt 2026-12-16."
+    ]
+   },
+   {
+    "id": "https://codehalwell.github.io/AgentGuides/langgraph-guide/python/",
+    "title": "LangGraph (Python) | Agent Guides",
+    "url": "https://codehalwell.github.io/AgentGuides/langgraph-guide/python/",
+    "publishedDate": "2026-12-15T09:50:10.000Z",
+    "highlights": [
+     "## Revision history\n\nEarlier\n\n...\n\n| Date | Version | Changes |\n| --- | --- | --- |\n| 2026-10-25 | 1.2.17 | Checked against `langgraph` 1.2.17, `langgraph-sdk` 0.4.9, `langchain` 1.4.7 and `langchain-core` 1.7.0 (every block re-run with stub models)."
+    ]
+   },
+   {
+    "id": "https://aiproviderindex.com/news/langchain-prompt-cache-key-middleware-claude-gateway",
+    "title": "LangChain adds cache-key controls and enables Claude caching through LangSmith Gateway | AI Provider Index",
+    "url": "https://aiproviderindex.com/news/langchain-prompt-cache-key-middleware-claude-gateway",
+    "publishedDate": "2026-12-15T11:54:00.000Z",
+    "author": "Ronald",
+    "highlights": [
+     "Ronald \u00b7 15 Dec 2026\n\n# LangChain adds cache-key controls and enables Claude caching through LangSmith Gateway\n\nLangChain has released cache-key middleware for model requests, alongside a Deep Agents update that enables Claude prompt caching through LangSmith Gateway when the middleware is installed. Teams using model routing or fallback can now evaluate cache behaviour per attempt, rather than assuming an entire workflow follows one provider policy.\n\nPublished 15 Dec 2026 11:54 AEDT\n\nLangChain has released a prompt-caching middleware in its OpenAI integration and added Claude caching support in Deep Agents when it uses the LangSmith Gateway Responses route. The paired releases are langchain-openai 1.8.10 and Deep Agents 0.7.50. The middleware can choose a cache key based on the model attempt being made. In Deep Agents, the provided behaviour can opt eligible Claude requests into caching when the required provider package is installed."
+    ]
+   },
+   {
+    "id": "https://deepwiki.com/solvettle/agent-error-fixes/2.3-langchain-ecosystem-fixes",
+    "title": "LangChain Ecosystem Fixes | solvettle/agent-error-fixes | DeepWiki",
+    "url": "https://deepwiki.com/solvettle/agent-error-fixes/2.3-langchain-ecosystem-fixes",
+    "publishedDate": "2026-12-15T13:48:51.000Z",
+    "highlights": [
+     "This page documents troubleshooting and ... It covers runtime type errors during usage metadata parsing in Python (`langchain-anthropic`) and module resolution issues during initialization in JavaScript/TypeScript (`langchain` and `@langchain/core`)."
+    ],
+    "image": "https://deepwiki.com/solvettle/agent-error-fixes/og-image.png?page=2.3"
+   },
+   {
+    "id": "https://dev.to/shubhampalriwala/langchain-observability-from-agent-traces-to-useful-answers-2e6",
+    "title": "LangChain observability: from agent traces to useful answers - DEV Community",
+    "url": "https://dev.to/shubhampalriwala/langchain-observability-from-agent-traces-to-useful-answers-2e6",
+    "publishedDate": "2026-12-15T10:24:05.000Z",
+    "author": "Shubham Palriwala",
+    "highlights": [
+     "Shubham Palriwala\nPosted on Dec 15 \u2022 Originally published at agnost.ai\n# LangChain observability: from agent traces to useful answers\n\n...\n\nIt needs Python 3.10 or ... This guide was checked against `langchain` 1.5 and `langsmith` 0.14 in November 2026."
+    ]
+   }
+  ],
+  "searchTime": 707.1,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

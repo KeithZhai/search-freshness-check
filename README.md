@@ -1,0 +1,84 @@
+# search-freshness-check
+
+A small, reproducible check of whether web search APIs return the fresh answer to developer questions whose answer changed recently.
+
+**Scope: 8 tasks, Dec 16, 2026.** It is a spot check, not a benchmark, and the numbers should be quoted that way.
+
+**Disclosure:** this was written and run by people at TinyFish, which makes one of the APIs tested (TinySearch). The queries, truth set, raw responses and scoring script are all here so anyone can check or rerun it.
+
+## Result (Dec 16, 2026, 08:06 UTC)
+
+Each API was called twice per task, with 10 results: once with the query only (plain) and once with a date window. Each API also got the options its own docs recommend (see Method).
+
+| Fresh answer found | Exa | TinySearch | Tavily |
+|---|---|---|---|
+| **In the top 10, plain or date window** | **8 of 8** | **8 of 8** | **6 of 8** |
+| In the top 10, plain | 8 of 8 | 7 of 8 | 5 of 8 |
+| In the top 10, date window | 8 of 8 | 7 of 8 | 4 of 8 |
+| In the top 3, date window | 8 of 8 | 5 of 8 | 4 of 8 |
+| At #1, date window | 8 of 8 | 3 of 8 | 4 of 8 |
+| At #1, plain | 7 of 8 | 2 of 8 | 4 of 8 |
+| Median latency, plain / date window | 0.85 s / 0.98 s | 0.42 s / 1.43 s | 0.20 s / 0.20 s |
+
+The first row counts a task as found when either variant had the fresh answer in its top 10. TinySearch had 7 of 8 with each variant on its own, and the two misses were different tasks (GitHub webhooks without a window, FastAPI with one), so together it found all 8.
+
+- **Recall:** Exa and TinySearch found every fresh answer in their top 10. Tavily missed the two package releases (LangChain 1.7.0, about 32 hours old at run time, and FastAPI 0.168.1, about 38 hours old) with both variants.
+- **Ranking:** Exa ranked the fresh answer higher. With a date window it was first on all 8 tasks; TinySearch put it first on 3 and in the top 3 on 5, and Tavily first on 4.
+- **Latency:** Tavily was the fastest. Latency includes the client's network and varies run to run (see the first run below).
+
+Position of the first result that states the fresh answer ("-" means not in the top 10):
+
+| Task (fresh since) | Exa plain | Exa date window | TinySearch plain | TinySearch date window | Tavily plain | Tavily date window |
+|---|---|---|---|---|---|---|
+| T1 Node.js security release (Dec 9) | 1 | 1 | 3 | 1 | - | 1 |
+| T2 GitHub webhooks incident (Dec 13) | 1 | 1 | - | 5 | 2 | - |
+| T3 LangChain 1.7.0 (Dec 15) | 1 | 1 | 7 | 6 | - | - |
+| T4 vLLM 0.35.0 (Dec 8) | 1 | 1 | 3 | 1 | 1 | 1 |
+| T5 Gemini 4 Carbon price change (Dec 1) | 3 | 1 | 1 | 2 | 1 | 1 |
+| T6 GPT-5 API shutdown (Dec 11) | 1 | 1 | 2 | 2 | 1 | - |
+| T7 arXiv 2612.16984 (Dec 10) | 1 | 1 | 1 | 1 | 1 | 1 |
+| T8 FastAPI 0.168.1 (Dec 14) | 1 | 1 | 4 | - | - | - |
+
+Text-length check: the APIs return different amounts of text per result. Scoring on title, URL and only the first 300 characters of text (`--chars 300`) changes one column: Exa with a date window drops to 7 of 8 in the top 10 and 5 of 8 at #1. Everything else is unchanged.
+
+## First run (Dec 16, 07:41 to 07:44 UTC)
+
+An earlier run sent only the query and the date window, with no other options (`run.py --no-options`). Its data is in `data/2026-12-16-first/`. TinySearch and Tavily ran at 07:41; Exa ran at 07:44 because the first Exa key was invalid (those 16 calls returned 401 and are not included). The picture was the same: in the top 10 with either variant, Exa 8 of 8, TinySearch 8 of 8, Tavily 6 of 8; at #1 with a date window, Exa 8 of 8, TinySearch 5 of 8, Tavily 5 of 8. Median latency was 0.66 s / 0.74 s for Exa, 1.11 s / 1.94 s for TinySearch and 0.94 s / 0.83 s for Tavily.
+
+## Method
+
+- **Tasks** (`tasks.json`): 8 questions written and fixed on Dec 14, 2026, before any search was run. Each has one fresh answer confirmed from the publisher (release registries, status pages, vendor docs). Package versions are re-checked against PyPI at run time (`truth-pypi*.json`).
+- **Calls** (`run.py`): each task sent to each API twice, with 10 results:
+  - plain: the query and the options below
+  - date window: the same, plus TinySearch `recency_minutes`, Exa `startPublishedDate`, Tavily `start_date`. Tavily's filter takes whole days only. Windows: 1 day for T3 and T8, 14 days for T5, 7 days for the rest.
+- **Options**, fixed in `tasks.json` before the run, following each API's docs: TinySearch `purpose` (one sentence per task) and `domain_type=news` on the two news tasks (T2, T6); Exa `category=news` on T2 and T6, and highlights on every call; Tavily `topic=news` on T2 and T6. Nothing else was tuned.
+- **Timing**: all three APIs were called from one machine within seconds of each other for each task.
+- **Scoring** (`score.py`): a result counts when every pattern for its task appears in its title, URL or returned text. Matches were also checked by hand. The patterns exclude three false matches found that way: an older webhooks incident, `langchain-core` 1.7.0 from October, and a different GitHub incident.
+- **Calls used** in the 08:06 run: 16 per API, all HTTP 200. No reruns, and no results were left out.
+
+## Limits
+
+8 tasks is a small sample. One location, one time of day. The date filters differ in how fine-grained they are. Releases only hours old were not in this set: the newest answer was about 32 hours old. Results can change daily.
+
+## Rerun
+
+```bash
+export TINYFISH_API_KEY=... EXA_API_KEY=... TAVILY_API_KEY=...   # any subset
+python3 run.py data/my-run                 # with each API's recommended options
+python3 run.py data/my-run --no-options    # query and date window only
+python3 score.py data/my-run
+```
+
+To reproduce the tables above from the stored data: `python3 score.py data/2026-12-16-fair` and `python3 score.py data/2026-12-16-first`.
+For a meaningful rerun, replace the fresh answers in `tasks.json` with things that changed in the last few days. Standard library only, Python 3.9+.
+
+## Files
+
+- `tasks.json`: queries, purposes, date windows, fresh answers, sources, match patterns
+- `run.py`, `score.py`
+- `data/2026-12-16-fair/`: the 08:06 run (one JSON per call, PyPI truth)
+- `data/2026-12-16-first/`: the 07:41 run
+
+## License
+
+MIT

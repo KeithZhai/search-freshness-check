@@ -1,0 +1,100 @@
+{
+ "task": "T5",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:42:05+00:00",
+ "query": "Gemini 4 Carbon API price per million tokens",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 1554,
+ "response": {
+  "query": "Gemini 4 Carbon API price per million tokens",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://aiganak.com/llm-api-pricing/gemini-4-carbon",
+    "title": "Gemini 4 Carbon API pricing: $2 / $10 per 1M tokens (Nov 2026)",
+    "score": 0.85452086,
+    "content": "# Gemini 4 Carbon API pricing\nGemini 4 Carbon costs $2 per million input tokens and $10 per million output tokens at Google's standard list price, checked 23 November 2026. It rises to $4 and $20 on 1 December 2026. One typical support answer costs about $0.00940. [...] Gemini 4 Carbon (Google) costs $2 input, $0.1 cached input and $10 output per million tokens at standard list price, checked 23 November 2026. Batch: $1 input and $5 output. From 1 December 2026 the price rises to $4 input and $20 output. A typical support answer costs $0.00940. [...] \n## Gemini 4 Carbon pricing questions\n### How much does Gemini 4 Carbon cost per million tokens?\nGemini 4 Carbon costs $2 input, $0.1 cached input and $10 output per million tokens at Google's standard list price, checked 23 November 2026. Batch processing costs $1 input and $5 output per million tokens.\n\n### How much does one request cost on Gemini 4 Carbon?\n\nA support answer with 6,000 input tokens (4,000 of them cached) and a 500-token reply costs about $0.00940, or $9.40 per 1,000 answers, at standard list prices.",
+    "raw_content": null,
+    "id": "22a804-00"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/gemini-4-carbon-pricing-cost",
+    "title": "Gemini 4 Carbon Pricing: API Cost, Plans, and Real Task Economics | MindStudio",
+    "content": "# Gemini 4 Carbon Pricing: API Cost, Plans, and Real Task Economics\n## How much does Gemini 4 Carbon cost right now?\nGemini 4 Carbon\u2019s introductory API pricing is $2 per million input tokens and $10 per million output tokens. That undercuts Claude\u2019s comparable pricing by a wide margin at launch. But it\u2019s a limited-time rate. On December 1, Google doubles it to $4 per million input tokens and $20 per million output tokens, which lands it at the same token pricing as Claude Opus 5.5. The discount is real, but it\u2019s temporary, and anyone budgeting around Carbon\u2019s current rate needs to plan for that jump. [...] \n\n## TL;DR\n- Carbon\u2019s introductory pricing of $2/$10 per million tokens is roughly a quarter of what Claude Sonnet 5.2 costs at launch, but it doubles to $4/$20 on December 1.\n- After the price doubling, Carbon lands at the same per-token rate as Opus 5.5, erasing most of its headline cost advantage.\n- Carbon is a heavy token user, producing far more output tokens than rival models on the same benchmark, which eats into the savings from its lower per-token price. [...] \n## Frequently Asked Questions\n### What is Gemini 4 Carbon\u2019s current API price?\nThe introductory rate is $2 per million input tokens and $10 per million output tokens.\n\n### When does Gemini 4 Carbon\u2019s price increase?\n\nGoogle\u2019s pricing doubles to $4 per million input tokens and $20 per million output tokens starting December 1.",
+    "score": 0.8524448,
+    "raw_content": null,
+    "id": "c1dace-01"
+   },
+   {
+    "url": "https://pricepertoken.com/pricing-page/model/google-gemini-4-carbon",
+    "title": "Gemini 4 Carbon API Pricing 2026 - Costs, Performance & Providers",
+    "score": 0.8510886,
+    "content": "# Gemini 4 Carbon API Pricing 2026\nCompare pricing, benchmarks, and providers for Gemini 4 Carbon. Find the best value for your use case.\n\n## Overview\n\nGemini 4 Carbonwas released on November 10, 2026. Pricing starts at $4.00 per million input tokens and $20.00 per million output tokens. The model supports a context window of up to 1.0M tokens. API access is available through Google.\n\nGemini 4 Carbon is priced at $4.00 per million input tokens and $20.00 per million output tokens. [...] It has a context window of 1,048,576 tokens. It is available from 4 providers, with OpenRouter the cheapest at $4.00 per million input tokens (input prices range from $4.00 to $7.20). It runs at roughly 89 tokens per second with a 72.99s time to first token. On benchmarks, Gemini 4 Carbon scores Intelligence 60.0 (99th percentile). Over the past ~90 days its cheapest input price has risen 100%, from $3.60 to $7.20 per million tokens.",
+    "raw_content": null,
+    "id": "de20a1-02"
+   },
+   {
+    "url": "https://www.layer3labs.io/guides/gemini-4-carbon-pricing",
+    "title": "Gemini 4 Carbon Pricing: $2/$10 Launch Rate, Then $4/$20",
+    "score": 0.8480936,
+    "content": "# Gemini 4 Carbon Pricing\nGoogle's launch rate card for Gemini 4 Carbon and what a large workload costs at each rate.\n\nGemini 4 Carbon costs $2 per 1 million input tokens and $10 per 1 million output tokens through November 30, 2026. Cached input is 95 percent off, and the rates rise to $4 and $20 on December 1, 2026. [...] \n## Gemini 4 Carbon API Rates at Launch and After\nGemini 4 Carbon costs $2.00 per 1 million input tokens and $10.00 per 1 million output tokens during its launch period. Google announced these rates on October 28, 2026, matching the introductory rate of Gemini 4 Argon.\n\nCached prompt input receives a 95 percent discount during the introductory period. That discount brings the effective cost of cached prompt tokens down to $0.10 per 1 million tokens. [...] \n## Frequently Asked Questions\n- No, Gemini 4 Carbon is not free on the Gemini API. Google's pricing page marks it as not available on the Free tier and bills every token at $2 per 1 million input and $10 per 1 million output through November 30, 2026. Google is also rolling Carbon out to Google AI Ultra subscribers in Google Antigravity, the Gemini app and AI Mode in Search.",
+    "raw_content": null,
+    "id": "f8d88f-03"
+   },
+   {
+    "url": "https://omniakey.com/blog/gemini-4-carbon-release-date-price-api",
+    "title": "Gemini 4 Carbon: Release Date, Price and API Access \u00b7 OmniaKey",
+    "score": 0.844409,
+    "content": "# Gemini 4 Carbon: Release Date, Price and API Access\nGoogle's November 10, 2026 update makes Gemini 4 Carbon available on the paid Gemini API, at $2 input and $10 output per million tokens through November 30. [...] Yes. Gemini 4 Carbon (`gemini-4-carbon`) has been on the paid Gemini API since November 10, 2026, at $2 per million input tokens and $10 per million output tokens through November 30, then $4 and $20 from December 1. Google's November 10 announcement states that later rate, and the pricing page, checked November 29, 2026, lists both.\n\nShort answer [...] \n- Call it today: paid Gemini API since November 10, 2026, model ID `gemini-4-carbon`, no free tier.\n- $2 input / $10 output per million tokens through November 30, 2026; $4 / $20 from December 1, 2026; cached input $0.10, then $0.20.\n- Batch and Flex cost half the Standard rate; Priority costs 1.8 times as much.\n- Newer Gemini 4 models: Hydrogen on November 12 (free tier, $1.50 / $7.50) and Neon on November 18 ($3 / $15).",
+    "raw_content": null,
+    "id": "1b44b2-04"
+   },
+   {
+    "url": "https://claudegpt.si/news/gemini-4-carbon-price",
+    "title": "Gemini 4 Carbon price: $2 per million input tokens for now | ClaudeGPT Si",
+    "score": 0.84389514,
+    "content": "# Key takeaways\n- Google's October 28 post lists Gemini 4 Carbon at $2 per million input tokens and $10 per million output tokens for an introductory period, then $4 and $20.\n- Google gives no end date for the introductory price, and the Gemini API pricing page had no Carbon entry on October 29.\n- Artificial Analysis puts Carbon at $7.76 per Intelligence Index task at standard prices, against $10.04 for Claude Opus 5.5 at max effort. [...] \nGemini 4 Carbon costs $2 per million input tokens and $10 per million output tokens during an introductory period, according to Google's announcement. After that the Gemini 4 Carbon price is $4 and $20. As of October 29, 2026, Google has not said when the introductory period ends, and most people cannot buy the model yet. [...] \n# What to watch next\nThe pricing page is the place to watch. When Carbon gets a model ID and a listing there, the end of the introductory period should be on it.\n\n## Frequently asked questions\n\n### How much does Gemini 4 Carbon cost?\n\nGoogle lists $2 per million input tokens and $10 per million output tokens as an introductory price, rising to $4 and $20. Cached input is 95% cheaper than the input price.",
+    "raw_content": null,
+    "id": "33c554-05"
+   },
+   {
+    "url": "https://www.requesty.ai/blog/gemini-4-carbon-vs-gemini-4-argon-vs-gemini-3-8-flash",
+    "title": "Gemini 4 Carbon vs Gemini 4 Argon vs Gemini 3.8 Flash | Requesty",
+    "score": 0.84221536,
+    "content": "# FAQ\n## How much does Gemini 4 Carbon cost through the API?+\nGoogle lists Gemini 4 Carbon at $2 per million input tokens and $10 per million output tokens through November 30, 2026. The price rises to $4 per million input tokens and $20 per million output tokens on December 1. Requesty adds a 5% fee on top of model costs. [...] \n## How does Gemini 4 Carbon compare with Gemini 3.8 Flash on price?+\nThrough November 2026, Gemini 4 Carbon costs $2 per million input tokens and $10 per million output tokens. Gemini 3.8 Flash costs $0.75 and $3.75 per million tokens respectively through December 2026.\n\n### What is the Gemini 4 Carbon model ID on Requesty?+\n\nThe Requesty model ID for Gemini 4 Carbon is vertex/gemini-4-carbon. The corresponding IDs for Argon and Flash are vertex/gemini-4-argon and vertex/gemini-3.8-flash.",
+    "raw_content": null,
+    "id": "0fcfa9-06"
+   },
+   {
+    "url": "https://www.llms.blog/posts/gemini-4-carbon-now-available-price-access",
+    "title": "Gemini 4 Carbon: Price, Access & Availability | LLMs Blog",
+    "score": 0.84117436,
+    "content": "Google has made Gemini 4 Carbon available to paying developers, enterprises, and Google AI Ultra subscribers through the Gemini API and various apps. The model offers frontier performance in cybersecurity and scientific reasoning, with an introductory price of $2 per million input tokens and $10 per million output tokens until November 30, 2026. [...] \n# Price: introductory rate until November 30\nGoogle says Carbon costs the same introductory price as Gemini 4 Argon: $2 per million input tokens and $10 per million output tokens. A footnote in the announcement says that after the introductory period ends on November 30, 2026, the price becomes $4 per million input tokens and $20 per million output tokens. The developer docs and Google's pricing page give the same two rates, with the higher rates starting December 1, 2026. Carbon is not available on the Gemini API free tier. [...] \n# Frequently asked questions\nAccess is available for developers via the paid Gemini API in Google AI Studio and Android Studio, enterprises through Gemini for business, everyday users who are Google AI Ultra subscribers, and scientists via an application program.\n\nWhat is the price of Gemini 4 Carbon?\n\nThe introductory rate is $2 per million input tokens and $10 per million output tokens. After November 30, 2026, these prices double to $4 per million input tokens and $20 per million output tokens.",
+    "raw_content": null,
+    "id": "e0f317-07"
+   },
+   {
+    "url": "https://help.apiyi.com/en/gemini-4-carbon-pricing-promo-cache-apiyi-en.html",
+    "title": "How Much Does Gemini 4 Carbon Cost? Promotions, Caching, and Listed Prices Explained at Once: 3-Tier Price Comparison - Apiyi.com Blog",
+    "score": 0.83960253,
+    "content": "Through 2026-11-30, Gemini 4 Carbon\u2019s official global price is $2 input, $0.10 cached read, and $10 output per 1M tokens. APIYI\u2019s gemini-4-carbon listing on 2026-11-11 matches that. On 2026-12-01, the official global price doubles to $4 input, $0.20 cached, $20 output, so a budget you built in November can\u2019t simply carry over to December.\n\nThis isn\u2019t a rumor. Google announced Carbon\u2019s availability to paid developers on its official blog on 2026-11-10. [...] \n# Gemini 4 Carbon Pricing: The Key Facts at a Glance\n| Item | Details |\n|---|---|\n| Official pricing (global, through 11-30) | Input $2 / cached $0.10 / output $10 per 1M tokens |\n| Official pricing (global, from 12-01) | Input $4 / cached $0.20 / output $20 per 1M tokens |\n| APIYI listed price (2026-11-11) | Input $2 / cache read $0.10 / output $10, now available | [...] \n# Frequently Asked Questions (FAQ)\n## Q1: How much does Gemini 4 Carbon cost per million tokens right now?\nThrough 2026-11-30, the official global pricing is $2 for input, $0.10 for cached reads, and $10 for output. Non-global pricing is 2.20 / 0.11 / 11. Starting 2026-12-01, global pricing becomes 4 / 0.20 / 20, and non-global becomes 4.40 / 0.22 / 22.",
+    "raw_content": null,
+    "id": "617e7e-08"
+   },
+   {
+    "url": "https://openrouter.ai/google/gemini-4-carbon",
+    "title": "Gemini 4 Carbon - API Pricing & Benchmarks | OpenRouter",
+    "content": "# Google: Gemini 4 Carbon\n## Frequently asked questions\nGemini 4 Carbon costs $4.00/M input tokens and $20.00/M output tokens, with separate rates for Cache Read at $0.20/M tokens, Cache Write at $0.375/M tokens, Image Input at $4.00/M tokens, Input Audio at $4.00/M tokens, Input Audio Cache at $0.20/M tokens, and Web Search at $14.00/1K calls.\n\nGemini 4 Carbon has a 1,048,576 token context window. It supports up to 1,048,576 completion tokens.",
+    "score": 0.83867973,
+    "raw_content": null,
+    "id": "7b359f-09"
+   }
+  ],
+  "response_time": 1.36,
+  "request_id": "aafab94f-d96a-44c1-82e5-a8bbe0d16b18"
+ }
+}

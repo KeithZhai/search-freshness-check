@@ -1,0 +1,130 @@
+{
+ "task": "T1",
+ "vendor": "exa",
+ "variant": "window",
+ "utc": "2026-12-16T07:44:31+00:00",
+ "query": "latest Node.js security release fixed versions",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 590,
+ "response": {
+  "requestId": "0ba53e4e36d81fe829b68307d3ceff3b",
+  "resolvedSearchType": "",
+  "results": [
+   {
+    "id": "https://patchstack.com/articles/nodejs-december-2026-security-release/",
+    "title": "Node.js December 2026 Security Release: 17 Vulnerabilities Fixed - Patchstack",
+    "url": "https://patchstack.com/articles/nodejs-december-2026-security-release/",
+    "publishedDate": "2026-12-09T11:15:45.000Z",
+    "author": "Dave Jong",
+    "highlights": [
+     "Published December 9, 2026\n\nDave Jong Security Research Lead at Patchstack\n\n...\n\nOn December 9, 2026, Node.js put out 22.24.0, 24.24.0 and 26.15.0, a security release for every supported line. It fixes 17 vulnerabilities, scored between 3.3 and 8.1 on CVSS. Updating is the fix for all of them.\n\nSeventeen sounds like a lot, but we went through each one and none of them affects a typical app running Node.js with default settings. Each needs a particular setup, usually Node.js serving HTTP/2 itself, a server that checks client certificates, or an attacker who can intercept your outbound traffic. Most apps won\u2019t match any of them. If yours matches one, update that service first.\n\n| Product | Node.js runtime |\n| --- | --- |\n| Issues fixed | 17 |\n| CVSS range | 3.3 to 8.1 |\n| Affected lines | 22.x, 24.x and 26.x, plus every end-of-life line |\n| Fixed versions | 22.24.0, 24.24.0, 26.15.0 |\n| Release date | December 9, 2026 |\n| Dependencies updated | llhttp, OpenSSL, undici, zstd |\n| Vendor advisory | Node.js December 2026 security releases |\n\n...\n\n## A few notes on versions\n\nIf you updated for the November release, you still need this one. Nine of these issues follow up on earlier fixes that missed a case, and six of those go back to November.\n\nTwo issues only affect part of a release line. CVE-2026-143946 only affects 26.8.0 through 26.14.0, because the fast `fs` read and write path it abuses arrived in 26.8.0. CVE-2026-143949 needs `net.Server` transfer to Workers, which arrived in 24.20.0 and 26.6.0, so older releases on those lines aren\u2019t affected.\n\nOne range differs from the advisory. Node.js lists CVE-2026-143936 for 24.x and 26.x only, but 22.24.0 ships the same fix, so we treat 22.x as affected too. And if you\u2019re still on 20.x or older, these fixes won\u2019t come to you. Node.js doesn\u2019t patch end-of-life lines and counts them as affected by every security release.\n\n## What to do now\n\nMove to 22.24.0, 24.24.0 or 26.15.0, depending on your line."
+    ],
+    "image": "https://wp.patchstack.com/wp-content/uploads/2026/01/patchstack_core2-1.png"
+   },
+   {
+    "id": "https://www.upwind.io/blog/node-js-december-2026-security-release-what-the-4-high-cves-mean-and-who-is-actually-exposed",
+    "title": "Node.js December 2026 Security Release: What the 4 High CVEs Mean and Who Is Actually Exposed - Upwind",
+    "url": "https://www.upwind.io/blog/node-js-december-2026-security-release-what-the-4-high-cves-mean-and-who-is-actually-exposed",
+    "publishedDate": "2026-12-09T14:33:07.000Z",
+    "author": "Yonatan Lewkowicz",
+    "highlights": [
+     "Updated: December 09, 2026 \n\n## Node.js December 2026 Security Release: What the 4 High CVEs Mean and Who Is Actually Exposed\n\nNode.js shipped security releases `22.24.0`, `24.24.0` and `26.15.0` on 9 December 2026, fixing 17 CVEs. What we found: much of this release returns to code that was already patched in October and November, and each of the four High CVEs needs a specific setup to matter.\n\n## TL;DR\n\nThe releases went out on 9 December, a week after the 2 December pre-announcement. The OpenJS CNA published CVE records with CVSS 3.0 scores the same day: four High (7.4 to 7.5), twelve Medium and one Low. We covered the release in our initial post on X. This post adds the pattern behind the fixes and who is actually exposed.\n\n- This is the third Node.js security release in seven weeks, and much of it fixes earlier fixes. Four of the 17 CVEs are officially incomplete fixes of earlier CVEs, including the High CVE-2026-143943. At least five more return to areas patched on 11 November.\n- CVE-2026-143941 is the first to patch. An unauthenticated client can crash an HTTP/2 server over TLS or cleartext, with default settings, if the server serves files through `respondWithFD()`.\n- The other three Highs depend on configuration. They need client certificates with `rejectUnauthorized: false` on a TLS 1.2 connection, a client connecting to an IPv6 literal, or a public key parsed from untrusted input.\n- No public PoC and no exploitation reported. The scores come from the OpenJS CNA.\n- Upgrading Node also updates the bundled undici. The releases bundle undici 8.14.1, 7.30.4 and 6.29.2, the versions that fixed the undici CVEs disclosed in early December. Applications that install undici from npm still need to update it separately.\n\nFixed versions: 22.24.0, 24.24.0 and 26.15.0. The 20.x and 25.x lines are end-of-life and get no fix.\n\n## What was fixed on December 9?\n\nSeventeen CVEs across HTTP/2, TLS, crypto, networking, and the Permission Model. The four High ones:\n\nCVE-2026-143941 (7.5), HTTP/2 use-after-free. If a client sends RST_STREAM while a file read started by `stream.respondWithFD()` is still pending, Node frees the file handle too early and the server crashes. The fix keeps the handle alive until the read finishes.\n\nCVE-2026-143942 (7.5), TLS 1.2 renegotiation. After a TLS 1.2 renegotiation, `socket.authorized` stays true even when the client has switched to an untrusted certificate. A server that checks that flag can be fooled into accepting an impersonated client. TLS 1.3 has no renegotiation and is not affected.\n\nCVE-2026-143943 (7.4), IPv6 identity check. `tls.checkServerIdentity()` did not treat bracketed IPv6 literals such as `[::1]` as IP addresses. A certificate with only a DNS name could pass for an IPv6 server.\n\nCVE-2026-143948 (7.5), crypto DoS. A PEM public key carrying Proc-Type and DEK-Info headers makes OpenSSL wait for a pass phrase on stdin or the terminal. That blocks the event loop in `createPublicKey()`, `verify()`, `publicEncrypt()` and related calls.\n\nThe twelve Medium CVEs cover HTTP/2 memory exhaustion, TLS session resumption and SNI trust bypasses, proxy credentials leaking in error messages, and a `net.Server` blockList lost when a server moves to a worker. The Low CVE is a Permission Model check on heap snapshot destinations. Not every Medium applies to every line: 26.15.0 carries all 17 fixes, while a few affect only 24.x and 26.x, or only 26.x."
+    ],
+    "image": "https://www.upwind.io/wp-content/uploads/2026/12/nodejs-dec-2026-hero-1600x960@2x-scaled.png"
+   },
+   {
+    "id": "https://cybersecuritynews.ca/news/nodejs-patches-17-flaws-supply-chain-attacks-hit-vite-dev-servers-and-wordpress-plugin-feeds",
+    "title": "Node.js December security release: 17 flaws fixed | CybersecurityNews.ca",
+    "url": "https://cybersecuritynews.ca/news/nodejs-patches-17-flaws-supply-chain-attacks-hit-vite-dev-servers-and-wordpress-plugin-feeds",
+    "publishedDate": "2026-12-15T22:52:00.000Z",
+    "author": "CSN Newsroom",
+    "highlights": [
+     "- Node.js 26.15.0, 24.24.0 and 22.24.0,\n\n...\n\nAffected\n: Node.js 26.x before 26.15.0 Node.js 24.x before 24.24.0 Node.js 22.x before 22.24.0 Node.js 20.x and 25.x (end of life, no fix)\nFixed in\n: Node.js 26.15.0, 24.24.0, 22.24.0 (Dec. 9, 2026)\n\n1."
+    ],
+    "image": "https://cybersecuritynews.ca/node/4236/title-card?v=117ec7154448"
+   },
+   {
+    "id": "https://cloudlinux.com/security/node-js-december-2026-security-releases",
+    "title": "Node.js December 2026 Security Releases - CloudLinux",
+    "url": "https://cloudlinux.com/security/node-js-december-2026-security-releases",
+    "publishedDate": "2026-12-09T18:02:35.000Z",
+    "highlights": [
+     "Published: December 9, 2026 \u00b7 14 min read Author: Nikolay Galov\n\nTL;DR \u2014 last updated 2026-12-09 17:50 UTC\n\nNode.js published security releases on December 9, 2026: v22.24.0, v24.24.0, and v26.15.0. They fix 17 vulnerabilities, mostly in TLS and HTTP/2, and Node.js rates four of them High. Eight complete earlier fixes that left part of a flaw open. Five of those earlier fixes shipped in November, so servers updated in November need this update too. No CVSS scores had been published at the time of writing.\n\n...\n\n## Which versions are affected?\n\nEvery `alt-nodejs` version that CloudLinux ships is affected, and so is `ea-nodejs22`.\n\n| Node.js version | Affected | How it\u2019s fixed |\n| --- | --- | --- |\n| 26.x, 24.x, 22.x Supported upstream | Yes | New Node.js releases: v26.15.0, v24.24.0, and v22.24.0 |\n| 20.x, 19.x, 18.x, 16.x, 14.x, 12.x, 10.x End-of-life | Yes | Our backports, on the same Node.js version |\n| 11.x, 9.x, 8.x, 6.x End-of-life, not maintained | Yes | No fix. Move applications to a supported version |\n| `ea-nodejs22` (cPanel, CloudLinux 8) | Yes | cPanel\u2019s update, which we rebuild |\n\nWhich of the 17 CVEs apply depends on the version. Upstream lists two of them for 24.x and 26.x only, and one for 26.x only. Our engineers checked each end-of-life version against all 17. These CVEs don\u2019t affect the versions listed:\n\n| Version | Not affected |\n| --- | --- |\n| 20.x | CVE-2026-143946, CVE-2026-143949, and CVE-2026-144275 |\n| 19.x, 18.x, 16.x, 14.x, 12.x | Those three, and CVE-2026-123873 |\n| 10.x | Those four, and CVE-2026-143937, CVE-2026-143938, and CVE-2026-143940 |\n\n...\n\n## What the December 2026 Node.js releases fix\n\nSeverity is as rated upstream. The Node.js advisory publishes no CVSS scores. The affected versions are upstream\u2019s, for the versions it still supports.\n\n| CVE | Issue | Severity | Affected versions |\n| --- | --- | --- | --- |\n| CVE-2026-143941 | HTTP/2 use-after-free when a client resets a stream while the server is sending a file with `respondWithFD()`, crashing the server | High | 26.x, 24.x, 22.x |\n| CVE-2026-143942 | A TLS client that renegotiates with a different, untrusted certificate stays marked as authorized | High | 26.x, 24.x, 22.x |\n| CVE-2026-143943 | Hosts given as bracketed IPv6 addresses skip IP address matching, so a certificate for a DNS name is accepted. Completes the fix for CVE-2026-106072 | High | 26.x, 24.x, 22.x |\n| CVE-2026-143948 | A PEM public key with encryption headers makes OpenSSL wait for a passphrase on the terminal, blocking the event loop | High | 26.x, 24.x, 22.x |"
+    ],
+    "image": "https://cloudlinux.com/wp-content/uploads/2026/12/nodejs-december-2026-featured.png"
+   },
+   {
+    "id": "https://shakewell.agency/blog/nodejs-security-releases-2026/",
+    "title": "Node.js Security Releases 2026: Every Fix and Version to Run",
+    "url": "https://shakewell.agency/blog/nodejs-security-releases-2026/",
+    "publishedDate": "2026-12-12T00:00:00.000Z",
+    "highlights": [
+     "# Node.js security releases in 2026: every fix and which version to run \n\n Shakewell \u00b7 12 December 2026 \n\nThe Node.js project published seven security releases in 2026, on 13 January, 24 March, 18 June, 29 July, 21 October, 11 November and 9 December. By our count from the project\u2019s own announcements they fixed 83 CVEs: 25 rated high, 41 medium and 17 low. This page lists each release with its date, CVE counts, affected lines and fixed versions, then shows how to check what you run. Everything comes from the sources at the end, checked on 12 December 2026.\n\n## The short version\n\n- Run Node.js 22.24.0, 24.24.0 or 26.15.0 or newer. Those are the versions from the 9 December release and they include every earlier 2026 fix.\n- Node.js 20 and 25 are end of life and have had no fixes since March. If `node -v` starts with 20 or 25, or anything older, treat it as exposed to everything published since.\n- Updating Node.js on a server does not update your container images or your Lambda functions. Check each one.\n- The Node.js project itself says that \u201cEnd-of-Life versions are always affected when a security release occurs.\u201d\n\n## Every 2026 Node.js security release\n\nDates are those on the Node.js announcement for each release. The tarballs on nodejs.org are sometimes stamped a day earlier, so a download page may show 20 October for a release announced on 21 October. Severity is the Node.js project\u2019s own rating. We counted severities from the CVE headings in each post. The January summary text lists only 1 medium issue, but the post\u2019s headings show 3 high, 4 medium and 1 low.\n\n| Date | CVEs | High / medium / low | Lines fixed | Fixed versions |\n| --- | --- | --- | --- | --- |\n| 13 January | 8 | 3 / 4 / 1 | 20, 22, 24, 25 | 20.20.0, 22.22.0, 24.13.0, 25.3.0 |\n| 24 March | 9 | 2 / 5 / 2 | 20, 22, 24, 25 | 20.20.2, 22.22.2, 24.14.1, 25.8.2 |\n| 18 June | 12 | 2 / 6 / 4 | 22, 24, 26 | 22.23.0, 24.17.0, 26.3.1 |\n| 29 July | 11 | 3 / 5 / 3 | 22, 24, 26 | 22.23.2, 24.18.1, 26.5.1 |\n| 21 October | 10 | 4 / 3 / 3 | 22, 24, 26 | 22.23.4, 24.22.1, 26.12.1 |\n| 11 November | 16 | 7 / 6 / 3 | 22, 24, 26 | 22.23.5, 24.22.3, 26.13.1 |\n| 9 December | 17 | 4 / 12 / 1 | 22, 24, 26 | 22.24.0, 24.24.0, 26.15.0 |\n\nA CVE does not always hit every line. The July release says CVE-2026-56846 affects the 24.x and 22.x lines, and the December post says CVE-2026-143936 affects only 26.x and 24.x. Treat the table as the safe version to run, and read the Node.js post for a specific CVE.\n\n...\n\n9 December. The newest. High: an HTTP/2 use-after-free when a `respondWithFD()` stream is reset (CVE-2026-143941), a TLS client that keeps `authorized` set to true after renegotiating to an untrusted certificate (CVE-2026-143942), an IPv6 literal slipping past IP SAN matching (CVE-2026-143943) and a PEM public key that makes OpenSSL prompt for a passphrase and block the event loop (CVE-2026-143948).\n\n...\n\n## End of life lines get no fixes\n\nNode.js 20 was end of life from 30 April 2026, and Node.js 25 from 1 June 2026, according to the release schedule. After that, neither line appears in a security release.\n\n...\n\nSources, all checked 12 December 2026: Node.js security announcements for January, March, June, July, October, November and December, the async_hooks mitigation post, the Node.js vulnerability blog, the Node.js release index, the Node.js 22 changelog, the Node.js release schedule, AWS Lambda runtimes, AWS Lambda runtime deprecation, AWS Lambda runtime updates and NVD for ... -2026-111497.\n\n...\n\n## Common questions\n\n What is the latest Node.js security release? + \n\nThe one announced on 9 December 2026, which fixed 17 CVEs (4 high, 12 medium, 1 low) in Node.js 22.24.0, 24.24.0 and 26.15.0. As at 12 December 2026 those are also the newest releases on nodejs.org for their lines, and we found no later security announcement on the Node.js vulnerability blog.\n\n Which Node.js version has every 2026 security fix? + \n\nNode.js 22.24.0, 24.24.0 or 26.15.0, or anything newer in the same line. Each one is a later release than the six security releases before it, so it carries those fixes too. Node.js 20 and 25 had their last security releases in March (20.20.2 and 25.8.2) and are now end of life."
+    ],
+    "image": "https://shakewell.agency/og/blog/nodejs-security-releases-2026.png"
+   },
+   {
+    "id": "https://cyberpress.org/node-js-high-severity-security-flaws/",
+    "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+    "url": "https://cyberpress.org/node-js-high-severity-security-flaws/",
+    "publishedDate": "2026-12-09T11:55:56.000Z",
+    "author": "Tamilselvan",
+    "highlights": [
+     "The Node.js Project released versions 22.24.0, 24.24.0, and 26.15.0 on December 9, 2026, patching four high-severity defects across all three release lines. \n\nThe fixes address an ... The advisory lists 17 CVEs in total: four high, 12 medium, and one low."
+    ],
+    "image": "https://cyberpress.org/wp-content/uploads/2026/12/nodejs-warns-of-high-severity-security-flaws-affecting-versions-22-24-and-26-6b193f261e8c5.webp"
+   },
+   {
+    "id": "https://daysec.org/nodejs-december-2026-security-http2-tls-updates/",
+    "title": "Node.js Security Releases Patch HTTP/2 Crashes and TLS Validation | DaySec",
+    "url": "https://daysec.org/nodejs-december-2026-security-http2-tls-updates/",
+    "publishedDate": "2026-12-10T14:11:36.000Z",
+    "author": "Ilias Georgopoulos",
+    "highlights": [
+     "The Node.js project published security updates 22.24.0, 24.24.0 and 26.15.0 on December 9. Two high-severity issues illustrate why the running runtime matters. CVE-2026-143941 can crash an HTTP/2 server using Node\u2019s file-descriptor response API. CVE-2026-1"
+    ],
+    "image": "https://daysec.org/wp-content/uploads/2026/12/nodejs-december-2026-security-http2-tls-updates.webp"
+   },
+   {
+    "id": "https://azeemhassni.com/blog/wire-node-december-2026-security-release/",
+    "title": "Node.js patches 17 bugs today, four of them rated High \u00b7 Azeem Hassni",
+    "url": "https://azeemhassni.com/blog/wire-node-december-2026-security-release/",
+    "publishedDate": "2026-12-09T10:15:27.000Z",
+    "highlights": [
+     "9 December 2026 Source: Node.js \n\nNode.js shipped its December 2026 security release on 9 December, patching 17 vulnerabilities across every currently supported line: 22.x, 24.x and 26.x, now at v22.24.0, v24.24.0 and v26.15.0.\n\nFour of the fixes are rated"
+    ],
+    "image": "https://azeemhassni.com/og/blog/wire-node-december-2026-security-release.png"
+   },
+   {
+    "id": "https://dev.to/indirectb/your-nodejs-lockfile-can-be-clean-while-the-runtime-underneath-it-needs-a-security-update-1cd5",
+    "title": "Your Node.js Lockfile Can Be Clean While the Runtime Underneath It Needs a Security Update - DEV Community",
+    "url": "https://dev.to/indirectb/your-nodejs-lockfile-can-be-clean-while-the-runtime-underneath-it-needs-a-security-update-1cd5",
+    "publishedDate": "2026-12-13T17:40:47.000Z",
+    "author": "Mohammad Taha Azizi Ahad",
+    "highlights": [
+     "The security release versions are:\n\n| Release line | December security release |\n| --- | --- |\n| Node.js 22 | 22.24.0 |\n| Node.js 24 | 24.24.0 |\n| Node.js 26 | 26.15.0 |\n\nUse the current patched release for your supported line, at least the version shown above. If you're on an end-of-life line, plan a move to a supported one; the advisory does not offer an equivalent fix for every older version."
+    ],
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft5avwt97ayntik9cfhsi.png"
+   },
+   {
+    "id": "https://developerscodex.com/nodejs-vulnerability-december-fixes/",
+    "title": "Node.js vulnerability fixes land: four high-severity bugs patched | Developers Codex",
+    "url": "https://developerscodex.com/nodejs-vulnerability-december-fixes/",
+    "publishedDate": "2026-12-09T16:20:29.000Z",
+    "author": "DC Team",
+    "highlights": [
+     "Node.js vulnerability fixes are out in 22.24.0, 24.24.0 and 26.15.0.\n\n...\n\nBy DC Team \u00b7 Dec 9, 2026 \u00b7 5 min read\n\nNode.js vulnerability fixes are available in 22.24.0, 24.24.0 and 26.15.0. The December 9 releases patch four high-severity bugs involving HTTP/2 file responses, client certificates, IPv6 certificate matching and public-key parsing. Start with the release for your existing major version: 22.24.0, 24.24.0 or 26.15.0.\n\n...\n\n## Node.js vulnerability fixes: choose your existing branch\n\nAll three release notes identify these four high-severity fixes. The table maps each CVE to the actual runtime builds, rather than an npm dependency version:\n\n| High-severity fix | Node 22 | Node 24 | Node 26 |\n| --- | --- | --- | --- |\n| CVE-2026-143941: HTTP/2 file-read lifetime | 22.24.0 | 24.24.0 | 26.15.0 |\n| CVE-2026-143942: certificate authorization after renegotiation | 22.24.0 | 24.24.0 | 26.15.0 |\n| CVE-2026-143943: bracketed IPv6 certificate matching | 22.24.0 | 24.24.0 | 26.15.0 |\n| CVE-2026-143948: public-key parsing prompts | 22.24.0 | 24.24.0 | 26.15.0 |\n\nSources: the official Node 22, Node 24 and Node 26 release notes. These are the December patch targets, not a claim that a later release can never need another security update.\n\nThe project's release announcement confirms that the builds are out."
+    ],
+    "image": "https://developerscodex.com/images/posts/nodejs-vulnerability-december-fixes-social.jpg"
+   }
+  ],
+  "searchTime": 451.7,
+  "costDollars": {
+   "total": 0.007,
+   "search": {
+    "neural": 0.007
+   }
+  }
+ }
+}

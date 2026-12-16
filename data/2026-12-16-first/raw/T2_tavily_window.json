@@ -1,0 +1,100 @@
+{
+ "task": "T2",
+ "vendor": "tavily",
+ "variant": "window",
+ "utc": "2026-12-16T07:41:38+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": 10080,
+ "status": 200,
+ "ms": 909,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://cyberattack.ai/outages/github/2026-12-10-disruption-with-some-github-services",
+    "title": "GitHub outage: Issues, Pull Requests, Actions (Dec 10, 2026) | CyberAttack.ai",
+    "score": 0.6910806,
+    "content": "# Disruption with some GitHub services\n## Other GitHubincidents around this time\n- Incident with WebhooksMinor1 h 47 minDec 13, 2026\nGitHub's Webhooks service experienced degraded performance starting at 19:13 UTC on December 13, 2026. The issue was mitigated through a system failover at 19:47 UTC, with the incident fully resolved by 21:00 UTC after approximately 1 hour 47 minutes. GitHub did not disclose the root cause at the time of resolution.\n- Incident with CopilotMinor59 minDec 10, 2026",
+    "raw_content": null,
+    "id": "cbfa8a-00"
+   },
+   {
+    "url": "https://www.tryorbye.com/products/github/news",
+    "title": "GitHub Outages, Updates & News 2026: What Broke | Try or Bye",
+    "score": 0.6724393,
+    "content": "# GitHub Outages, Updates & News (2026)\n## December 2, 2026\n### GitHub: cascading failure delayed Actions and webhooks for hours; some push events were never processed\n   \n   From 16:26 UTC to 20:51 UTC on December 2 GitHub Actions, webhooks, notifications, Issues, Projects, pull requests, code scanning and the Slack integration were degraded or delayed. GitHub identified a database-related cause and then a cascading failure, added capacity, paused some background work and let traffic back gradually. [...] Webhooks recovered around 19:08 UTC and Actions fully recovered around 19:52 UTC. Important: some workflow-triggering events from earlier in the incident, including push and pull request events, were not processed. If a CI run or deploy never started on December 2, re-trigger it by pushing a new commit or updating the pull request. A later notifications backlog (more than an hour late) was cleared by 23:06 UTC. [...] \n### GitHub outage: Incident with Webhooks and Actions\n   \n   GitHub's official status page reported \"Incident with Webhooks and Actions\" (critical impact) starting 16:26 UTC. It was resolved after about 4.4 hours. Affected: Webhooks, Issues, Pull Requests, Actions.\n   \n   GitHub status page\n## December 1, 2026\n1. OutageResolved",
+    "raw_content": null,
+    "id": "9eddc3-01"
+   },
+   {
+    "url": "https://www.tcping.cn/status-history/github",
+    "title": "GitHub \u5d29\u4e86\u5417_\u6545\u969c\u72b6\u6001\u4e0e\u6700\u8fd1 90 \u5929\u5b95\u673a\u8bb0\u5f55 - TCPING.CN",
+    "score": 0.65588725,
+    "content": "# GitHub \u6545\u969c\u4e8b\u4ef6\u5386\u53f2\n## 2026\u5e7412\u6708\n12 \u4e2a\u6545\u969c\n\n12\u670811\u65e5 \u5468\u4e94\n\n12\u67083\u65e5 \u5468\u56db\n\nGitHub\u7684\u4e00\u4e9b\u670d\u52a1\u4e2d\u65ad\n\nDisruption with some GitHub services\n\n\u5df2\u6062\u590d \u00b7 \u5171\u6301\u7eed 28 \u5206\u949f \u00b7 \u5f71\u54cd Copilot AI Model ProvidersGitHub\u203a\n\nGitHub\u7684\u4e00\u4e9b\u670d\u52a1\u4e2d\u65ad\n\nDisruption with some GitHub services\n\n\u5df2\u6062\u590d \u00b7 \u5171\u6301\u7eed 42 \u5206\u949fGitHub\u203a\n\nWebhooks \u548c Actions \u53d1\u751f\u6545\u969c\n\nIncident with Webhooks and Actions\n\n\u5df2\u6062\u590d \u00b7 \u5171\u6301\u7eed 4 \u5c0f\u65f6 25 \u5206\u949f \u00b7 \u5f71\u54cd Webhooks\u3001Issues\u3001Pull Requests \u53ca\u53e6\u5916 1 \u4e2a\u7ec4\u4ef6GitHub\u203a\n\n12\u67082\u65e5 \u5468\u4e09\n\nGitHub\u7684\u4e00\u4e9b\u670d\u52a1\u4e2d\u65ad\n\nDisruption with some GitHub services\n\n\u5df2\u6062\u590d \u00b7 \u5171\u6301\u7eed 15 \u5206\u949f \u00b7 \u5f71\u54cd Copilot AI Model ProvidersGitHub\u203a\n\nGitHub \u901a\u77e5\u5ef6\u8fdf\u589e\u52a0",
+    "raw_content": null,
+    "id": "59621a-02"
+   },
+   {
+    "url": "https://pulsetic.com/status/github",
+    "title": "Is GitHub Down? GitHub Status & Outage Tracker | Pulsetic",
+    "score": 0.64657176,
+    "content": "# GitHub systems are operational.\nFrom official status page\n| Incident | Started | Duration | Impact | Status | Link |\n|---|---|---|---|---|---|\n| Incident with Webhooks | Dec 13, 2026 \u00b7 7:13 PM | 1h 47m | Minor | Resolved | Details \u2192 |\n| Incident with Copilot | Dec 10, 2026 \u00b7 6:01 PM | 58m | Minor | Resolved | Details \u2192 |\n| Disruption with some GitHub services | Dec 10, 2026 \u00b7 5:16 PM | 15m | Critical | Resolved | Details \u2192 | [...] \n| Incident with Webhooks and Actions | Dec 2, 2026 \u00b7 4:26 PM | 4h 25m | Critical | Resolved | Details \u2192 |\n| Disruption with some GitHub services | Dec 2, 2026 \u00b7 12:37 PM | 15m | Minor | Resolved | Details \u2192 |",
+    "raw_content": null,
+    "id": "77c13a-03"
+   },
+   {
+    "url": "https://www.nacionale.com/en/articles/is-github-down-pull-requests-outage-december-10",
+    "title": "GitHub outage: Pull Requests and Issues down Dec. 10",
+    "score": 0.6434414,
+    "content": "# What is down\nAt 17:23 UTC (12:23 p.m. ET) GitHub said Actions was experiencing degraded performance, and the component list now shows Actions as degraded. Git Operations, API Requests, Webhooks, Packages, Pages, Codespaces and Copilot were still listed as operational, according to the same page. The incident itself is rated \u201ccritical\u201d in GitHub\u2019s status feed. [...] \n# What we don\u2019t know\nThis piece reflects GitHub\u2019s status page as of 17:23 UTC (12:23 p.m. ET) on December 10.\n\nPick Nacionale as a preferred source and Google shows you our stories more often in Top Stories.\n\nAdd Nacionale on Google (opens Google in a new tab)\n\n## Related articles\n\n### Is GitHub down? Actions has a partial outage and webhooks are delayed\n\nRows of server racks in a data center (illustrative archive photo)\n- ### Is GitHub down? Actions has a partial outage and webhooks are delayed [...] \nRows of server racks in a data center (illustrative archive photo)\n\n<!--THE END-->\n- ### Do failed GitHub Actions runs use your minutes in the outage? Only for the time they ran\n- ### Why did GitHub go down today? GitHub points to a database problem and a cascading failure\n- ### Is Apple Music down? Apple says the December 8 outage and a Maps Search issue are resolved\nAerial view of Apple Park, Apple's headquarters in Cupertino, California (archive photo)\n\n<!--THE END-->",
+    "raw_content": null,
+    "id": "43e905-04"
+   },
+   {
+    "url": "https://news.lavx.hu/article/github-completes-major-database-migration-to-azure-faces-five-incidents-in-november",
+    "title": "GitHub completes major database migration to Azure, faces five incidents in November | LavX News",
+    "score": 0.64052343,
+    "content": "At the worst point, 65% of workflow runs were affected. Webhooks, GitHub Pages deployments, Copilot code review, and GitHub Enterprise Importer migrations also degraded.\n\nEngineers raised the maximum server count for the affected service and shifted part of the traffic back to the original region, which brought requests back under the limits. [...] The outage affected Actions, webhooks, GitHub Pages, Copilot, and the GitHub Apps API. Nearly all newly triggered workflow runs were delayed or failed to start for most of the 57-minute incident. Approximately 3.4 million runs that failed to start remained pending and blocked pull request merges. GitHub prepared to fail over Actions databases to a secondary region, but Cosmos DB rolled back its change and services recovered.",
+    "raw_content": null,
+    "id": "a5a9b7-05"
+   },
+   {
+    "url": "https://downbits.com/services/github?country=global",
+    "title": "Is GitHub down? | GitHub outage details",
+    "score": 0.6380463,
+    "content": "# User reports do not indicate any current issues at this time on GitHub.\n## Availability and response time\n1,767 ms peak\n\nNov 11 Nov 26 Dec 10\n\nThe line is response time measured from our probe to github.com, which rises when the service slows down. Shaded red marks intervals where checks actually failed. It excludes your own connection and browser rendering.\n\n## Component status\n\nUpdated 3 minutes ago\n\nReported by GitHub on its own status page. Verify on their status page.\n- Git Operations\nPerformance of git clones, pulls, pushes, and associated operations\n  \n  Operational\n- Webhooks [...] \nReal time HTTP callbacks of user-generated and system events\n  \n  Operational\n- Visit www.githubstatus.com for more information\nOperational\n- API Requests\nRequests for GitHub APIs\n  \n  Operational\n- Issues\nRequests for Issues on GitHub.com\n  \n  Operational\n- Pull Requests\nRequests for Pull Requests on GitHub.com\n  \n  Operational\n- Actions\nWorkflows, Compute and Orchestration for GitHub Actions\n  \n  Operational\n- Packages\nAPI requests and webhook delivery for GitHub Packages\n  \n  Operational [...] \n## Outage history\nIncident with Webhooks and Actions\n    \n    Notifications are now recovering and we are processing the backlog of delayed notifications. Other affected services, including GitHub Actions, have recovered. Some workflow-triggering events from earlier in the incident were not processed and may need to be repeated by pushing a new commit, updating the pull request, or re-running the workflow. We will provide another update within 30 minutes.\n    \n    Confirmed on the vendor status page",
+    "raw_content": null,
+    "id": "343bd3-06"
+   },
+   {
+    "url": "https://www.host-tracker.com/en/is-github-down/incidents",
+    "title": "GitHub outage history | HostTracker",
+    "score": 0.6279512,
+    "content": "# GitHub outage history\n## Recorded outages\nDate and windowDuration\n- 4 Dec 2026 \u00b7 01:00 to 02:30 UTC Official onlyIncident with Actions 1 hour 30 minutes\n- 3 Dec 2026 \u00b7 11:29 to 11:57 UTC Official onlyDisruption with some GitHub services 28 minutes\n- 2 Dec 2026 \u00b7 22:24 to 23:06 UTC Official onlyDisruption with some GitHub services 42 minutes\n- 2 Dec 2026 \u00b7 16:26 to 20:51 UTC Official onlyIncident with Webhooks and Actions 4 hours 25 minutes [...] \n- 12 Nov 2026 \u00b7 19:36 to 21:43 UTC Official onlyDisruption with Email Delivery 2 hours 7 minutes\n- 12 Nov 2026 \u00b7 18:43 to 19:33 UTC Official onlyIncident with Webhooks API 51 minutes\n- 11 Nov 2026 \u00b7 20:48 to 21:21 UTC Official onlyImpact across multiple GitHub products including Actions, Pages, and Copilot products. 33 minutes\n- 11 Nov 2026 \u00b7 20:22 to 20:26 UTC Official onlyIncident with Webhooks 4 minutes [...] \n- 10 Nov 2026 \u00b7 16:10 to 17:55 UTC Official onlyIncident with Git Operations and Pull Requests 1 hour 44 minutes\n- 9 Nov 2026 \u00b7 23:16 to 00:05 UTC Official onlyDegraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot 49 minutes\n- 9 Nov 2026 \u00b7 18:12 to 18:59 UTC Official onlyIncident with Actions and Checks API 47 minutes\n- 9 Nov 2026 \u00b7 10:00 to 11:50 UTC Official onlyIncident with Webhooks and Actions 1 hour 50 minutes",
+    "raw_content": null,
+    "id": "c28569-07"
+   },
+   {
+    "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2026",
+    "title": "GitHub availability report: November 2026 - The GitHub Blog",
+    "score": 0.6276089,
+    "content": "# GitHub availability report: November 2026\n## November 11 20:48 UTC (lasting 33 minutes)\n### Impact summary\nCustomers may have seen GitHub Actions workflow runs that were delayed or failed to start, with nearly all newly triggered runs affected for most of the incident. Approximately 3.4 million runs that failed to start remained pending and could not be canceled, which in some cases blocked pull request merges. GitHub Pages, Copilot, webhooks, and the GitHub Apps API were also disrupted, with delays, errors, or slower responses. [...] \n### What went wrong and why?\nThe outage affected several GitHub services that use Cosmos DB, including actions and webhooks. Actions could not complete the database writes needed to create new workflow runs, so runs stalled partway through creation, and our services recovered as the rollback completed. [...] \n\n### How did we respond?\n1. Our alerts flagged rising database latency and errors for webhooks within minutes, followed by delayed workflow run starts in actions.\n2. We traced the errors to connection timeouts against databases in one region, escalated to Cosmos DB and confirmed that it had an active regional outage.\n3. While Cosmos DB worked on a mitigation, we started preparing to fail the affected actions databases over to a secondary region. However, our services",
+    "raw_content": null,
+    "id": "c36004-08"
+   },
+   {
+    "url": "https://dev.to/kmantheone/github-outage-25-nov-what-it-means-for-your-ai-agents-2a4p",
+    "title": "GitHub Outage (25 Nov): What It Means for Your AI Agents - DEV Community",
+    "score": 0.6142205,
+    "content": "# What happened\nAt 15:55 UTC GitHub declared a critical incident: pull requests, Actions, webhooks, issues and Pages were all degraded. At the time of writing, GitHub is still investigating.\n\nEarlier in the month, on 4 November, pull requests, Git operations, issues and Actions were degraded for about two hours.\n\nNone of this is unusual. The question is what your agents do on those days.",
+    "raw_content": null,
+    "id": "a885b0-09"
+   }
+  ],
+  "response_time": 0.68,
+  "request_id": "52e2cddd-95de-4667-a480-c0131ccc3d0a"
+ }
+}

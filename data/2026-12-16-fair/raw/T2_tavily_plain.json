@@ -1,0 +1,109 @@
+{
+ "task": "T2",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T08:06:30+00:00",
+ "query": "GitHub webhooks outage this week",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 1538,
+ "response": {
+  "query": "GitHub webhooks outage this week",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.nacionale.com/en/articles/is-github-down-actions-webhooks-outage-december-2",
+    "title": "GitHub Actions in partial outage, webhooks delayed",
+    "content": "Partly: GitHub Actions is in a partial outage and webhooks are delayed, according to GitHub\u2019s status page, which opened an incident titled \u201cIncident with Webhooks and Actions\u201d at 16:26 UTC (11:26 a.m. ET) on Wednesday, December 2. The rest of GitHub is listed as working normally.\n\nWikimedia Commons\u00b7\n\nCC BY-SA 3.0\n\nGitHub rates the incident\u2019s impact as \u201cmajor\u201d in the status page\u2019s incident feed, and it was still under investigation at the latest update, posted at 11:34 a.m. ET. [...] \n# What is down\n- Actions, GitHub\u2019s built-in system for running builds, tests and deployments, is marked as a partial outage. That means some workflow runs may be slow to start, stall or fail.\n- Webhooks, the notifications GitHub sends to other services when something happens in a repository, are marked as degraded performance. Tools that react to pushes or pull requests, such as outside CI services, chat alerts or deploy bots, may get those events late. [...] \n# What GitHub has said\nGitHub has not said what caused the problem, how many users are affected or when it expects a fix.\n\nThe outage tracker StatusGator also lists the Webhooks and Actions incident as ongoing. Its user-submitted reports for GitHub on Wednesday were few, which suggests many users may not have noticed yet; Nacionale could not independently measure how many people are affected.",
+    "score": 0.7405498,
+    "raw_content": null,
+    "published_date": "Wed, 02 Dec 2026 16:41:34 GMT",
+    "id": "0c8070-00"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vnQOXa4Ar5E",
+    "title": "GitHub Copilot Webhooks Down? Fixed \u2014 What To Check (2026)",
+    "content": "# GitHub Copilot Webhooks Down? Fixed \u2014 What To Check (2026)\n## Channel: nazsoftz\n### Description\nWHAT HAPPENED: Sunday, December 13, 2026, GitHub opened an incident at 2:13 PM Eastern for degraded Webhooks performance. Mitigated by 2:30 PM, system failover at 2:47 PM, resolved at 4:00 PM Eastern \u2014 about 1 hour 47 minutes, rated minor impact. Root cause analysis was promised when available; it had not been published as of this recording. [...] \n### Transcript\n[0:52] So webhooks are the doorbell between GitHub and everything connected to it.\n[0:56] When the doorbell stops ringing, the tools on the other side just sit there, waiting, even though nothing is wrong with them.\n[1:03] Here is what happened on Sunday, December 13, 2026.\n[1:07] GitHub opened an incident at 2:13 in the afternoon Eastern Time for degraded performance with Webhooks. [...] [4:07] So if you see anyone claiming it was a hack, or claiming your code was exposed, that is not something GitHub has said.\n[4:14] The place to confirm any of this is the official status page, githubstatus.com. That page is the source of truth, not social media.\n[4:23] So here is the payoff.\n[4:25] On Sunday afternoon, GitHub webhooks were degraded for about one hour and forty-seven minutes, GitHub mitigated it, failed over, and resolved it by 4:00 Eastern.",
+    "score": 0.67437226,
+    "raw_content": null,
+    "published_date": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "id": "b66bb6-01"
+   },
+   {
+    "url": "https://buildwithkulshresth.com/blog/github-actions-webhooks-outage-december-2026-missed-events",
+    "title": "GitHub Dec 2 Outage: Missed Push Events and CI Fixes",
+    "content": "Notes\n\n# GitHub's 2 December outage: some push and pull request events were never processed\n\nBy Kulshresth Jangid \u00b7 Published\n\nOn 2 December GitHub had an incident called \"Incident with Webhooks and Actions\". It ran from 16:26 to 20:51 UTC. GitHub's first public explanation was a database-related cause. The more useful detail for anyone who builds on GitHub is in the status page's later updates. [...] \n## Timeline, 2 December, all times UTC\n- 16:26: GitHub starts investigating degraded performance for Actions and Webhooks. Webhooks, Issues, Pull Requests and Actions are listed as affected.\n- 17:02: \"We have identified a database-related cause and are working on mitigation.\" Workflow runs may be delayed or fail to start.\n- 18:13: GitHub is adding capacity. It says some background work was paused to prevent loss and will be processed once service recovers. [...] \n- 18:23: GitHub says it identified a cascading failure that caused delays across Actions, Notifications, webhooks, Issues, Projects, pull requests and its Slack integration.\n- 18:48: webhook deliveries have recovered. 19:08: webhooks are operating normally.\n- 19:52: Actions has fully recovered. 20:31: notifications are recovering. 20:51: incident resolved.",
+    "score": 0.65610766,
+    "raw_content": null,
+    "published_date": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "id": "e3df02-02"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/rottym_github-actions-went-down-in-a-critical-incident-activity-7534058385508438016-u_p-",
+    "title": "Rottman Mendez's Post",
+    "content": "GitHub Actions went down in a critical incident Wednesday that also delayed webhooks, Issues, notifications and code scanning, according to GitHub Status.",
+    "score": 0.6334103,
+    "raw_content": null,
+    "published_date": null,
+    "id": "c397e0-03"
+   },
+   {
+    "url": "https://www.facebook.com/noni.fantasy/posts/glitch-report-yesterday-github-actions-webhooks-and-pull-requests-went-down-for-/122112914565549169",
+    "title": "Github outage report and what people did during downtime",
+    "content": "Glitch Report: yesterday GitHub Actions, webhooks and pull requests went down for about four and a half hours, roughly 11:30 a.m. to 3:50 p.m. ET. Some",
+    "score": 0.61537683,
+    "raw_content": null,
+    "published_date": null,
+    "id": "1095f8-04"
+   },
+   {
+    "url": "https://pulsetic.com/status/github/incidents/184437",
+    "title": "Is GitHub Down? Incident with Webhooks | Pulsetic",
+    "content": "GitHub Status \u00b7 History \u00b7 Incident #184437\n\n# Incident with Webhooks\n\nMinor \u00b7 Started Dec 13, 2026 \u00b7 7:13 PM\n\nDuration\n\n1h 47m\n\nSeverity\n\nMinor\n\nDetection lead\n\n\u2014\n\nUser reports\n\nSummary\n\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n\nStarted\n\nDec 13, 2026 \u00b7 7:13 PM\n\nResolved\n\nDec 13, 2026 \u00b7 9:00 PM\n\nEvent timeline\n\nInvestigating\n\nDec 13 \u00b7 7:13 PM GitHub [...] We are investigating reports of degraded performance for Webhooks\n\nMonitoring\n\nDec 13 \u00b7 7:30 PM GitHub\n\nThe degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.\n\nWe have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.\n\nAdd it as a dependency monitor. The Free plan includes one.\n\nSOLUTIONS\n\nMONITORING\n\nSTATUS\n\nCharacter AICharacter AI\n\nChatGPTChatGPT\n\nClaudeClaude [...] Marketing\n\nAllow advertising measurement and remarketing by Google Ads.",
+    "score": 0.60492414,
+    "raw_content": null,
+    "published_date": "Mon, 14 Dec 2026 01:00:00 GMT",
+    "id": "af97e5-05"
+   },
+   {
+    "url": "https://x.com/coinbureau/status/2128204697626636675",
+    "title": "Coin Bureau on X: \"\u26a0\ufe0fALERT",
+    "content": "\u26a0\ufe0fALERT: GitHub is experiencing an OUTAGE. The company says a cascading failure disrupted GitHub Actions, notifications, webhooks and its Slack integration.",
+    "score": 0.59066117,
+    "raw_content": null,
+    "published_date": null,
+    "id": "868947-06"
+   },
+   {
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+    "title": "GitHub availability report: November 2026",
+    "content": "The outage affected several GitHub services that use Cosmos DB, including actions and webhooks. Actions could not complete the database writes needed to",
+    "score": 0.5434085,
+    "raw_content": null,
+    "published_date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "id": "5858e1-07"
+   },
+   {
+    "url": "https://docs.aws.amazon.com/codebuild/latest/userguide/github-webhook.html",
+    "title": "GitHub webhook events - AWS CodeBuild",
+    "content": "# GitHub webhook events\nAn event\n\nFor GitHub, you can choose one or more of the following events:\n\n`PUSH`, `PULL_REQUEST_CREATED`, `PULL_REQUEST_UPDATED`, `PULL_REQUEST_REOPENED`, `PULL_REQUEST_MERGED`, `PULL_REQUEST_CLOSED`, `RELEASED`, `PRERELEASED`, and `WORKFLOW_JOB_QUEUED`. The webhook event type is in the `X-GitHub-Event` header in the webhook payload. In the `X-GitHub-Event` header, you might see `pull_request` or `push`. For a pull request event, the type is in the `action` field of the webhook event payload. [...] `merged` field is `falsePULL_REQUEST_CLOSEDpush`n/a`PUSHrelease`released`RELEASEDrelease`prereleased`PRERELEASEDworkflow_job`queued`WORKFLOW_JOB_QUEUED`Note\n\nThe\n\n`PULL_REQUEST_REOPENED` event type can be used with GitHub and GitHub Enterprise Server only. The `RELEASED` and `PRERELEASED` event type can be used with GitHub only. For more information on `WORKFLOW_JOB_QUEUED`, see Tutorial: Configure a CodeBuild-hosted GitHub Actions runner.\n\nOne or more optional filters [...] `WORKFLOW_NAME`\n\nA webhook triggers a build when the workflow name matches the regular expression pattern. A\n\n`WORKFLOW_NAME` filter can be used with GitHub Actions workflow job queued request events.\n\nYou can find the webhook payload in the webhook settings of your GitHub repository.",
+    "score": 0.13028541,
+    "raw_content": null,
+    "published_date": "Thu, 19 Nov 2026 00:00:00 GMT",
+    "id": "4cee51-08"
+   },
+   {
+    "url": "https://tavily.com/knowledge/company/WGf4o1saQ1yD",
+    "title": "GitHub",
+    "content": "# GitHub\nwww.github.com\nAlso known as: core3d\nIndustry: Software Development\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/github \u00b7 6,870,152 followers [...] \n## Products and services\n- Business areas: Developer Platform, Code Collaboration Software, Application Security Software, AI-Powered Development Tools, DevOps and CI/CD Tools\n- Products: Code Repository Hosting, AI Code Generation Tool, Workflow Automation Tool, Cloud-Based Development Environment, Issue and Project Management Tool, Code Review Platform, Application Security Scanning Tool, Secret Protection Tool, Dependency Vulnerability Management Tool, Developer API Access [...] \n## Technology\nsidekiq, smartedge, sqlite, suricata, tableau, tensorflow, terraform, unify, zendesk",
+    "score": 0.01621503,
+    "raw_content": null,
+    "id": "da89a5-09"
+   }
+  ],
+  "response_time": 1.35,
+  "request_id": "c3cc556c-f2e2-47a8-9b17-c34808222bd5"
+ }
+}

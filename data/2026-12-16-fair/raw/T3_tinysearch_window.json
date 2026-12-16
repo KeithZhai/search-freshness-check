@@ -1,0 +1,96 @@
+{
+ "task": "T3",
+ "vendor": "tinysearch",
+ "variant": "window",
+ "utc": "2026-12-16T08:06:45+00:00",
+ "query": "LangChain Python latest release version",
+ "window_minutes": 1440,
+ "status": 200,
+ "ms": 841,
+ "response": {
+  "query": "LangChain Python latest release version",
+  "results": [
+   {
+    "date": "2026-12-15T23:48:41Z",
+    "position": 1,
+    "site_name": "aitoolly.com",
+    "snippet": "LangChain has officially introduced Polly, a new AI agent engineer integrated directly into the",
+    "title": "AI News Today: Daily Artificial Intelligence Updates | AIToolly",
+    "url": "https://aitoolly.com/ai-news"
+   },
+   {
+    "date": "2026-12-16T04:38:14Z",
+    "position": 2,
+    "site_name": "startuphub.ai",
+    "snippet": "LangChain's 30-run campaign found Kimi K3 and GLM-5.3 matching Claude on simple protein targets and trailing on the hardest one.",
+    "title": "AI Tech News",
+    "url": "https://startuphub.ai/news"
+   },
+   {
+    "date": "2026-12-15T13:56:59Z",
+    "position": 3,
+    "site_name": "docs.langchain.com",
+    "snippet": "of integrations available for Python. LangChain Python offers the most extensive ecosystem with 1000+ integrations across LLMs, chat models, retrievers, vector stores, document loaders, and more.",
+    "title": "All LangChain Python integration providers",
+    "url": "https://docs.langchain.com/oss/python/integrations/providers/all_providers"
+   },
+   {
+    "date": "2 hours ago",
+    "position": 4,
+    "site_name": "www.langchain.com",
+    "snippet": "Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.",
+    "title": "LangChain Blog",
+    "url": "https://www.langchain.com/blog"
+   },
+   {
+    "date": "20 hours ago",
+    "position": 5,
+    "site_name": "github.com",
+    "snippet": "The bug is not resolved by updating to the latest stable version of LangChain (or the specific integration package). ... Python Version: 3.12.9 (main, Feb ...",
+    "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic ...",
+    "url": "https://github.com/langchain-ai/langchain/issues/42488"
+   },
+   {
+    "date": "5 hours ago",
+    "position": 6,
+    "site_name": "pypi.org",
+    "snippet": "langchain 1.7.0. Building applications with LLMs through composability. pip install langchain. Copy PIP instructions.",
+    "title": "LangChain",
+    "url": "https://pypi.org/project/langchain/"
+   },
+   {
+    "date": "2026-12-15T12:03:52Z",
+    "position": 7,
+    "site_name": "docs.langchain.com",
+    "snippet": "[`deepagents`](https://www.npmjs.com/package/deepagents) is a standalone library built on top of [LangChain](/oss/javascript/langchain/)\u2019s core building blocks for agents and using",
+    "title": "Deep Agents overview",
+    "url": "https://docs.langchain.com/oss/javascript/deepagents/overview"
+   },
+   {
+    "date": "2026-12-15T21:00:00Z",
+    "position": 8,
+    "site_name": "langchain.com",
+    "snippet": "we tested whether our open-source [Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview) harness running open-weight models could also design promising binders.",
+    "title": "Advancing scientific discovery with Deep Agents, LangSmith and open-weight models",
+    "url": "https://langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models?date=original"
+   },
+   {
+    "date": "23 hours ago",
+    "position": 9,
+    "site_name": "www.typingmind.com",
+    "snippet": "LangChain 1.0 is the current LTS release. Always start new projects on 1.0+. \u00b7 langchain-core is the shared foundation: always install it explicitly alongside ...",
+    "title": "Langchain Dependencies (Auteur: langchain-ai) \u2014 KI-Skill fir all LLM",
+    "url": "https://www.typingmind.com/lb/skills/langchain-ai-langchain-dependencies"
+   },
+   {
+    "position": 10,
+    "site_name": "www.youtube.com",
+    "snippet": "Learn how to call Amazon Bedrock from Python using LangChain's create_agent and response_format with a Pydantic schema to get structured outputs instead of\u00a0...",
+    "title": "Structured Responses from Amazon Bedrock with LangChain ...",
+    "url": "https://www.youtube.com/watch?v=6aA2CUzdZfQ"
+   }
+  ],
+  "total_results": 10,
+  "page": 0
+ }
+}

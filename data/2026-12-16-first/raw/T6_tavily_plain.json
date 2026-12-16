@@ -1,0 +1,100 @@
+{
+ "task": "T6",
+ "vendor": "tavily",
+ "variant": "plain",
+ "utc": "2026-12-16T07:42:20+00:00",
+ "query": "is gpt-5 still available in the OpenAI API",
+ "window_minutes": null,
+ "status": 200,
+ "ms": 2046,
+ "response": {
+  "query": "is gpt-5 still available in the OpenAI API",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+   {
+    "url": "https://www.bgr.com/1933806/openai-reveals-gpt-5-chatgpt",
+    "title": "OpenAI Reveals New GPT-5 Models",
+    "score": 0.82190347,
+    "content": "# OpenAI Reveals New GPT-5 Models\nWhile we don't expect the new models to be as groundbreaking of a leap as we saw in previous releases, it is expected to at least unify the experience a bit more by letting each model focus on what it does best.\n\nAs we noted above, OpenAI has released three different variations of its highly anticipated GPT-5 release in the API. Those models include gpt-5, gpt-5-mini, and gpt-5-nano. Depending on what you need the AI to accomplish, you can decide how much power you need. [...] \n## Comparing GPT-5 to other models\nAs for availability, ChatGPT is now running the GPT-5 model for all 700 million people using ChatGPT weekly. The gpt-5, gpt-5-mini, and gpt-5-nano models are all available in the API, with costs ranging from $0.05 per 1 million input tokens to $1.25 per 1 million input tokens.",
+    "raw_content": null,
+    "id": "791bf6-00"
+   },
+   {
+    "url": "https://medium.com/@mirzasamaddanat/gpt-5-is-here-the-most-advanced-ai-model-yet-from-openai-fdeb8fb083fb",
+    "title": "Medium",
+    "score": 0.7897206,
+    "content": "# GPT-5 is Here: The Most Advanced AI Model Yet from OpenAI\n## 1. Release & Availability\n- Launch Date: August 7, 2025\n- Availability:\n- Free Tier: Limited daily access, then falls back to GPT-5 mini\n- Plus, Pro, and Team Plans: Higher usage limits, plus access to specialized variants like GPT-5 Thinking Pro\n- API Access: Available through OpenAI\u2019s API with multiple variants for cost and latency optimization.",
+    "raw_content": null,
+    "id": "2c9bfb-01"
+   },
+   {
+    "url": "https://www.datastudios.org/post/gpt-5-available-via-api-developers-catch-hidden-test-model-online",
+    "title": "GPT-5 available via API: developers catch hidden test model online",
+    "score": 0.78365755,
+    "content": "# GPT-5 available via API: developers catch hidden test model online\nGPT-5 test endpoint briefly appears in OpenAI API, sparking launch speculation.\n\nA newly discovered API model name referencing \u201cGPT-5\u201d was briefly accessible through OpenAI\u2019s public infrastructure, suggesting that internal testing is well underway and that the new model may be close to release. [...] \n\n## A model named \u201cgpt-5-bench-chatcompletions\u201d appears via cURL\nIn the early hours of August 1, a developer on Reddit posted a screenshot of a successful API call to a model labeled gpt-5-bench-chatcompletions-gpt41-api-ev3. The call used OpenAI\u2019s standard Chat Completions format (the same used for GPT-4 and GPT-4o), and for a short time, it returned valid responses\u2014indicating that the model was briefly live on production servers. [...] \n## Leak confirmed by multiple sources, but no official response\nThe endpoint was quickly picked up beyond Reddit. Several YouTubers, X (Twitter) users, and AI newsletters such as Smol.ai published summaries or demonstrations using the snippet. A Hacker News thread further dissected the model's performance and behavior in technical detail.\n\nDespite the attention, OpenAI has not acknowledged the leak, and the model does not appear in the official API model list.",
+    "raw_content": null,
+    "id": "53e95a-02"
+   },
+   {
+    "url": "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here",
+    "title": "OpenAI's GPT-5 is here | TechCrunch",
+    "score": 0.7834919,
+    "content": "Starting Thursday, GPT-5 will be available to all free users of ChatGPT as their default model. OpenAI\u2019s VP of ChatGPT, Nick Turley, said this is part of the company\u2019s effort to give free users access to an AI reasoning model for the first time. (Previously, the company gated these more advanced models behind a paywall.) [...] \n# Upgrades for consumers and developers\nFor developers, GPT-5 is coming to OpenAI\u2019s API in three sizes \u2014 gpt-5, gpt-5-mini, and gpt-5-nano \u2014 which will spend more or less time \u201creasoning\u201d through tasks. Developers can also now control verbosity in the OpenAI API, deciding how long or short an AI model\u2019s responses should be.\n\nThe base model of GPT-5 will cost developers $1.25 per million input tokens (roughly 750,000 words, longer than the entire \u201cLord of the Rings\u201d series) and $10 per million output tokens.",
+    "raw_content": null,
+    "id": "ba07f5-03"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/menloresearch_gpt-5-is-available-in-jan-you-can-now-use-activity-7359441873398059009-RnYh",
+    "title": "GPT-5 models available in OpenAI API in Jan | Menlo Research posted on the topic | LinkedIn",
+    "score": 0.77149934,
+    "content": "Menlo Research\n\n5,795 followers\n* Report this post\nGPT-5 is available in Jan. You can now use OpenAI's latest GPT-5 models directly in Jan through your OpenAI API key. This includes all 3 variants: - gpt-5 \u2013 full version for maximum capability - gpt-5-mini \u2013 lighter, faster option - gpt-5-nano \u2013 ultra-fast, cost-efficient choice Go to Settings \u2192 Model Providers \u2192 OpenAI \u2192 Add models \u2192 gpt-5, gpt-5-mini, gpt-5-nano\n\n16\n\nLike   Comment\n\nTo view or add a comment, sign in [...] \n# More Relevant Posts\nThe reality is most tasks don't need long inference time that comes with GPT5-pro, or claude-sonnet even with tool calling and complex context retrieval.\n\n  14   1 Comment\n\n  Like   Comment\n\n  To view or add a comment, sign in\n* Smeet Ghori\n  + Report this post\nBREAKING \ud83d\udea8: OpenAI is releasing new GPT-5-powered search models in the API! Already available on the OpenAI Platform. - gpt-5-search-api-2025-10-14 - gpt-5-search-api\n\n  15\n\n  Like   Comment\n\n  To view or add a comment, sign in [...] This article walks through what GPT-5 Pro is, how it performs, how much it costs, how to access and use it, and whether it truly deserves the crown. GPT-5 Pro is a commercially available, compute-intensive tier of OpenAI\u2019s GPT-5 family. OpenAI positions it as the highest-fidelity configuration of GPT-5 \u2014 optimized for accuracy, instruction following, and complex problem solving \u2014 and offers it alongside lighter, cheaper GPT-5 variants for different workloads.",
+    "raw_content": null,
+    "id": "119f59-04"
+   },
+   {
+    "url": "https://www.actuia.com/en/news/openai-unveils-gpt-5",
+    "title": "OpenAI Unveils GPT-5",
+    "score": 0.7558173,
+    "content": "# OpenAI Unveils GPT-5\n## Rationalization: GPT-5, New All-in-One Default Model\nGPT-5 is also available via the company's API. Three variants are offered to developers: gpt-5, gpt-5-mini, and gpt-5-nano, allowing them to balance performance, cost, and latency.",
+    "raw_content": null,
+    "id": "1766a1-05"
+   },
+   {
+    "url": "https://learn.chatgpt.com/api/docs/models/gpt-5-pro",
+    "title": "GPT-5 pro Model | OpenAI API",
+    "score": 0.745954,
+    "content": "gpt-5-pro\n\nGPT-5 pro\n\nShut down\n\n`gpt-5-pro-2025-10-06`\n\nVersion of GPT-5 that produces smarter and more precise responses\n\nPrice\n\n$15\u2022$120\n\nInput\u2022Output\n\nInput\n\nText, Image\n\nOutput\n\nText\n\nGPT-5 pro uses more compute to think harder and provide consistently better answers. [...] GPT-5 pro is available in the Responses API only to enable support for multi-turn model interactions before responding to API requests, and other advanced API features in the future. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish. To avoid timeouts, try using background mode. As our most advanced reasoning model, GPT-5 pro defaults to (and only supports) `reasoning.effort: high`. GPT-5 pro does not support code interpreter. [...] \n| Tier | RPM | TPM | Batch queue limit |\n|---|---|---|---|\n| Free | Not supported |  |  |\n| Build | 5,000 | 450,000 | 1,350,000 |\n| Launch | 10,000 | 2,000,000 | 200,000,000 |\n| Grow | 10,000 | 30,000,000 | 5,000,000,000 |",
+    "raw_content": null,
+    "id": "63aa85-06"
+   },
+   {
+    "url": "https://rits.shanghai.nyu.edu/ai/introducing-gpt%E2%80%915-openais-most-advanced-ai-model-yet",
+    "title": "Introducing GPT\u20115: OpenAI\u2019s Most Advanced AI Model Yet",
+    "score": 0.74576885,
+    "content": "# Introducing GPT\u20115: OpenAI\u2019s Most Advanced AI Model Yet\n- AI\n- ChatGPT\n- OpenAI\n- genai\n- gpt-5\nOpenAI has officially launched GPT\u20115, marking the most significant upgrade in its AI lineup since GPT\u20114. Released on August 7, 2025, GPT\u20115 is now available to all users\u2014from free ChatGPT users to developers via API and enterprise clients . [...] \n## What Makes GPT-5 Stand Out\n### Enhanced Performance for Developers\nOpenAI\u2019s API offers three GPT\u20115 versions\u2014standard, mini, and nano\u2014providing flexibility in performance, cost, and latency. The API also incorporates new parameters like verbosity and reasoning\\_effort, along with support for custom tools and parallel agentic task execution . [...] \n### Now Accessible Across Platforms\nGPT\u20115 is live across ChatGPT, OpenAI\u2019s API, and Microsoft platforms like Copilot and Azure AI Foundry. While free users have access with usage limits, Pro subscribers (approx. $200/month) gain extended access and higher usage thresholds .",
+    "raw_content": null,
+    "id": "0be173-07"
+   },
+   {
+    "url": "https://help.openai.com/ms-my/articles/6402865-is-dalle-3-available-through-an-api",
+    "title": "Deprecations | OpenAI API",
+    "score": 0.7343101,
+    "content": "# Upcoming deprecations\n| Shutdown date | Affected model | Status | Recommended replacement | Notice date |\n|---|---|---|---|---|\n| Dec 11, 2026 | `gpt-5`, `gpt-5-2025-08-07` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 |\n| Dec 11, 2026 | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | Deprecated | `gpt-6.1-terra` | Jun 11, 2026 |\n| Dec 11, 2026 | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | Deprecated | `gpt-6-luna` | Jun 11, 2026 | [...] \n| Dec 11, 2026 | `gpt-5-pro`, `gpt-5-pro-2025-10-06` | Deprecated | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |\n| Dec 11, 2026 | `o3`, `o3-2025-04-16` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 | [...] \n# Feature and endpoint deprecations\n| Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date |\n|---|---|---|---|---|\n| Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority` | Deprecated | The same models with EU data residency and Standard processing (`service_tier: default`), or the GPT-6.2 model family. | Nov 18, 2026 |\n| Feb 26, 2027 | `/v1/audio/translations` | Deprecated | `/v1/realtime/translations` | Aug 26, 2026 |",
+    "raw_content": null,
+    "id": "a3fe57-08"
+   },
+   {
+    "url": "https://newsletter.learnprompting.org/p/gpt-5-is-here-openai-s-next-generation-flagship-models",
+    "title": "GPT-5 is Here: OpenAI's Next-Generation Flagship Models",
+    "score": 0.7314424,
+    "content": "# Learn Prompting Newsletter\n## How to Access GPT-5\nOpenAI has made the model available in 3 unique ways. These include ChatGPT, OpenAI Playground, and the API.\n- ChatGPT: GPT-5 is already available for all users in ChatGPT. This includes Plus, Team, and Enterprise users. Free users alsohave access, but have a much lower daily rate limit than paid users. Once free users have hit their limit, they will be transitioned to the less powerful GPT-5 mini, a faster but less powerful model. [...] \n- Playground: For developers looking to build with the new model, they can experiment with GPT-5 in OpenAI\u2019s Playground. This testing environment will allow developers to pay as they go when using the new model.\nYou can enable GPT-5 in the Playground with just two clicks. [...] \n- API: As expected, the new flagship models are also available via the API. The pricing will be the same as the Playground but will allow you to see how the new model impacts your GPT-4o powered projects.",
+    "raw_content": null,
+    "id": "b11c16-09"
+   }
+  ],
+  "response_time": 1.86,
+  "request_id": "5c659627-20e8-415d-877f-5882ab39d3a9"
+ }
+}
