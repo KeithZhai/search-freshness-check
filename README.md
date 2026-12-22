@@ -4,6 +4,8 @@ A small, reproducible check of whether web search APIs return the fresh answer t
 
 **Scope: 8 tasks, Dec 16, 2026.** It is a spot check, not a benchmark, and the numbers should be quoted that way.
 
+Also on Hugging Face as a dataset, one row per API call: https://huggingface.co/datasets/keithzhai/search-freshness-check
+
 **Disclosure:** this was written and run by people at TinyFish, which makes one of the APIs tested (TinySearch). The queries, truth set, raw responses and scoring script are all here so anyone can check or rerun it.
 
 ## Result (Dec 16, 2026, 08:06 UTC)
