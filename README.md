@@ -64,6 +64,20 @@ An earlier run sent only the query and the date window, with no other options (`
 
 8 tasks is a small sample. One location, one time of day. The date filters differ in how fine-grained they are. Releases only hours old were not in this set: the newest answer was about 32 hours old. Results can change daily.
 
+## Other public results that include TinySearch
+
+Independent boards run by others, as they read on Dec 22, 2026. Each one uses its own tasks and scoring, so the numbers don't compare across boards.
+
+- **[ScrapingBench](https://www.scrapingbench.com/search)** ([opencoredev/scraping-bench](https://github.com/opencoredev/scraping-bench)), v2 run, October 2026. An agent gets one provider as its only tool and has to return checked facts.
+  - **Search track, 30 tasks:** Linkup 28/30. TinyFish and Firecrawl 26/30. Context.dev 25/30. String 23/30. You.com and Browserbase 21/30. The board puts Linkup, TinyFish, Firecrawl and Context.dev in its top tier, because their 95% intervals overlap.
+  - **Scrape track, 40 tasks:** TinyFish 31/40, below the board's top tier.
+  - Exa, Tavily, Brave and Parallel were not in this run.
+- **[search-api-hillclimb](https://github.com/Chinteyley/search-api-hillclimb)**, Nov 8, 2026. Ten providers on free tiers. Each round drops the weakest providers.
+  - **Qualifier round:** TinyFish 55/60 and was dropped after it.
+  - **Coding round, 36 questions:** TinyFish 34/36. Exa, Parallel, Context.dev and You.com scored 36/36.
+
+Re-check the linked pages before quoting any of these. The boards change.
+
 ## Rerun it with your own keys
 
 You can rerun the check with your own keys; you need none of ours. It uses the standard library only (Python 3.9+), and any API without a key is skipped.
