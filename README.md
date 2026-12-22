@@ -71,15 +71,31 @@ python3 run.py data/my-run --no-options    # query and date window only
 python3 score.py data/my-run
 ```
 
-To reproduce the tables above from the stored data: `python3 score.py data/2026-12-16-fair` and `python3 score.py data/2026-12-16-first`.
+To reproduce every number above without keys or network search calls, open `reproduce.ipynb` (plain Python, runs in Colab or Jupyter). To reproduce the tables above from the stored data: `python3 score.py data/2026-12-16-fair` and `python3 score.py data/2026-12-16-first`.
 For a meaningful rerun, replace the fresh answers in `tasks.json` with things that changed in the last few days. Standard library only, Python 3.9+.
 
 ## Files
 
 - `tasks.json`: queries, purposes, date windows, fresh answers, sources, match patterns
 - `run.py`, `score.py`
+- `reproduce.ipynb`: recomputes every table from the stored responses, no keys needed
 - `data/2026-12-16-fair/`: the 08:06 run (one JSON per call, PyPI truth)
 - `data/2026-12-16-first/`: the 07:41 run
+
+## How to cite
+
+Quote it as a spot check with its scope, for example: "found the fresh answer in the top 10 on 8 of 8 tasks, same as Exa, Tavily 6/8; 8 tasks, Dec 16".
+
+```bibtex
+@misc{search_freshness_check_2026,
+  title        = {Search freshness check: Exa, TinySearch and Tavily on 8 recently changed developer questions},
+  author       = {Zhai, Keith},
+  year         = {2026},
+  month        = dec,
+  note         = {Spot check, 8 tasks, run Dec 16, 2026. Run by TinyFish, which makes TinySearch.},
+  howpublished = {\url{https://huggingface.co/datasets/keithzhai/search-freshness-check}}
+}
+```
 
 ## License
 
