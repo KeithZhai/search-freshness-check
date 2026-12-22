@@ -64,17 +64,41 @@ An earlier run sent only the query and the date window, with no other options (`
 
 8 tasks is a small sample. One location, one time of day. The date filters differ in how fine-grained they are. Releases only hours old were not in this set: the newest answer was about 32 hours old. Results can change daily.
 
-## Rerun
+## Rerun it with your own keys
+
+You can rerun the check with your own keys; you need none of ours. It uses the standard library only (Python 3.9+), and any API without a key is skipped.
+
+**1. Get the code**
 
 ```bash
+git clone https://github.com/KeithZhai/search-freshness-check && cd search-freshness-check
 export TINYFISH_API_KEY=... EXA_API_KEY=... TAVILY_API_KEY=...   # any subset
-python3 run.py data/my-run                 # with each API's recommended options
-python3 run.py data/my-run --no-options    # query and date window only
-python3 score.py data/my-run
 ```
 
-To reproduce every number above without keys or network search calls, open `reproduce.ipynb` (plain Python, runs in Colab or Jupyter). To reproduce the tables above from the stored data: `python3 score.py data/2026-12-16-fair` and `python3 score.py data/2026-12-16-first`.
-For a meaningful rerun, replace the fresh answers in `tasks.json` with things that changed in the last few days. Standard library only, Python 3.9+.
+**2. Write fresh tasks first.** Rerunning our Dec 16 tasks today mostly measures what an index has kept, not how fresh it is. Before you run any search, edit `tasks.json` so each task has an answer that changed in the last few days, and fix it in place:
+
+- `query`: the question as a developer would type it
+- `fresh_answer` and `source`: the new answer and where the publisher states it
+- `match`: regex patterns that all must appear in a result's title, URL or text. Check them against older pages too, so an outdated page can't match.
+- `window_minutes`: the date window for the second call
+- `purpose` and `news`: the per-API options (TinySearch `purpose`; news category or topic when `news` is true)
+
+`run.py` also records the live PyPI version for tasks T3, T4 and T8 (`PYPI` at the top of the file). If you change what those tasks ask about, edit or empty `PYPI`.
+
+**3. Run and score**
+
+```bash
+python3 run.py data/my-run                 # each API's recommended options
+python3 run.py data/my-run-bare --no-options   # query and date window only
+python3 score.py data/my-run               # position of the first result with the fresh answer
+python3 score.py data/my-run --chars 300   # same, using only the first 300 characters of text per result
+```
+
+Each call is saved as `data/my-run/raw/<task>_<api>_<variant>.json` and keys are never written. Check every match by hand before you publish, as we did; a regex can match an older page.
+
+**4. Share it.** If your numbers differ from ours, or you find a scoring mistake, please open an issue on the GitHub repo with your `data/` folder. We'd rather know.
+
+To recompute our published numbers without any keys, use `reproduce.ipynb`, `python3 score.py data/2026-12-16-fair` or `python3 score.py data/2026-12-16-first`.
 
 ## Files
 
