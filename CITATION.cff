@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, cite it as a spot check with its scope (8 tasks, Dec 16, 2026)."
+title: "Search freshness check: Exa, TinySearch and Tavily on 8 recently changed developer questions"
+type: dataset
+authors:
+  - family-names: Zhai
+    given-names: Keith
+    affiliation: TinyFish
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/KeithZhai/search-freshness-check"
+url: "https://huggingface.co/datasets/keithzhai/search-freshness-check"
+abstract: "A reproducible spot check of whether web search APIs return the fresh answer to 8 developer questions whose answer changed 1 to 15 days earlier. Run by TinyFish, which makes TinySearch. Includes queries, truth set, every raw response, scoring script and a keyless reproduce notebook."
+keywords:
+  - web search API
+  - freshness
+  - AI agents
+  - evaluation
