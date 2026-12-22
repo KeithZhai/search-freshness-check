@@ -1,0 +1,11 @@
+{
+  "title": "Do web search APIs return answers that changed this week? A reproducible spot check of Exa, TinySearch and Tavily",
+  "upload_type": "dataset",
+  "description": "A reproducible spot check of whether three web search APIs (Exa, TinySearch, Tavily) return the current answer to 8 developer questions whose answer changed 1 to 15 days earlier. Tasks and answers were fixed before any search was run; each API was called with and without a date window, 10 results, on December 16, 2026. Includes queries, answer key, every raw response, scoring script, a keyless reproduce notebook and a short write-up (paper/). Spot check, not a benchmark. Conflict of interest: run by TinyFish, which makes TinySearch.",
+  "creators": [{"name": "Zhai, Keith", "affiliation": "TinyFish"}],
+  "license": "MIT",
+  "keywords": ["web search API", "freshness", "AI agents", "information retrieval", "evaluation"],
+  "related_identifiers": [
+    {"identifier": "https://huggingface.co/datasets/keithzhai/search-freshness-check", "relation": "isSupplementedBy", "scheme": "url"}
+  ]
+}

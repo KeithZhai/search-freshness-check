@@ -8,6 +8,8 @@ Also on Hugging Face as a dataset, one row per API call: https://huggingface.co/
 
 Write-up as a page: https://huggingface.co/spaces/keithzhai/search-freshness-check
 
+Short paper (PDF, abstract, method, tables): [paper/freshness-spot-check-2026-12-22.pdf](paper/freshness-spot-check-2026-12-22.pdf)
+
 Write-up as a blog post: https://keithzhai.hashnode.dev/do-web-search-apis-find-answers-that-changed-this-week-a-small-reproducible-check
 
 **Disclosure:** this was written and run by people at TinyFish, which makes one of the APIs tested (TinySearch). The queries, truth set, raw responses and scoring script are all here so anyone can check or rerun it.
